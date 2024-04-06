@@ -39,4 +39,4 @@ You can disable a mod from the launcher menu. Also, you can fully remove a mod b
 
 # [Compatible mods download page (Click here)](https://drive.google.com/drive/folders/1iQZDan_CWOuCy7YPEr68tjZWh301ropt?usp=drive_link)
 
-# [Return to Homepage](https://github.com/Crimso777/Factorio-Access/wiki)
+# [Return to Homepage](https://github.com/Factorio-Access/Factorio-Access/wiki)

@@ -28,4 +28,4 @@ These bugs used to be around for a while but we are happy to have fixed them.
 1. Fixed in version 0.4.8: The scanner tool does not update forests correctly after cutting trees.
 2. Fixed in version 0.4.9: Extending a rail after building a train stop or rail signal does not work with the appending tool. In most cases, manually placing a rail at these spots works and we in version 0.4.8 we have set up the error message to indicate when this should be allowed.
 3. Fixed in version 0.6.0: Nudged buildings can overlap with each other in unintended ways.
-# [Return to Homepage](https://github.com/Crimso777/Factorio-Access/wiki)
+# [Return to Homepage](https://github.com/Factorio-Access/Factorio-Access/wiki)

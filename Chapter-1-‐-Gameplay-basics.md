@@ -1,4 +1,4 @@
-# [Previous page: "Home"](https://github.com/Crimso777/Factorio-Access/wiki/Home)
+# [Previous page: "Home"](https://github.com/Factorio-Access/Factorio-Access/wiki/Home)
 
 # Note about this chapter
 This chapter covers the basics and the details about controls and concepts in the game. You can also use the in-game tutorial by pressing "H" and following the steps. This page is more detailed. The addition of details makes this first chapter exceptionally long. Therefore feel free to skip reading some sections depending on what you want to find out about.
@@ -267,5 +267,5 @@ When looking at progress in general terms, while there is limited consensus abou
 
 
 
-# [Next page: "Chapter 2 - Resources and mining"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2-%E2%80%90-Resources-and-mining)
-# ["See also: Early Game Milestones"](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
+# [Next page: "Chapter 2 - Resources and mining"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-2-%E2%80%90-Resources-and-mining)
+# ["See also: Early Game Milestones"](https://github.com/Factorio-Access/Factorio-Access/wiki/Early-Game-Milestones)

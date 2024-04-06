@@ -1,4 +1,4 @@
-# [Previous page: Chapter 18 - Oil processing part 2: Advanced oil processing and products](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-18-%E2%80%90-Oil-processing-part-2-%E2%80%90-Advanced-oil-processing-and-products)
+# [Previous page: Chapter 18 - Oil processing part 2: Advanced oil processing and products](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-18-%E2%80%90-Oil-processing-part-2-%E2%80%90-Advanced-oil-processing-and-products)
 
 # What is landscaping?
 Landscaping involves removing geographic obstacles so that you can create flat spaces for building. In addition, you can cover the land with paving tiles such as stone bricks or concrete variants. Landscaping technologies are unlocked in the early game and mid game, but support for these features have been added to the mod with version 0.4.
@@ -26,5 +26,5 @@ Landfill can be used to fill up water tiles just as concrete can pave over land,
 # Removing cliffs
 When you have researched cliff explosives, you can craft them as items. If you take some cliff explosives in hand and walk up to a cliff, you can remove the cliff by using the explosives with LEFT BRACKET. The explosives do not damage anything other than the cliff. After the cliff is destroyed, the terrain automatically levels out such that it is essentially flat.
 
-# [See also: Chapter 2 - "Resources and mining"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2---Resources-and-mining)
-# [Next page: Chapter 20 - Worker robots part 1 - Roboports and basic services](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-20-%E2%80%90-Worker-robots-part-1-%E2%80%90-Roboports-and-basic-services)
+# [See also: Chapter 2 - "Resources and mining"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-2---Resources-and-mining)
+# [Next page: Chapter 20 - Worker robots part 1 - Roboports and basic services](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-20-%E2%80%90-Worker-robots-part-1-%E2%80%90-Roboports-and-basic-services)

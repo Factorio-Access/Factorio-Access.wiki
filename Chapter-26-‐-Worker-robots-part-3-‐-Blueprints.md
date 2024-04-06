@@ -1,4 +1,4 @@
-# Previous page: [Chapter 25 - Worker robots part 2 - Logistics networks](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-25-%E2%80%90-Worker-robots-part-2-%E2%80%90-Logistics-networks)
+# Previous page: [Chapter 25 - Worker robots part 2 - Logistics networks](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-25-%E2%80%90-Worker-robots-part-2-%E2%80%90-Logistics-networks)
 
 # About planning tools
 ## Planning tool basics
@@ -39,4 +39,4 @@ You can put down a blueprint in a new area to see if it would fit there. Or you 
 Consider a situation where you are building a repeating design such as a row of furnaces and their inserters. You can create and copy-paste a blueprint of a repeating part so that you lay out the whole row quickly. After checking your ghosts, you can enter cursor mode and quickly start building the blueprint using buildings from your inventory. You can either go down the row from ghost to ghost or you can use the scanner tool to quickly jump between copies of the same ghost, especially via the "HOME" key. Every time the cursor finds a ghost, you can press "Q" to use the pipette tool and get the relevant item into hand and then place it down over the ghost.
 
 
-# Next page: [Chapter 27 - Rocket construction and the late Game](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-27-%E2%80%90-Rocket-Construction-and-the-Late-Game)
+# Next page: [Chapter 27 - Rocket construction and the late Game](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-27-%E2%80%90-Rocket-Construction-and-the-Late-Game)

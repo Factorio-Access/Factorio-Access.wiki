@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 14 - Oil processing part 1 - Transporting oil, basic oil processing, and early oil products"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-14-%E2%80%90-Oil-processing-part-1-%E2%80%90-Transporting-oil%2C-basic-oil-processing%2C-and-early-oil-products)
+# [Previous page: "Chapter 14 - Oil processing part 1 - Transporting oil, basic oil processing, and early oil products"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-14-%E2%80%90-Oil-processing-part-1-%E2%80%90-Transporting-oil%2C-basic-oil-processing%2C-and-early-oil-products)
 
 # Medium electric pole
 This electric pole has a 1 by 1 size and a 7 by 7 supply area, meaning that it can power a machine that is up to 3 tiles away, including diagonals. It has a wire reach of 9 tiles and is generally more useful than small electric poles for designing tightly packed factory areas. For example, two assembling machines can fit side-by-side in between two medium electric poles and have every tile around them supplied with electricity. This allows for building very compact assembling machine rows.
@@ -29,4 +29,4 @@ In terms of priorities within an electric network, accumulators get recharged us
 
 
 
-# [Next page - Chapter 16 - "Cars and Trains"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-16-%E2%80%90-Cars-and-Trains)
+# [Next page - Chapter 16 - "Cars and Trains"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-16-%E2%80%90-Cars-and-Trains)

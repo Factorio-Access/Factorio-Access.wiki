@@ -1,4 +1,4 @@
-# [Previous Page: Chapter 22 - Armor equipment and guns](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-22-%E2%80%90-Armor-equipment-and-guns)
+# [Previous Page: Chapter 22 - Armor equipment and guns](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-22-%E2%80%90-Armor-equipment-and-guns)
 
 # Character health
 
@@ -74,4 +74,4 @@ For large enemies, even a single one is deadly unless you have strong armor and 
 * Even though driving is weakly supported, vehicles (mainly the car and the tank) can be effective in combat without driving them much. The idea would be to place one down facing the enemy base, filling it with a small amount of fuel and one stack of bullets, and slowly driving it in. You can deploy capsule drones while sitting inside, and you can use the vehicle gun at first instead of your own submachine gun because the vehicle gun shoots faster and with slightly higher range, and it also has automatic aiming. If the vehicle you are sitting in is destroyed, its inventory is lost but players are safely ejected.
 * There are other combat options such as grenades and land mines, but these options have not been made accessible.
 
-# [Next Chapter : Chapter 24 - Pollution](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-24-%E2%80%90-Pollution)
+# [Next Chapter : Chapter 24 - Pollution](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-24-%E2%80%90-Pollution)

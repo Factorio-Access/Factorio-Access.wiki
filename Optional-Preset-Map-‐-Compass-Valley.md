@@ -39,7 +39,7 @@ Far to the west are more lush areas, and several large lakes.
 
 
 # Map image of Compass Valley
-![fa-compass-valley](https://github.com/Crimso777/Factorio-Access/assets/17253691/977e801a-fe19-415c-afdf-08495244cb99)
+![fa-compass-valley](https://github.com/Factorio-Access/Factorio-Access/assets/17253691/977e801a-fe19-415c-afdf-08495244cb99)
 
 
 # Preset settings
@@ -67,7 +67,7 @@ If you prefer to use the same map seed but define your own set of game settings,
 
 * Keep in mind the general factory building tips such as keeping ore patches clear so that they can be mined later, and leaving plenty of space between every production area (such as 10 tiles) in case you need to cross new belts across the factory.
 
-* You can use the early game achievements for guidance. [Click here to go to that page.](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Achievements)
+* You can use the early game achievements for guidance. [Click here to go to that page.](https://github.com/Factorio-Access/Factorio-Access/wiki/Early-Game-Achievements)
 
 # Space Measurements
 * The lake in the valley's center has a messy shape but it fits within a rectangle that is 50 tiles wide and 55 tiles high, except for on of the extra puddles in the Northeast corner.
@@ -81,4 +81,4 @@ If you prefer to use the same map seed but define your own set of game settings,
 
 
 
-# [Return Home](https://github.com/Crimso777/Factorio-Access/wiki)
+# [Return Home](https://github.com/Factorio-Access/Factorio-Access/wiki)

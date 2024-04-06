@@ -17,7 +17,7 @@ The good news is that you are a very skilled engineer who can craft a lot of thi
 Factorio is played from a top-down perspective on a mostly flat two dimensional world. When enemies are in peaceful mode or are turned off, you can play the game at your own pace, and gradually you put together sprawling machine systems that do tons of cool things all by themselves. The game has very good sound design, but it also has a lot of features that rely on vision, which is where the Factorio Access mod comes in.
 
 # Factorio Access intro
-Factorio Access is a free and open source modification that reads the world and behavior inside Factorio so that it can be played without needing any sight at all. The mod is written in Lua, and using the official Factorio modding API, which allows us to access most of its features with ease. The mod follows a philosophy of keeping the original experience of the game as much as possible, and so the focus primarily is to give information that would usually be provided visually, while you do the building and planning as usual. The mod also has some unique features, but they are meant to be alternatives to the vanilla features that are dependent on vision. You can read more about these in the [Unique Features page](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features).
+Factorio Access is a free and open source modification that reads the world and behavior inside Factorio so that it can be played without needing any sight at all. The mod is written in Lua, and using the official Factorio modding API, which allows us to access most of its features with ease. The mod follows a philosophy of keeping the original experience of the game as much as possible, and so the focus primarily is to give information that would usually be provided visually, while you do the building and planning as usual. The mod also has some unique features, but they are meant to be alternatives to the vanilla features that are dependent on vision. You can read more about these in the [Unique Features page](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Unique-Features).
 
 The mod is also steadily developing its support for multiplayer and it is being designed to be versatile so that players with different levels of vision can enjoy playing together seamlessly. 
 
@@ -28,16 +28,16 @@ The mod was started by Crimso in the summer of 2022. The original repository has
 As of the Beta release of version 0.10.0, the mod is in pretty good shape for offering a streamlined singleplayer experience, especially after the revision of the tutorial. Every main system in the game is accessible at least at a surface level. That being said, there is still much room for improvement. Here are more details:
 * All basic gameplay features are extensively supported. Examples: navigation, crafting, building, and research.
 * Most features work the same way they do in Vanilla Factorio while the mod simply assists by providing contextual information.
-* Some features are unique to the mod, as alternatives to vision-based interfaces. Examples: Scanner tool, transport belt analyzer. For more info about this, check the [Unique Features page](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features).
+* Some features are unique to the mod, as alternatives to vision-based interfaces. Examples: Scanner tool, transport belt analyzer. For more info about this, check the [Unique Features page](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Unique-Features).
 * Some features are now well-supported but there is room for improvement. Examples: Combat, driving, electricity management, item menus.
 * Some features are technically playable or partially supported but they need more work: Multiplayer mode, warning messages, blueprint books. 
 * We still need to improve support for auxiliary features such as achievements, translation support, and gameplay settings.
-* In terms of compatibility with other Factorio mods, most mods require additional work to make compatible and accessible, but we have started a list of compatible mods that were tested and working with little or no preparation ([Find the list here](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)).
+* In terms of compatibility with other Factorio mods, most mods require additional work to make compatible and accessible, but we have started a list of compatible mods that were tested and working with little or no preparation ([Find the list here](https://github.com/Factorio-Access/Factorio-Access/wiki/Compatible-Other-Mods)).
 
 
 # Mod development overview
 
-Overall, updates are released a bit irregularly because the development team is a handful of volunteers contributing in our free time. We work in parallel on improving the existing features, adding support for new features, and fixing bugs. Work priority goes to player feedback in terms of issue reports and requested features. Otherwise we pick a topic from the [planned features list](https://github.com/Crimso777/Factorio-Access/wiki/Planned-Features/).
+Overall, updates are released a bit irregularly because the development team is a handful of volunteers contributing in our free time. We work in parallel on improving the existing features, adding support for new features, and fixing bugs. Work priority goes to player feedback in terms of issue reports and requested features. Otherwise we pick a topic from the [planned features list](https://github.com/Factorio-Access/Factorio-Access/wiki/Planned-Features/).
 
 The Beta branch is currently the leading branch for ongoing development. The beta state is because we are releasing the mod without all key developers reviewing it due to time constraints, but this branch has now matured enough to function as the new main branch. 
 
@@ -60,25 +60,25 @@ Chapters 1 and 2 introduce the basics of the game such as how inventories work, 
 In addition, we have some non-chapter pages that cover other information about the mod, such as our recommended map called Conpass Valley, or pages that discuss early game milestones, example maps, and unique features of the mod.
 
 # Non-chapter wiki pages
-* [A1 - Factorio Access Unique Features](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features)
+* [A1 - Factorio Access Unique Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Unique-Features)
 
-* [A2 - Optional preset map - Compass Valley](https://github.com/Crimso777/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
+* [A2 - Optional preset map - Compass Valley](https://github.com/Factorio-Access/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
 
-* [A3 - Demo Maps](https://github.com/Crimso777/Factorio-Access/wiki/Demo-Maps)
+* [A3 - Demo Maps](https://github.com/Factorio-Access/Factorio-Access/wiki/Demo-Maps)
 
-* [A4 - Early Game Milestones](https://github.com/Crimso777/Factorio-Access/wiki/Early-Game-Milestones)
+* [A4 - Early Game Milestones](https://github.com/Factorio-Access/Factorio-Access/wiki/Early-Game-Milestones)
 
-* [A5 - Compatible Other Mods](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)
+* [A5 - Compatible Other Mods](https://github.com/Factorio-Access/Factorio-Access/wiki/Compatible-Other-Mods)
 
-* [A6 - Known Bugs](https://github.com/Crimso777/Factorio-Access/wiki/Known-Bugs)
+* [A6 - Known Bugs](https://github.com/Factorio-Access/Factorio-Access/wiki/Known-Bugs)
 
-* [A7 - Planned Features](https://github.com/Crimso777/Factorio-Access/wiki/Planned-Features)
+* [A7 - Planned Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Planned-Features)
 
-* [A8 - Multiplayer and More Launcher Features](https://github.com/Crimso777/Factorio-Access/wiki/Launcher-Features)
+* [A8 - Multiplayer and More Launcher Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features)
 
-* [A9 - Factorio Access Cheat Sheet](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Cheat-Sheet)
+* [A9 - Factorio Access Cheat Sheet](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Cheat-Sheet)
 
-* [A10 - About Game Sounds](https://github.com/Crimso777/Factorio-Access/wiki/About-Game-Sounds)
+* [A10 - About Game Sounds](https://github.com/Factorio-Access/Factorio-Access/wiki/About-Game-Sounds)
 
 * [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
 
@@ -124,7 +124,7 @@ You can exit the game by pressing "ALT + F4". The launcher will remain open and 
 The base game is mostly accessible now. See the relevant section near the top of this page for details.
 
 ### How does the accessible experience differ from the vanilla experience?
-The mod follows a philosophy of preserving the vanilla experience as much as possible. Therefore in general its role is to simply provide information about the world the same way visual cues and menus do. The mod also offers some unique features of its own. For more about this see the [unique features page.](https://github.com/Crimso777/Factorio-Access/wiki/Factorio-Access-Unique-Features).
+The mod follows a philosophy of preserving the vanilla experience as much as possible. Therefore in general its role is to simply provide information about the world the same way visual cues and menus do. The mod also offers some unique features of its own. For more about this see the [unique features page.](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Unique-Features).
 
 ### What are some of the game's main challenges described by sightless players?
 Because the game is focused on building machines across the world according to specific rules, players have noted that the game requires keeping mental notes or using other techniques to remember what you have built where, although there are helpful tools like fast travel points. In addition, some patience is needed with bugs or underdeveloped features, but we have been steadily improving things thanks to feedback and continuous efforts. Another aspect of the game, a universal one, is that it is pretty deep and in some ways open-ended. This makes it a little overwhelming at times, but also highly enjoyable and potentially addictive.
@@ -159,7 +159,7 @@ Unless you are in peaceful mode, like by starting in Compass Valley, enemies wil
 No, but the mod offers its own tutorial content.
 
 ### Does the mod work alongside other mods?
-In general, working alongside other mods requires the other mods to be both compatible with our mod's code and accessible for the players. For most mods, we prefer to work on supporting them after we have finished adding support for the main game. However, some mods are found to be compatible and accessible with little or no effort required. We are adding such mods to our page for [compatible other mods](https://github.com/Crimso777/Factorio-Access/wiki/Compatible-Other-Mods)
+In general, working alongside other mods requires the other mods to be both compatible with our mod's code and accessible for the players. For most mods, we prefer to work on supporting them after we have finished adding support for the main game. However, some mods are found to be compatible and accessible with little or no effort required. We are adding such mods to our page for [compatible other mods](https://github.com/Factorio-Access/Factorio-Access/wiki/Compatible-Other-Mods)
 
 ### Does the mod support multiplayer?
 Yes but it needs more testing. Multiplayer gameplay is supported if all players install the same mods including this one. Matchmaking is a bit difficult to set up unless you use the Steam version of the game. Also, multiplayer might be buggy because we cannot test it very often.
@@ -202,7 +202,7 @@ We are doing our best to keep these to a minimum by testing before releases. Aut
 The wiki content follows the Beta version, which has all the new content. SirFendi is working hard to keep the wiki updated along with the new additions and changes to the mod, but there may be gaps. Feel free to make suggestions or share contributions about this, and note that the change log is usually the most reliable source for up-to-date information despite being not as convenient to read as the wiki.
 
 ### What is coming next for the mod, and when?
-Please see the [planned features page, here](https://github.com/Crimso777/Factorio-Access/wiki/Planned-Features/) and follow the Discord announcements.
+Please see the [planned features page, here](https://github.com/Factorio-Access/Factorio-Access/wiki/Planned-Features/) and follow the Discord announcements.
 
 ### Will the mod have support for Factorio version 2.0 or the expansion?
 We are not sure about the scope and timeline for this because the 2.0 version and the expansion are both several months away and we need their API content to be released along with them to even start working on making them accessible. 
@@ -215,4 +215,4 @@ You can get in touch on our [Discord server](https://discord.gg/Uw7BdZ8bFR) abou
 4. Later we will also be looking for volunteer translators as we add localization support for the mod.
 5. You can also contribute to the coding, especially if you are experienced with coding. Feel free to get in touch about the current development situation. 
 
-# [Start main chapters: Chapter 1: Gameplay basics](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-1-%E2%80%90-Gameplay-basics)
+# [Start main chapters: Chapter 1: Gameplay basics](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-1-%E2%80%90-Gameplay-basics)

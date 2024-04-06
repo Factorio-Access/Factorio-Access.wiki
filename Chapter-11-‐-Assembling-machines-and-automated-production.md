@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 10 - Transport belts part 2 - Underground belts and splitters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-10-%E2%80%90-Transport-belts-part-2-%E2%80%90-Underground-belts-and-splitters)
+# [Previous page: "Chapter 10 - Transport belts part 2 - Underground belts and splitters"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-10-%E2%80%90-Transport-belts-part-2-%E2%80%90-Underground-belts-and-splitters)
 
 
 
@@ -31,4 +31,4 @@ The assembling machines on the rows could be placed tightly in order to fit the 
 The next chapter features more concepts and techniques and tips about factory design.
 
 
-# [Next page: "Chapter 12 - Factory building guidance"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12-%E2%80%90-Factory-building-guidance)
+# [Next page: "Chapter 12 - Factory building guidance"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-12-%E2%80%90-Factory-building-guidance)

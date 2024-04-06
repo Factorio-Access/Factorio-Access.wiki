@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 5 - Transport belts part 1 - Segments, lanes, and other basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-5-%E2%80%90-Transport-belts-part-1-%E2%80%90-Segments%2C-lanes%2C-and-other-basics)
+# [Previous page: "Chapter 5 - Transport belts part 1 - Segments, lanes, and other basics"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-5-%E2%80%90-Transport-belts-part-1-%E2%80%90-Segments%2C-lanes%2C-and-other-basics)
 
 
 
@@ -39,4 +39,4 @@ This water supply pump requires no fuel or electricity to operate. Its size is 2
 * When a pipe is filling up with water, a brief sound of rushing water is heard, but it ends quickly when the pipe becomes full and the pump stops.
 
 
-# [Next page: "Chapter 7 - Electricity part 1 - Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7-%E2%80%90-Electricity-part-1-%E2%80%90-Basics%2C-power-distribution%2C-and-steam-power)
+# [Next page: "Chapter 7 - Electricity part 1 - Basics, power distribution, and steam power"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-7-%E2%80%90-Electricity-part-1-%E2%80%90-Basics%2C-power-distribution%2C-and-steam-power)

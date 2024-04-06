@@ -1,4 +1,4 @@
-# Previous page: [Chapter 24 - Pollution](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-24-%E2%80%90-Pollution)
+# Previous page: [Chapter 24 - Pollution](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-24-%E2%80%90-Pollution)
 
 # Introduction to logistic networks
 Logistic networks can be summarized by the premise of logistic robots moving items between special logistic chests that are within range of roboports. Depending on how you set up your chests, this idea can be very powerful. Logistic chests and robots become an alternative to using transport belts, although both systems have key advantages and disadvantages.
@@ -65,4 +65,4 @@ Consider the following:
 This section is still being written.
 Sometimes robots may oversupply the chests if they happen to be carrying more of an item than was requested. For example, if 1 unit is requested and the robot can carry 4 units, it will try to grab from the supplying chest as many units as it can instead of 1, and deliver all of them.
 
-# Next page: [Chapter 26 - Worker robots part 3 - Blueprints](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints)
+# Next page: [Chapter 26 - Worker robots part 3 - Blueprints](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints)

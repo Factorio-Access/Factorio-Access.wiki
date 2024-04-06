@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 15 - Electricity part 2 - Larger electric poles, solar power, and accumulators"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-15-%E2%80%90-Electricity-part-2-%E2%80%90-Larger-electric-poles%2C-solar-power%2C-and-accumulators)
+# [Previous page: "Chapter 15 - Electricity part 2 - Larger electric poles, solar power, and accumulators"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-15-%E2%80%90-Electricity-part-2-%E2%80%90-Larger-electric-poles%2C-solar-power%2C-and-accumulators)
 
 
 # Burner vehicles in general
@@ -439,4 +439,4 @@ The aim in this tutorial is to build a single rail line from a smelting area in 
 - Open train menu: LEFT BRACKET. The menu provides key information about the train, and allows renaming the train, or setting a schedule.
 
 
-# [Next page: "Chapter 17 - Modules"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-17-%E2%80%90-Modules)
+# [Next page: "Chapter 17 - Modules"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-17-%E2%80%90-Modules)

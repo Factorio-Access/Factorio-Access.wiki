@@ -26,4 +26,4 @@ These features require more designing and/or technical solutions before they can
 * Support for major overhaul mods such as Space Exploration or Krastorio.
 * Extensive localization support and actual extensive localization via help from volunteer translators.
 
-# [Return to Homepage](https://github.com/Crimso777/Factorio-Access/wiki)
+# [Return to Homepage](https://github.com/Factorio-Access/Factorio-Access/wiki)

@@ -1,4 +1,4 @@
-# Previous page: [Chapter 6 - Fluid handling part 1: Fluid behavior and pipes](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6-%E2%80%90-Fluid-handling-part-1-%E2%80%90-Fluid-behavior-and-pipes)
+# Previous page: [Chapter 6 - Fluid handling part 1: Fluid behavior and pipes](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-6-%E2%80%90-Fluid-handling-part-1-%E2%80%90-Fluid-behavior-and-pipes)
 
 
 
@@ -86,4 +86,4 @@ The small electric pole is the first available variant. Its size is 1 by 1 and i
 * If you want to lay out a continuously powered area, there needs to be four tiles between every two small electric poles. Larger electric poles can be spaced out further. Build lock mode for medium electric poles supports this rather than maximum wire reach.
 * If you want to carry electricity across a medium distance, spacing out the poles as far as they go is useful. Build lock mode for small electric poles supports this rather than maximum area coverage.
 
-# [Next page: "Chapter 8 - Technology tree, labs, and science packs"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-8-%E2%80%90-Technology-tree%2C-labs%2C-and-science-packs)
+# [Next page: "Chapter 8 - Technology tree, labs, and science packs"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-8-%E2%80%90-Technology-tree%2C-labs%2C-and-science-packs)

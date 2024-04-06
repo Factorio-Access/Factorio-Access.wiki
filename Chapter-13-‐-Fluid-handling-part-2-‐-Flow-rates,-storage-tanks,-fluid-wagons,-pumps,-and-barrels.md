@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 12 - Factory building guidance"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-12-%E2%80%90-Factory-building-guidance)
+# [Previous page: "Chapter 12 - Factory building guidance"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-12-%E2%80%90-Factory-building-guidance)
 
 # Fluid flow rates
 While a fluid moves by itself through a fluid system such as a long pipeline, its flow rate decreases as the pipe length increases. The decrease in flow rate does not matter for pipelines with very few machines connected, but the difference becomes a problem if pipeline is super long and the fluid demand from the pipeline is high. An example of a long pipe with high demand is a water pipe that feeds more than 10 boilers or a distant nuclear power plant.
@@ -24,4 +24,4 @@ A barrel is a drum-shaped steel container that can hold exactly 50 units of any 
 Using barrels has the advantage of enabling the carrying of fluids in inventories or on belts. The disadvantages include having to carry back empty barrels and other fluid handling methods being generally faster.
 
 
-# [Next page: "Chapter 14 - Oil processing part 1 - Transporting oil, basic oil processing, and early oil products"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-14-%E2%80%90-Oil-processing-part-1-%E2%80%90-Transporting-oil%2C-basic-oil-processing%2C-and-early-oil-products)
+# [Next page: "Chapter 14 - Oil processing part 1 - Transporting oil, basic oil processing, and early oil products"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-14-%E2%80%90-Oil-processing-part-1-%E2%80%90-Transporting-oil%2C-basic-oil-processing%2C-and-early-oil-products)

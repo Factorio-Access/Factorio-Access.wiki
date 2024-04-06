@@ -3,7 +3,7 @@ Some features of the Factorio Access mod are unique to it. In general, the mod d
 
 # General
 ## Custom Factorio launcher
-Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports game configuration, map setup, savegame loading, and multiplayer setup. It is smoother to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher is also how the game connects with the system vocalizer. Read more about the launcher in [its own page here](https://github.com/Crimso777/Factorio-Access/wiki/Launcher-Features).
+Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports game configuration, map setup, savegame loading, and multiplayer setup. It is smoother to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher is also how the game connects with the system vocalizer. Read more about the launcher in [its own page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
 
 ## Game configuration differences
 Some of the game configuration settings need to be overwritten for the mod to work successfully. This mainly includes keyboard changes, as described below. Other changes include settings related to updating the game and the mods list, and these settings are not accessible to the mod's players. In addition, the mod turns down the game's graphics settings to enhance the performance, but this can be safely reverted from graphical menus for users who prefer higher graphics settings.
@@ -176,4 +176,4 @@ This is an optional feature that allows rapidly reaching alert locations. It is 
 ## Area repair
 This tool allows repairing all damaged structures within a certain radius in one action. It is an alternative to walking around and individually checking every structure for whether it needs repairs. Repair packs are consumed as usual, except for tiny repairs being made for free.
 
-# [Return Home](https://github.com/Crimso777/Factorio-Access/wiki)
+# [Return Home](https://github.com/Factorio-Access/Factorio-Access/wiki)

@@ -1,4 +1,4 @@
-# [Previous page: Chapter 19 - Landscaping and paving tiles](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-19-%E2%80%90-Landscaping-and-Paving-Tiles)
+# [Previous page: Chapter 19 - Landscaping and paving tiles](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-19-%E2%80%90-Landscaping-and-Paving-Tiles)
 
 # Introduction to worker robots
 Worker robots are flying robots that assist you with managing items and construction work. They are not necessary for completing the game but you can do handy things with them. Logistic robots assist with tasks like personal inventory management, simplified assembling machine setups, item transport across the factory, and mall building. Construction robots assist with tasks like automated repairing, rebuilding ghosts of destroyed buildings, and using blueprints to copy and paste building arrangements.
@@ -43,4 +43,4 @@ The following features and controls exist. For these controls, the selected item
 * Increase the maximum requested quantity for the selected item by pressing "SHIFT + ALT + L", and decrease it by pressing "CONTROL + ALT + L".
 * Pause or resume your entire set of logistic requests, by pressing "CONTROL + SHIFT + L".
 
-# [Next page: Chapter 21 - Electricity part 3: Nuclear power](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-21-%E2%80%90-Electricity-Part-3-%E2%80%90-Nuclear-Power)
+# [Next page: Chapter 21 - Electricity part 3: Nuclear power](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-21-%E2%80%90-Electricity-Part-3-%E2%80%90-Nuclear-Power)

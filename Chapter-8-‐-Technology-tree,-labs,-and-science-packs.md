@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 7 - Electricity part 1 - Basics, power distribution, and steam power"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-7-%E2%80%90-Electricity-part-1-%E2%80%90-Basics%2C-power-distribution%2C-and-steam-power)
+# [Previous page: "Chapter 7 - Electricity part 1 - Basics, power distribution, and steam power"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-7-%E2%80%90-Electricity-part-1-%E2%80%90-Basics%2C-power-distribution%2C-and-steam-power)
 
 
 
@@ -99,4 +99,4 @@ Other optional technologies of the Chemical Science Phase are those related to u
 More details and later sections of the Tech Tree Guide can be written upon request.
 
 
-# [Next page: "Chapter 9 - Inserters part 2 - Electric inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-9-%E2%80%90-Inserters-part-2-%E2%80%90-Electric-inserters)
+# [Next page: "Chapter 9 - Inserters part 2 - Electric inserters"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-9-%E2%80%90-Inserters-part-2-%E2%80%90-Electric-inserters)

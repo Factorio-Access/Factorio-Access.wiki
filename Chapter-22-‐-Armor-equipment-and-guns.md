@@ -1,4 +1,4 @@
-# [Previous Page: Chapter 21 - Electricity Part 3 - Nuclear Power](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-21-%E2%80%90-Electricity-Part-3-%E2%80%90-Nuclear-Power)
+# [Previous Page: Chapter 21 - Electricity Part 3 - Nuclear Power](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-21-%E2%80%90-Electricity-Part-3-%E2%80%90-Nuclear-Power)
 # Armor types
 While the engineer has protective personal equipment against the elements and the such, armor against enemies is something that needs to be crafted and researched. You can craft light armor pretty much immediately and it is significantly better than nothing. Later on, using steel, heavy armor can be crafted, offering nearly complete protection against small enemy physical attacks but not so much against other damage types, such as fire or acid. Higher tiers of armor offer greater protection against all types of damage. In addition, armor tiers after heavy armor also include electronic components such that they can hold armor equipment.
 
@@ -47,4 +47,4 @@ Generally, in combat it is more effective to use multiple tools at once, such as
 * Some alternative guns are the shotguns and the flamethrower, which at the moment are not well-supported by the mod because they are designed to fire towards the mouse cursor rather than automatic aiming. Overall, they are good at handling a large enemy group in close proximity, but they have limited range and so spitters and worms could be a problem.
 * The rocket launcher is another personal weapon option that has automatic aiming for regular or highly explosive rockets. However, individual rockets, even with area damage, generally cannot keep up with an incoming swarm of enemies. Rockets are best used for targeting worms and spawners from a distance, although that level of aiming precision is not supported by the mod.
 
-# [Next Page: Chapter 23 - Death and enemies](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-23-%E2%80%90-Death-and-enemies)
+# [Next Page: Chapter 23 - Death and enemies](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-23-%E2%80%90-Death-and-enemies)

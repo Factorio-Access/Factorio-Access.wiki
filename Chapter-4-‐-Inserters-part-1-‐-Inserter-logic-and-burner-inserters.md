@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 3 - Furnaces, mining drills, and chests"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-3-%E2%80%90-Furnaces%2C-mining-drills%2C-and-chests)
+# [Previous page: "Chapter 3 - Furnaces, mining drills, and chests"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-3-%E2%80%90-Furnaces%2C-mining-drills%2C-and-chests)
 
 # Inserter basics
 Inserters are single-tile machines that can take and place items automatically. They are essentially robotic arms with grippers and they operate by swinging back and forth. They can face four directions. Every inserter takes from only the tile in front of it and places only on the tile behind it. The only exception to this is the long-handed inserter, which takes from exactly 2 tiles ahead and places on the tile exactly 2 behind it. Inserters can take from or place into any machine, as well as transport belts and chests, which makes them essential for nearly all automated systems.  Most inserters can hold only one item at a time but with technology upgrades the base capacity can reach three items. All inserters work using electricity, with the important exception of burner inserters.
@@ -15,4 +15,4 @@ Burner inserters (grey) use burner fuels to move and they can automatically refu
 
 
 
-# [Next page: "Chapter 5 - Transport belts part 1 - Segments, lanes, and other basics"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-5-%E2%80%90-Transport-belts-part-1-%E2%80%90-Segments%2C-lanes%2C-and-other-basics)
+# [Next page: "Chapter 5 - Transport belts part 1 - Segments, lanes, and other basics"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-5-%E2%80%90-Transport-belts-part-1-%E2%80%90-Segments%2C-lanes%2C-and-other-basics)

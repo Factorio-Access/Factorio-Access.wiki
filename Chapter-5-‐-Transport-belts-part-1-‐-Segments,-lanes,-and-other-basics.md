@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 4 - Inserters part 1 - Inserter logic and burner inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-4-%E2%80%90-Inserters-part-1-%E2%80%90-Inserter-logic-and-burner-inserters)
+# [Previous page: "Chapter 4 - Inserters part 1 - Inserter logic and burner inserters"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-4-%E2%80%90-Inserters-part-1-%E2%80%90-Inserter-logic-and-burner-inserters)
 
 
 
@@ -51,6 +51,6 @@ Select a belt unit and press "LEFT BRACKET" to open the interface. This will rea
 * You can do sophisticated item management with belts when you use inserters and splitters and chests.
 
 
-# [Next page: "Chapter 6 - Fluid handling part 1 - Fluid behavior and pipes"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-6-%E2%80%90-Fluid-handling-part-1-%E2%80%90-Fluid-behavior-and-pipes)
+# [Next page: "Chapter 6 - Fluid handling part 1 - Fluid behavior and pipes"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-6-%E2%80%90-Fluid-handling-part-1-%E2%80%90-Fluid-behavior-and-pipes)
 
-# [See also: Chapter 10 - Transport belts part 2 - Underground belts and splitters](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-10-%E2%80%90-Transport-belts-part-2-%E2%80%90-Underground-belts-and-splitters)
+# [See also: Chapter 10 - Transport belts part 2 - Underground belts and splitters](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-10-%E2%80%90-Transport-belts-part-2-%E2%80%90-Underground-belts-and-splitters)

@@ -1,4 +1,4 @@
-# [Previous page: "Chapter 2 - Resources and mining"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-2-%E2%80%90-Resources-and-mining)
+# [Previous page: "Chapter 2 - Resources and mining"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-2-%E2%80%90-Resources-and-mining)
 
 # Burner devices
 These devices are usually the first machines you use before you set up electricity. They operate by consuming burner fuels, which include wood, coal, and various processed fuels such as solid fuel. Due to energy content differences, coal lasts twice as long as wood and processed fuels last even longer. The burning of a partially consumed fuel is halted while a burner device is idle, hence no fuel is wasted unless the device is picked up. The burner devices that are important at the start of the game are stone furnaces, burner mining drills, burner inserters, and boilers. Other burner devices include vehicles. Some burner devices are covered in this chapter and others are covered in later chapters, when they become relevant.
@@ -32,4 +32,4 @@ When the chest inventory is open, press "PAGE UP" or "PAGE DOWN" to increase or 
 
 The best use case for locked slots is the output chest of an assembling machine. If you want to produce exactly 3 stacks of the output item at most, then you take a wooden chest and adjust the locking until you have only 3 slots unlocked. The assembling machine will stop working when the 3 unlocked slots are all full.
 
-# [Next page: "Chapter 4 - Inserters part 1 - Inserter logic and burner inserters"](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-4-%E2%80%90-Inserters-part-1-%E2%80%90-Inserter-logic-and-burner-inserters)
+# [Next page: "Chapter 4 - Inserters part 1 - Inserter logic and burner inserters"](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-4-%E2%80%90-Inserters-part-1-%E2%80%90-Inserter-logic-and-burner-inserters)

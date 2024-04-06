@@ -1,4 +1,4 @@
-# Previous page: [Chapter 23 - Death and enemies](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-23-%E2%80%90-Death-and-enemies)
+# Previous page: [Chapter 23 - Death and enemies](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-23-%E2%80%90-Death-and-enemies)
 
 # Pollution
 Pollution in Factorio comes mainly in the form of air pollution. It is a byproduct of your machines and its production is inevitable, but it can be reduced greatly if you follow certain strategies. Pollution is measured on a per-chunk basis, with a chunk being a 32 by 32 tile square. Pollution accumulates in the chunks with working machines and spreads outward. Usually this spread results in a big pollution cloud surrounding your factory area, with decreasing levels of intensity towards the outer edges.
@@ -64,5 +64,4 @@ Nuclear power is not easy to set up but it produces almost no pollution when com
 By themselves, productivity modules make a machine pollute a lot more. On the other hand, they decrease the amount of resources that need to be mined and processed overall, meaning that your factory needs to work and pollute less overall to get the same amount of products. The difference made by productivity modules is the greatest for labs, rocket silos, and assembling machines making expensive science packs. If you also use beacons to increase the speed and efficiency of your high-productivity assembling machines, then you can further reduce the amount of pollution produced per unit of science.
 
 # See also: [Pollution - Official Factorio Wiki](https://wiki.factorio.com/Pollution)
-# Next page: [Chapter 25 - Worker robots part 2 - Logistics networks](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-25-%E2%80%90-Worker-robots-part-2-%E2%80%90-Logistics-networks)
-
+# Next page: [Chapter 25 - Worker robots part 2 - Logistics networks](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-25-%E2%80%90-Worker-robots-part-2-%E2%80%90-Logistics-networks)

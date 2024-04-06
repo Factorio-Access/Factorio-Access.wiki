@@ -1,4 +1,4 @@
-# [Previous Page: Chapter 20 - Worker robots part 1 - Roboports and basic services](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-20-%E2%80%90-Worker-robots-part-1-%E2%80%90-Roboports-and-basic-services)
+# [Previous Page: Chapter 20 - Worker robots part 1 - Roboports and basic services](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-20-%E2%80%90-Worker-robots-part-1-%E2%80%90-Roboports-and-basic-services)
 
 # Nuclear Power Intro
 
@@ -94,4 +94,4 @@ This setup uses looping belts to feed the centrifuge output back into it. Splitt
 8. Do the same for the other looping belt.
 9. The system will begin to run when there are 40 units Uranium 235 in the centrifuge. It takes the system about 1.5 hours to become self-sufficient after that, but you can put speed modules in the centrifuge or supply more Uranium-235 at the start to make it self-sufficient faster.
 
-# [Next Page: Chapter 22 - Armor equipment and guns](https://github.com/Crimso777/Factorio-Access/wiki/Chapter-22-%E2%80%90-Armor-equipment-and-guns)
+# [Next Page: Chapter 22 - Armor equipment and guns](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-22-%E2%80%90-Armor-equipment-and-guns)
