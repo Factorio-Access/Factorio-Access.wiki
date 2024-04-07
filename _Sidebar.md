@@ -22,6 +22,8 @@
 
 [A10 - About Game Sounds](https://github.com/Factorio-Access/Factorio-Access/wiki/About-Game-Sounds)
 
+[A11 - Tutorial Transcript](https://github.com/Factorio-Access/FactorioAccess/wiki/Tutorial-Transcript)
+
 [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
 
 [Releases Page](https://github.com/LevFendi/Factorio-Access/releases)
