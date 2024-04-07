@@ -7,30 +7,30 @@ However, a few mods require little or no additions to make compatible and are al
 These mods have been integrated into the access mod such that they are required for using some of the functions.
 
 ## Stop on Red
-By DaveMcW. [Mod portal link here](https://mods.factorio.com/mod/stop-on-red). 
+[Mod portal link here](https://mods.factorio.com/mod/stop-on-red). By DaveMcW. 
 This mod forces manually driven trains to stop at closed rail signals instead of ignoring them. Factorio Access Beta 0.4.8 and after include this mod in the releases by default as a rail safety feature. Note that if you keep accelerating towards the closed signal, you can overpower this safety feature.
 
 ## VehicleSnap
-By Zaflis. [Mod portal link here](https://mods.factorio.com/mod/VehicleSnap)
+[Mod portal link here](https://mods.factorio.com/mod/VehicleSnap). By Zaflis. 
 Smoothly snaps movement angle when driving cars or tanks. This makes it easier to set a good heading.
 
 ## Pavement Drive Assist Continued
-By azaghal. [Mod portal link here](https://mods.factorio.com/mod/PavementDriveAssistContinued)
+[Mod portal link here](https://mods.factorio.com/mod/PavementDriveAssistContinued). By azaghal. 
 Introduces a driver assistance system for cars and tanks that autonomously follows paved roads. Also allows maintaining a preset cruise speed if desired.
 
 # List of Fully Compatible Mods - Last Updated April 7th, 2024
 These mods work without any issues.
 
 ## AAI Containers & Warehouses 
-By Earendel. [Mod portal link here](https://mods.factorio.com/mod/aai-containers)
+[Mod portal link here](https://mods.factorio.com/mod/aai-containers). By Earendel. 
 A set of containers in the Factorio style with multiple options for inventory sizes. They are bigger in size and capacity than regular chests. They require steel and sometimes concrete and circuits to craft them, and they are researched individually.
 
 ## AAI Loaders
-By Earendel. [Mod portal link here](https://mods.factorio.com/mod/aai-loaders)
+[Mod portal link here](https://mods.factorio.com/mod/aai-loaders). By Earendel. 
 These machines are added to the end of a transport belt and they load them into a machine or chest or train wagon at full speed. The currently available version is expensive to craft but it works without maintenance or power costs. Note that a bug related to this mod will be resolved in Beta 0.4.6.
 
 ## Void Chest Plus
-By Optera. [Mod portal link here](https://mods.factorio.com/mod/VoidChestPlus)
+[Mod portal link here](https://mods.factorio.com/mod/VoidChestPlus). By Optera. 
 Everything you move into this chest either by hand or via inserters is gone forever. Useful for getting rid of unwanted byproducts.
 
 
