@@ -3,8 +3,8 @@ The Factorio community has created many mods using the API tools used to build t
 
 However, a few mods require little or no additions to make compatible and are also already useful in Factorio Access. On this page we are putting together a working list of them. 
 
-# List of Dependent Mods - Last Updated April 7th, 2024
-These mods have been integrated into the access mod such that they are required for using some of the functions.
+# List of Soft Dependent Mods - Last Updated April 7th, 2024
+These mods have been integrated into the access mod such that they are required for using some of the functions such as the driving assistant. However, the Access Mod can be used without them.
 
 ## Stop on Red
 [Mod portal link here](https://mods.factorio.com/mod/stop-on-red). By DaveMcW. 
@@ -33,6 +33,8 @@ These machines are added to the end of a transport belt and they load them into 
 [Mod portal link here](https://mods.factorio.com/mod/VoidChestPlus). By Optera. 
 Everything you move into this chest either by hand or via inserters is gone forever. Useful for getting rid of unwanted byproducts.
 
+# Other Mods
+Interested about another mod? You can download and install it from the mod portal to test it. Please then let us know about it on our [Discord server](https://discord.gg/5EbxnhN5Zp). If the mod is compatible or can be made compatible, we can work on it and add it to this list.
 
 # How to install a compatible mod
 1. Go to the mod portal page for this mod.
