@@ -1,9 +1,7 @@
 # About other mods
-The Factorio community has created many mods using the API tools used to build the Access mod. Most of these mods are likely to require writing additional code to make accessible or may have code that is incompatible with the Access mod unless we make big changes. This makes supporting other mods a low priority for us while some key parts of the main game still need to be made more accessible. 
+The Factorio community has created many mods using the API tools used to build the Access mod. This mod is not guaranteed to be compatible with other mods. You have go on a case by case basis. Ensuring compatibility may require anything between zero changes and rewriting half of the mod. We welcome players to test other mods and give us feedback so that we can extend this page, where we list compatible other mods.
 
-However, a few mods require little or no additions to make compatible and are also already useful in Factorio Access. On this page we are putting together a working list of them. 
-
-# List of Soft Dependent Mods - Last Updated April 7th, 2024
+# List of Soft Dependent Mods - Last Updated April 13th, 2024
 These mods have been integrated into the access mod such that they are required for using some of the functions such as the driving assistant. However, the Access Mod can be used without them.
 
 ## Stop on Red
@@ -17,6 +15,11 @@ Smoothly snaps movement angle when driving cars or tanks. This makes it easier t
 ## Pavement Drive Assist Continued
 [Mod portal link here](https://mods.factorio.com/mod/PavementDriveAssistContinued). By azaghal. 
 Introduces a driver assistance system for cars and tanks that autonomously follows paved roads. Also allows maintaining a preset cruise speed if desired.
+
+## Kruise Kontrol
+[Mod portal link here](https://mods.factorio.com/mod/Kruise_Kontrol). By Klonan.
+[Bugfixed version link here](https://mods.factorio.com/mod/Kruise_Kontrol_Updated) . By EliteHunter.
+Allows you to point to a location and make the character automatically run or drive to it. Also has other automatic actions based on what you point at, such as filling in ghosts or cutting trees.
 
 # List of Fully Compatible Mods - Last Updated April 7th, 2024
 These mods work without any issues.
