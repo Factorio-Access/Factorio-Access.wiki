@@ -217,4 +217,9 @@ You can load existing or imported save game files from this part of the launcher
 # Multiplayer game setup
 This section is still being written but you can contact us on the Discord server about it.
 
+# Enabling and disabling mods
+Factorio Access GitHub releases come with some other mods included for supporting features. You can also explore and install other mods as explained [on the page about other mods](https://github.com/Factorio-Access/FactorioAccess/wiki/Compatible-Other-Mods).
+
+The launcher has a menu where you can examine which mods are currently installed and toggle them on or off.
+
 # [Return to Homepage](https://github.com/Factorio-Access/Factorio-Access/wiki)
