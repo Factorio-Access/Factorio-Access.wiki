@@ -14,8 +14,8 @@ You can also edit the config file yourself line by line using a text editor such
 ## Full list of configuration changes, as of update 0.10.1
 Note: This section is formatted to match the config ini file of the game. The words inside square brackets are settings category names. Lines with semicolons are comments about the settings changes being made, and the lines with equals signs are settings being overwritten.
 
-[other]
-
+### [other]
+```
 ;The GUI update checking interrupts the launch flow.
 ;Updating will soon be available from launcher.
 check-updates=false
@@ -24,9 +24,9 @@ check-updates=false
 ; Due to how Factorio Access is organized, the setting always enables all installed mods.
 ; If you have incompatible mods installed, whether they are activated or not, you should set this to false.
 enable-new-mods=true
-
-[interface]
-
+```
+### [interface]
+```
 ; This is a graphical setting only. Only one quickbar can be used at a time in the mod, so displaying only one at a time would make good parity.
 active-quick-bars=1
 
@@ -41,10 +41,9 @@ show-tips-and-tricks-notifications=false
 
 ; This is set to false because this particular system is graphical and not accessible and it leads to visual clutter.
 enable-recipe-notifications=false
-
-
-[controls]
-
+```
+### [controls]
+```
 ;This is an additional keybind for a mouse action.
 mine-alternative=X
 
@@ -113,9 +112,9 @@ order-to-follow-alternative=CONTROL + LEFTBRACKET
 
 ;This is an additional keybind for a mouse action.
 build-ghost-alternative=SHIFT + LEFTBRACKET
-
-[sound]
-
+```
+### [sound]
+```
 ; We make walking sounds louder because they need to stand out.
 walking-sound-volume=1.000000
 
@@ -125,9 +124,9 @@ music-volume=0.100000
 
 ; This setting make mod sounds work independent of the zoom level.
 zoom-volume-coefficient=0.0000
-
-[graphics]
-
+```
+### [graphics]
+```
 ;High graphics settings can be demanding, but if you're streaming it will look nicer.
 ;Options: high, normal
 graphics-quality=normal
@@ -156,6 +155,7 @@ show-inserter-shadows=false
 
 ; This is set to false to improve performance.
 full-color-depth=false
+```
 
 # Creating a new game
 You can create a new Freeplay Mode game from the launcher. This is the most popular Factorio game mode by far, and it is the only supported mode. For every new game, a new world map is generated using a randomly chosen map seed number. You can generate the same map again if you use the same seed number. There are also several map settings that can be chosen, but to make the setup easier, you can simply choose from among the map presets.
