@@ -1,23 +1,23 @@
-# About Factorio Access unique features list - Last updated February 5th, 2024
+# About Factorio Access unique features list - Last updated April 14th, 2024
 Some features of the Factorio Access mod are unique to it. In general, the mod design aims to keep the experience as vanilla as possible and so these unique features are meant to be alternatives to the vanilla features that depend on vision. All such unique features are or will be listed and explained on this page. Note that some of these features have custom sounds and visualizations of their own so that they can be identified more easily.
 
 # General
 ## Custom Factorio launcher
-Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports game configuration, map setup, savegame loading, and multiplayer setup. It is smoother to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher is also how the game connects with the system vocalizer. Read more about the launcher in [its own page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
+Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports game configuration setup, map setup, savegame loading, toggling mods on or off, and multiplayer setup. It is smoother to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher is also how the game connects with the system vocalizer. Read more about the launcher in [its own page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
 
 ## Game configuration differences
-Some of the game configuration settings need to be overwritten for the mod to work successfully. This mainly includes keyboard changes, as described below. Other changes include settings related to updating the game and the mods list, and these settings are not accessible to the mod's players. In addition, the mod turns down the game's graphics settings to enhance the performance, but this can be safely reverted from graphical menus for users who prefer higher graphics settings.
+Some of the game configuration settings need to be overwritten for the mod to work successfully. This mainly includes keybind changes, as described below. Other changes include settings related to updating the game's mods. In addition, the mod turns down the game's graphics settings to enhance the performance, but this can be safely reverted from graphical menus for users who prefer higher graphics settings.
 
 ## Keybind differences
-Many keyboard shortcuts for opening graphical menus need to be disabled by the mod so that the keys can be used for mod features. However, the graphical menus opened by these shortcuts can still be opened using graphical buttons on screen. The mod also uses the keyboard for game inputs that normally depend on the mouse, which can thus be ignored almost entirely.
+Many keyboard shortcuts for opening graphical menus need to be disabled by the mod so that the keys can be used for mod features. However, the graphical menus opened by these shortcuts can still be opened using graphical buttons on screen. The mod also uses the keyboard for game inputs that normally depend on the mouse, which can thus be ignored almost entirely. 
 
 ## Mod tutorial
-As of version 0.7.0, the mod has its own tutorial system. The tutorial gradually introduces the game from the mod's context, explaining mod features and game features in an ordered set of steps. The steps are divided into chapters for easy navigation, and the tutorial covers the first few hours of the game up until automating the first science pack's production. Uniquely, the mod tutorial gives the player some salvaged rocket fuel at the start of the game to explain building interactions before moving onto locating and mining coal. This also makes up for lost time by keeping buildings refueled while other controls are being introduced.
+The mod has its own tutorial system, which gradually introduces the game from the mod's context, explaining mod features and game features in an ordered set of steps. The steps are divided into chapters for easy navigation, and the tutorial covers the first few hours of the game up until automating the first two science packs' production. Uniquely, the mod tutorial gives the player some salvaged coal at the start of the game to explain building interactions before moving onto the topic of locating and mining coal.
 
 The mod tutorial also includes tips and tricks sections, similar to the same feature being provided visually by the game.
 
 ## Demo maps
-The mod releases include some demo maps, where already built factory areas can be found and explored in detail. The demo maps are important for understanding machines in action and in correct configurations. This is similar to how official tutorial levels include some partially destroyed factory areas. In addition, this is an alternative to exchanging screenshots to explain basic designs.
+The mod releases include some demo map scenarios, where already built factory areas can be found. The demo maps allow observing machines in action and in valid configurations. This is similar to how official tutorial levels include some partially destroyed factory areas. In addition, this is an alternative to exchanging screenshots to explain basic designs.
 
 ## Localization
 Vanilla Factorio is very extensively localized and the mod uses the localized names of objects when it can. However, apart from the launcher and some basic interactions, the mod is only partially open to localization. This is being improved gradually, and the actual translations of mod content are being worked on by volunteers in the community. 
@@ -25,11 +25,11 @@ Vanilla Factorio is very extensively localized and the mod uses the localized na
 ## Extra item info
 Pressing the "Y" key when examining an item in the character menu reads a short description of it. This feature is thanks to the team writing and integrating the short descriptions for every item. The feature is meant to provide the kind of information that is normally obtained through visual observation of the item and its behavior.
 
-## Walking over pipes and under single-tile electric poles.
-In vanilla, you cannot walk over pipes and you need to navigate around them or move parts of them underground. Since you tend to need a lot of pipes, some popular Factorio mods include making pipes walkable. We believe that this mod would greatly benefit from it too. Meanwhile, walking past one-tile electric poles is already easy in smooth walking mode, and so we wanted to make it easy to do in every walking mode, and so we removed the already-small collision boxes for them.
+## Walking over pipes and past single-tile electric poles and inserters
+In vanilla, you cannot walk over pipes and you need to navigate around them or move parts of them underground. Since you tend to need a lot of pipes, some popular Factorio mods include making pipes walkable. We believe that this mod greatly benefits from it too. Meanwhile, walking past one-tile electric poles and inserters is already easy in smooth walking mode, and so we wanted to make it easy to do in every walking mode, and so we removed the already-small collision boxes for them.
 
 ## Vanilla Mode
-This mode exists for players who want to use the mod to play multiplayer with friends, but also want to keep the Vanilla Factorio experience. Several mod features are disabled, such as the narrator and the mod cursor.
+This mode exists for players who want to use the mod to play multiplayer with friends, but also want to keep more of the Vanilla Factorio experience. Several mod features are disabled, such as the narrator and the mod cursor.
 
 # Navigation
 ## Map coordinates
@@ -62,28 +62,34 @@ Teleportation is the alternative to visually checking your path or map in order 
 
 The fast travel menu also has the benefit of saving locations of interest to visit again later, which is an alternative to the vanilla game's map pins feature.
 
-# Cursor features
-## The mod cursor lock
-The mod uses its own cursor for every mouse-based action including entity selection in the world and creating building previews. The mouse pointer is locked by the mod to follow the mod cursor so that it displays building previews correctly. This arrangement allows selecting entities correctly, even when the selected location is not on the screen. If desired, the mouse pointer can be unlocked and used for selection either in Vanilla Mode or temporarily by middle clicking the mouse.
+## Autonomous walking
+Using the integrated Kruise Kontrol mod, the player is able to specify a point and the character runs to it themselves. This is a recently added alternative to teleporting. The character will clear trees and other simple obstacles in their path.
+
+# Cursor features, including building and mining
+## The mod cursor
+The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews. The mouse pointer is locked by the mod to follow the mod cursor so that it displays building previews correctly. This arrangement allows selecting entities correctly, even when the selected location is not on the screen. If desired, the mouse pointer can be unlocked and used for selection either in Vanilla Mode or temporarily by middle clicking the mouse.
 
 When the mod cursor is not on screen, the mouse pointer is brought to the center of the screen. Therefore some late game features still require correct cursor adjustment for them to be used remotely, but this will be worked on later.
 
+## Remote View
+The mod's version of Map View is remote view, which simply locks the camera to the cursor instead of the character. It can be used for remote interactions such as placing blueprints or examining distant areas.
+
 ## Building previews
-In the mod, a building can either be dropped directly in front of the character, or it can be precisely placed using the mod cursor. When the building is held by the mod cursor, it is always held by its top left corner. The vanilla game holds buildings from the center, and so we force the mouse pointer to offset itself to correctly follow the mod cursor. 
+In the mod, a building can either be dropped directly in front of the character, or it can be precisely placed using the mod cursor. When the building is held by the mod cursor, it is always held by its north west corner, for ease of use. The vanilla game holds buildings from the center, and so we force the mouse pointer to offset itself to correctly follow the mod cursor while drawing building previews. 
 
 ## Rotating previews and buildings
 Cursor rotation behavior cannot be directly read by the mod. Therefore the mod predicts the rotation behavior and acts accordingly. The mod is always consistent with the building rotation information that it reads out, but it can sometimes lose synchronization with the mouse pointer previews. This can be restored by using the pipette tool, which guarantees synchronization.
 
 ## Build area clearing
-When a previewed building is going to be placed, the mod automatically clears obstacles in the build preview area for you. The obstacles include trees, rocks, items on the ground, and remnants, but not built structures or structures that need to be removed using special tools. This clearing feature is used a little more aggressively when building rail structures because of their complex shapes.
+When a previewed building is going to be placed, the mod automatically mines up obstacles in the build preview area for you. The obstacles include trees, rocks, items on the ground, and remnants, but not built structures or structures that need to be removed using special tools. This clearing feature is used a little more aggressively when building rail structures because of their complex shapes.
 
 ## Building nudging
-The mod offers the option to nudge placed buildings by 1 tile to the side, if the new spot is a valid building location. This is essentially the same as rapidly picking them up and putting them down one tile to the side.
+The mod offers the option to nudge placed buildings to the side by 1 tile at a time, if the new spot is a valid building location. This is essentially the same as rapidly picking up and putting down a building one tile to the side.
 
 ## Build lock mode
 In this mode, items are placed down behind the player as they walk or as they move the cursor. This is the alternative to building by dragging the cursor using the mouse. The building previews are adjusted to match this.
 
-## Group mining and obstacle clearing
+## Area mining and obstacle clearing
 When you press SHIFT + X on an empty tile, this feature lets you instantly mine up obstacles like trees, rocks, and ground items within a 5 tile radius. It also clears away tree stumps and scorch marks. Hunting down the precise locations of these objects is time consuming without visual assistance and so this feature provides a shortcut for that. 
 
 ## Instant mining tool
@@ -94,6 +100,12 @@ The mod allows building underground belt chutes without having to rotate the cur
 
 ## Offshore pump building assistance
 In the mod, when you try to place an offshore pump near water, the game automatically find and lists valid locations, starting from those nearest to you. Upon selecting an option, the pump is automatically placed. This feature is an alternative to to the visual overlay that shows which pump placements are valid.
+
+## Steam engine building assistance
+Steam engine placement is very precise in a way that is not required from mod players until much later in the game. Therefore we added the optional shortcut to press a keybind and make the mod place a steam engine by itself in front of an available boiler.
+
+## Autonomous building and mining
+Using the integrated Kruise Kontrol mod, simple bulk actions such as building over ghost markers, removing marked buildings, chopping nearby trees, and mining ores by hand, can all be done autonomously.
 
 # Menus
 Most if not all menus created for the mod draw an icon both on the player's graphical interface and above the player's character on the map. This is for easy visual following of the mod-specific menus being used.
@@ -108,7 +120,7 @@ Players of the mod can cycle through the crafting recipe lists and the tabs of t
 The technology menu is also accessed from the character menu, although the graphical interface for the vanilla tech tree is not shown. Therefore a player may be browsing technologies while the screen shows only the character inventory. The current technology menu in the mod simply lists which technologies are available, locked, or completed. For each technology in the three lists, information such as the cost, the prerequisite technologies, and the description can be learned. Players can check ongoing research progress at any time by pressing "T". Meanwhile, the visual technology tree can be accessed and navigated using the graphical buttons as usual. 
 
 ## Chest inventories
-Currently, chests in the mod have inventory row lengths of 8 so that they can be navigated easily, due to having capacities that are multiples of 8. This does not match with the vanilla chest GUI inventory rows that have a length of 10.
+Currently, chests in the mod have inventory row lengths of 8 so that they can be navigated easily, due to having capacities that are multiples of 8. This does not match with the vanilla chest GUI inventory rows that have a length of 10. Chest inventory slots can be locked in the mod using keybinds instead of the mouse.
 
 ## Warnings menu
 The warnings menu opens when you press "P". The menu allows navigating between buildings that are giving warnings using a list like the scanner results list. Many of the warnings match the warnings made by the game using flashing visual icons.
@@ -159,6 +171,11 @@ The mod makes trains honk when you are manually driving towards a closed rail si
 ## Stop on Red mod integration
 The mod release packages now include the mod Stop on Red by DaveMcW. The mod makes manually driven trains brake when approaching closed rail signals. This serves as a safety feature, as an alternative to visual observation of signals.
 
+# Driving assistance
+## Car driving
+The mod has a driving system where the object ahead of you beeps at a frequency that explains how close it is. Furthermore, autonomous driving at various levels has been added thanks to integrating other mods such as Vehicle Snap, Pavement Driving Assist, and Kruise Kontrol.
+
+
 # Combat
 
 ## Enemy proximity alerts
@@ -166,6 +183,9 @@ Depending on how close a player is to the nearest enemy, an alert sound plays. T
 
 ## Gun aim lock assist tool
 Some guns in the game automatically aim at enemies for you. Others allowed only shooting freely at the cursor. We have added automatic aiming assistance for all guns, and we added a sound cue to indicate when the aim has locked.
+
+## Autonomous combat
+Using the integrated Kruise Kontrol mod, the player is able to specify an enemy and the character fights enemies in that area by themselves.
 
 ## Building damaged or destroyed alert sounds
 These audio alerts read out damaged or destroyed building locations, as an alternative to the visually drawn arrows and icons used to show damaged or destroyed buildings in the vanilla game.
