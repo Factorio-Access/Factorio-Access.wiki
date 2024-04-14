@@ -1,6 +1,8 @@
 # About other mods
 The Factorio community has created many mods using the API tools used to build the Access mod. This mod is not guaranteed to be compatible with other mods. You have go on a case by case basis. Ensuring compatibility may require anything between zero changes and rewriting half of the mod. We welcome players to test other mods and give us feedback so that we can extend this page, where we list compatible other mods.
 
+Most mods can be found on the official mod portal, [linked here](https://mods.factorio.com/). Factorio Access is now listed on the mod portal as well, but setting it up fully requires you to install and use the mod's own launcher, which is not included in the mod portal version.
+
 # List of Soft Dependent Mods - Last Updated April 13th, 2024
 These mods have been integrated into the access mod such that they are required for using some of the functions such as the driving assistant. However, the Access Mod can be used without them.
 
