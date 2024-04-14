@@ -11,6 +11,152 @@ If you want to configure the game differently, you can directly edit or delete y
 
 You can also edit the config file yourself line by line using a text editor such as Notepad. In this file, if a line has a semicolon character at the start, it is a comment only and the game ignores it. Some of the comments offer basic info about the settings, but generally you need to know what you are doing. When editing this file, if you want to explore the proposed mod settings and their explanations again, you can find the relevant files inside the "config changes" folder, which has the following path under the main Factorio data folder: "mods\FactorioAccess\config_changes".
 
+## Full list of configuration changes, as of update 0.10.1
+Note: This section is formatted to match the config ini file of the game. The words inside square brackets are settings category names. Lines with semicolons are comments about the settings changes being made, and the lines with equals signs are settings being overwritten.
+
+[other]
+
+;The GUI update checking interrupts the launch flow.
+;Updating will soon be available from launcher.
+check-updates=false
+
+; This setting normally makes newly installed mods enable themselves, including Factorio Access and compatible mods.
+; Due to how Factorio Access is organized, the setting always enables all installed mods.
+; If you have incompatible mods installed, whether they are activated or not, you should set this to false.
+enable-new-mods=true
+
+[interface]
+
+; This is a graphical setting only. Only one quickbar can be used at a time in the mod, so displaying only one at a time would make good parity.
+active-quick-bars=1
+
+; This is a graphical setting only. It resizes the shortcut bar to match the suggested quickbar size.
+shortcut-bar-rows=1
+
+; Set this to true if you use the smart pippette tool and you prefer to get a ghost version of an entity in hand when you have zero units of it in your inventory.
+pick-ghost-cursor=false
+
+; This is set to false because this particular system is graphical and not accessible and it leads to visual clutter.
+show-tips-and-tricks-notifications=false
+
+; This is set to false because this particular system is graphical and not accessible and it leads to visual clutter.
+enable-recipe-notifications=false
+
+
+[controls]
+
+;This is an additional keybind for a mouse action.
+mine-alternative=X
+
+;This is an additional keybind for a mouse action.
+copy-entity-settings-alternative=SHIFT + RIGHTBRACKET
+
+;This is an additional keybind for a mouse action.
+paste-entity-settings-alternative=SHIFT + LEFTBRACKET
+
+; We remove this keybind to make our mod features use it.
+; F1 is used by the mod for manual saving.
+controller-gui-logistics-tab=
+
+;This is an additional keybind for a mouse action.
+fast-entity-transfer-alternative=CONTROL + LEFTBRACKET
+
+;This is an additional keybind for a mouse action.
+fast-entity-split-alternative=CONTROL + RIGHTBRACKET
+
+; We remove this keybind to make our mod features use it. 
+; The mod uses X for mining.
+rotate-active-quick-bars=
+
+; We remove this keybind to make our mod features use it.
+; The mod uses T to give time and technology progress info.
+; In vanilla mode it works as it usually does.
+open-technology-gui=
+
+; We remove this keybind to make our mod features use it.
+; P is used for the warning menu. 
+; You can use top-right screen graphical buttons to open this graphical menu.
+production-statistics=
+
+; We remove this keybind to make our mod features use it.
+; You can use top-right screen graphical buttons to open this graphical menu.
+logistic-networks=
+
+; We remove this keybind to make our mod features use it.
+; V is used for the fast travel menu. You can instead disconnect a vehicle by selecting it with the cursor and pressing SHIFT + G.
+disconnect-train=
+
+;This control has been restored to the default after earlier changes.
+clear-cursor=Q
+
+;This control has been restored to the default after earlier changes.
+smart-pipette=Q
+
+; We remove this keybind to make our mod features use it.
+; The graphical map can still be opened by clicking on the graphical minimap.
+toggle-map=
+
+; We remove this keybind to make our mod features use it.
+; You can use top-right screen graphical buttons to open this graphical menu.
+toggle-blueprint-library=
+
+; We remove this keybind to make our mod features use it.
+; You can use top-right screen graphical buttons to open this graphical menu.
+open-trains-gui=
+
+; We remove this keybind to make our mod features use it.
+; The ESCAPE key can still be used to pause the game.
+pause-game=
+
+; This control adds an additional way to use this input
+order-to-follow-alternative=CONTROL + LEFTBRACKET
+
+;This is an additional keybind for a mouse action.
+build-ghost-alternative=SHIFT + LEFTBRACKET
+
+[sound]
+
+; We make walking sounds louder because they need to stand out.
+walking-sound-volume=1.000000
+
+; We turned down the music volume. It is nice but a bit hard to hear over.
+; You can turn it off completely by setting this value to 0.
+music-volume=0.100000
+
+; This setting make mod sounds work independent of the zoom level.
+zoom-volume-coefficient=0.0000
+
+[graphics]
+
+;High graphics settings can be demanding, but if you're streaming it will look nicer.
+;Options: high, normal
+graphics-quality=normal
+
+;These simulations make noise and can be highly distracting.
+;They would start playing before launching multiplayer or contiuing your previous session.
+show-game-simulations-in-background=false
+
+; If you set this to true, the game will boot much faster in general but it will take 2-5 GB of extra hard disk space.
+cache-sprite-atlas=false
+
+; This is set to false to improve performance.
+show-smoke=false
+
+; This is set to false to improve performance.
+show-decoratives=false
+
+; This is set to false to improve performance.
+show-particles=false
+
+; Options: true, false (minimal effect on performance)
+; show-item-shadows=true
+
+; This is set to false to improve performance.
+show-inserter-shadows=false
+
+; This is set to false to improve performance.
+full-color-depth=false
+
 # Creating a new game
 You can create a new Freeplay Mode game from the launcher. This is the most popular Factorio game mode by far, and it is the only supported mode. For every new game, a new world map is generated using a randomly chosen map seed number. You can generate the same map again if you use the same seed number. There are also several map settings that can be chosen, but to make the setup easier, you can simply choose from among the map presets.
 
