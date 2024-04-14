@@ -12,7 +12,7 @@ If you want to configure the game differently, you can directly edit or delete y
 You can also edit the config file yourself line by line using a text editor such as Notepad. In this file, if a line has a semicolon character at the start, it is a comment only and the game ignores it. Some of the comments offer basic info about the settings, but generally you need to know what you are doing. When editing this file, if you want to explore the proposed mod settings and their explanations again, you can find the relevant files inside the "config changes" folder, which has the following path under the main Factorio data folder: "mods\FactorioAccess\config_changes".
 
 ## Full list of configuration changes, as of update 0.10.1
-Note: This section is formatted to match the config ini file of the game. The words inside square brackets are settings category names. Lines with semicolons are comments about the settings changes being made, and the lines with equals signs are settings being overwritten.
+Note: This section is formatted to match the config ini file of the game. The words inside square brackets are settings category names. Lines with semicolons are comments about the settings changes being made or suggested. The lines with equals signs are the settings being overwritten with the recommended values. Some of these changes are optional, and so you can decide for each case separately.
 
 ### [other]
 ```
@@ -25,6 +25,8 @@ check-updates=false
 ; If you have incompatible mods installed, whether they are activated or not, you should set this to false.
 enable-new-mods=true
 ```
+Note: With the recent addition of the ability to toggle mods on or off from the launcher, this setting be set to false in future updates, making things easier for players with lots of mods installed.
+
 ### [interface]
 ```
 ; This is a graphical setting only. Only one quickbar can be used at a time in the mod, so displaying only one at a time would make good parity.
