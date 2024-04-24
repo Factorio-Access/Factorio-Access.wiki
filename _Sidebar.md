@@ -28,9 +28,9 @@
 
 [Releases Page](https://github.com/LevFendi/Factorio-Access/releases)
 
-[Beta Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
+[Beta Mod Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
 
-[Mod Main Page, now outdated](https://github.com/Factorio-Access/Factorio-Access/)
+[Alpha Mod Main Page, now outdated](https://github.com/Factorio-Access/Factorio-Access/)
 
 [Chapter 1 - Gameplay basics](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-1-%E2%80%90-Gameplay-basics)
 
