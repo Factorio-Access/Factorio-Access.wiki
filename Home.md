@@ -80,6 +80,8 @@ In addition, we have some non-chapter pages that cover other information about t
 
 * [A10 - About Game Sounds](https://github.com/Factorio-Access/Factorio-Access/wiki/About-Game-Sounds)
 
+* [A11 - Tutorial Transcript](https://github.com/Factorio-Access/FactorioAccess/wiki/Tutorial-Transcript)
+
 * [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
 
 * [Beta Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
