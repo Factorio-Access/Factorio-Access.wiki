@@ -102,7 +102,7 @@ When preparing to automate trains, you will need to unlock and place rail signal
 
 # Accessibility of Railways: Vanilla Factorio Versus Factorio Access
 
-Accessibility for trains has been developed in phases. As of Version 0.4.9, most features about trains have been made accessible. You can even build custom train schedules and multi-train systems. Some restrictions still exist, such as not being able to freely place regular rail signals or not being able to use circuit networks at train stations.
+Accessibility for trains has been developed in phases. As of Version 0.10, most features about trains have been made accessible. You can even build custom train schedules and multi-train systems. Some accessibility improvements are still needed, such as support for more junction types.
 
 ## Accessibility of rail placement
 
@@ -116,26 +116,26 @@ Building a rail system starts by placing down a single unit of straight rail. Th
 After placing a train stop, vanilla Factorio offers visual cues about the spaces where a stopped train's wagons would be located along the station. Factorio Access has implemented a similar system for straight rails where "station spaces" are read out. These spaces are used to decide where to place inserters or pumps to load or unload a stopped train.
 
 ## Accessibility of manual train driving
-Train driving in Factorio Access has the same keyboard controls as vanilla Factorio. An additional tool provided is the rail analyzer, activated with the J key. The analyzer reads out the structures ahead along the rails, as well as the distance to them. You can use this for aligning with a train station or selecting a direction of travel at a rail fork.
+Train driving in Factorio Access has the same keyboard controls as vanilla Factorio. An additional tool provided is the rail analyzer, activated with "SHIFT + J". The analyzer reads out the structures ahead along the rails, as well as the distance to them. You can use this for aligning with a train station or selecting a direction of travel at a rail fork.
 
 ## Accessibility of automatic trains and schedule building 
 A train's schedule can be configured using its graphical menu in the vanilla game. Factorio Access provides an audio version of the train menu. In this menu the train schedule can be read and the instant-scheduling tool can be used to build a simple schedule in one click. For more complex train schedules, the mod uses the train stop menus instead. The mod menu also supports the feature of automatic travel to a temporary stop.
 
 ## Accessibility of railway safety
-For avoiding other trains as you drive, Vanilla Factorio relies of visual observation of your surroundings and rail signals. Factorio Access uses a combination of rail safety tools. First of all, we have integrated the Stop On Red mod so that manually driven trains at closed rail signals stop by themselves unless you force them through. They also honk briefly at these stopping points, and they honk loudly when they are at high risk of crashing into another train. However, trains can not detect vehicles or players crossing their rails.
+For avoiding other trains as you manually drive, Vanilla Factorio relies of visual observation of your surroundings and rail signals. Factorio Access uses a combination of rail safety tools. First of all, we have integrated the "Stop On Red mod" so that manually driven trains at closed rail signals stop by themselves unless you hold down the acceleration key for several seconds to force them through. 
 
-On the other hand, players on rails with moving trains nearby can hear rail crossing alerts depending on the level of risk. This prevents the need for visual observation along the rail.
+Manually driven trains also have three types of collision alerts: First, they also honk briefly at the closed rail signals they stop at. Second, they also honk loudly when they are at high risk of crashing into another train because they share a rail block. Thirdly, the collision proximity alert beeping system is used to warn about any entities on the rails directly ahead or behind the train. The beeping frequency is proportional to the proximity, and the beeping entity ahead can be identified by pressing "J". 
 
-Rail signals, as railway safety tools, are also accessible as discussed below.
+As a safety feature for players walking on rails, rail crossing alert beeps are played, with greater frequency if a collision is more likely. This prevents the need for visual observation along the rail.
+
+Rail signals, as built-in railway safety tools for automatic trains, are also accessible in the mod, as discussed below.
 
 
 ## Accessibility of rail signals 
 
-Vanilla Factorio allows placing rail signals or rail chain signals freely and individually, using the mouse and visual cues. It allows you to define one way rails or design complex junctions but you have to visually analyze the rail systems carefully in order to avoid invalid rail blocks, or deadlocks, or train crashes. 
+Vanilla Factorio allows placing signals individually, using the mouse and visual cues. Factorio Access allows placing signals only in pairs, but one signal in a placed pair can be manually mined.
 
-Factorio Access provides a simplified and restricted form of signal placement where you can place pairs of chain signals on any straight mid rail. This also provides a lot of freedom but it does not include one-way rails or regular rail signals. In exchange, this design minimizes the chances of having deadlocks.
-
-However, in order to use some of the advantages of regular rail signals and one-way rails (like support for high traffic) without having the drawbacks (discussed above), Factorio Access allows building rail bypass junctions, where a two-way rail is divided into two one-way rails that continue uninterrupted until the next bypass junction. The bypass areas can form the high-traffic segments of a rail system.
+While regular rail signals can be placed and individual signals can be set up as described earlier, it is strongly recommended that you use pairs of rail chain signals in almost every case, because this design minimizes the chances of having deadlocks or train crashes, even though it makes train systems slower.
 
 # Building rail systems
 
@@ -149,15 +149,17 @@ The second option is the rail appender tool, which is used most often. You can u
 
 The third option is the railway structure building menu, which is for building rail turns, train stops, and rail forks. The menu is opened by pressing "SHIFT + LEFT BRACKET" on an end rail in front of you. Then you can go down the menu to select the structure of your choice using "W", "S", and "LEFT BRACKET". The structure builder tool then places all the objects in the correct orientation for you, with the originally selected rail as its anchor point. Note that you cannot build a structure unless you have enough items for it in your inventory. The tool also clears away obstacles in the building area for you, such as trees and rocks.
 
+It is also worth noting that the rail planner options to build 45 degree turns have a shortcut: Select an end rail and press "CONTROL + LEFT" or "CONTROL + RIGHT" to quickly try building a 45 degree turn towards the respective direction.
+
 ## Connecting two independent rail segments
 
 If you build two independent rail segments and you want to connect them end-to-end, the easiest way to do so is to connect them when they are both vertical or both horizontal and along the same co-ordinate axes. You can then append rails to either segment until the last appended rail connects them.
 
-For both rails to find the same co-ordinate axes, you may need to delete and relocate some rail segments to make the turns align correctly.
+For both rails to reach the same co-ordinate axes, you may need to delete and relocate some rail segments to make the turns align correctly.
 
 ## Building rail intersections
 
-A rail intersection forms when two independent rail segments cross over each other. This can happen while using the rail appending tool and so it does not require placing a structure. You can have many intersections in the same area but be aware that only one train can safely pass through an intersection at a time. To make a rail intersection safe, you need to add pairs of rail chain signals on all 4 rail segments around the intersection. Otherwise automatic trains using the intersection will ignore each other and possibly crash.
+A rail intersection is formed when two independent rail segments cross over each other. This can happen while using the rail appending tool and so it does not require placing a structure. You can have many intersections in the same area but be aware that only one train can safely pass through an intersection at a time. To make a rail intersection safe, you need to add pairs of rail chain signals on all 4 rail segments around the intersection. Otherwise automatic trains using the intersection will ignore each other and possibly crash.
 
 ##  Building multi-train systems using forks and intersections
 
@@ -171,11 +173,11 @@ In practice, the bypass zone is supposed to replace a part of the long two-way r
 At the bypass junction a regular two-way rail splits and/or merges into a pair of parallel one-way rails. The one-way exit rail of the bypass junction is the only place in the mod (for now) that allows regular rail signals and one-way rails, because the bypass system is a reliable way to use their advantages without causing any deadlocks.
 
 ## Rail signal logic explained
-Rail signals (and rail chain signals) work by splitting rail systems into signal blocks. Every time you place a rail signal or a pair of them onto a rail unit, all the rails in front of the unit become one signal block and all the rails behind the unit become the other block. The other ends of the newly divided signal blocks are defined by either end rails or by other rail signals.
+Rail signals (and rail chain signals) work by splitting rail systems into signal blocks. Every time you place a rail signal or a pair of them onto a rail unit, all the rails in front of the unit become one signal block and all the rails behind the unit become the other block. The other boundaries of the newly divided signal blocks are defined by either end rails or by other rail signals.
 
-Every signal block can be filled by only one train at a time, while one train can fill multiple blocks at the same time if it is touching them all. The key behavior for signals is that when the block in front of a rail signal is full, the rail signal will automatically become closed. Every automatic train checks the rail signals before passing them and trying to enter their rail blocks. This allows for trains to wait for blocks to be empty before trying to go in, and that in turn means that trains can share rail blocks by going one at a time without crashing into each other.
+Every signal block can be filled by only one automatic train at a time, while one train can fill multiple blocks at the same time if it is touching them all. The key behavior for signals is that when the rail block in front of a rail signal is full, the rail signal will automatically become closed. Every automatic train checks the rail signals before passing them and trying to enter their rail blocks. This allows for trains to wait for blocks to be empty before trying to go in, and that in turn means that trains can share rail blocks by going one at a time without crashing into each other.
 
-The above explanation works for both rail signals and rail chain signals. However, rail chain signals have the additional feature of checking the signals at the other ends of their rail blocks in addition to monitoring their own rail blocks. This means that if all the signals at the other end of the chain signal's rail block are closed, the chain signal itself will close too and thus pretend like its block is full. These kinds of checks make sure that trains do not enter an important area with multiple blocks, unless it is certain that it will be able to get out. This massively helps with preventing deadlocks, which occur when trains get stuck waiting for each other in a loop that cannot solve itself.
+The above explanation works for both rail signals and rail chain signals. However, rail chain signals have the additional feature of checking the signals at the other ends of their rail blocks in addition to monitoring their own rail blocks. This means that if all the signals at the other end of the chain signal's rail block are closed, the chain signal itself will close too and thus pretend like its own block is also full. These kinds of checks make sure that trains do not enter an important area with multiple blocks unless it is certain that it will be able to get out. This massively helps with preventing deadlocks, which occur when trains get stuck waiting for each other in a loop that cannot solve itself.
 
 Based on the above explanation, if we consider how Factorio Access almost exclusively uses rail chain signals, this shows that the entire rail system is being treated as an important area, except for the end rail segments where usually the train stops are placed. This allows a lot of safety checks but also it causes a lot of waiting and that is why rail bypasses are useful.
 
@@ -183,6 +185,8 @@ Based on the above explanation, if we consider how Factorio Access almost exclus
 * Pairs of rail chain signals need to be placed on every rail segment before and after every fork and intersection.
 * When building parallel rail segments, it is recommended to have at least 4 tiles of space between them in order to leave space for infrastructure such as rail signals, connecting rails, or crossing buildings. This is automatically enforced for the rail appending tool.
 * If you build a rail bypass junction, make sure the one-way segments are longer than the longest train in the rail system, and connect the segments only to another rail bypass junction, without forking them or ending rail lines with them.
+* A train station can have a terminus design, where it marks the end of a rail line. A terminus design requires an automatic train to have locomotives on both ends so that it can drive forward both into the station and drive forward out of the station.
+* A train station can have a roll-on roll-off design, where it is on the middle of the line. A RO-RO design requires placing specifically regular rail signals after the station so that automatic trains can work correctly.
 
 # Building train stations
 
