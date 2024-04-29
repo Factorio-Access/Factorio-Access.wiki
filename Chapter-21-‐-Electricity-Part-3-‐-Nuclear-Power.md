@@ -94,4 +94,9 @@ This setup uses looping belts to feed the centrifuge output back into it. Splitt
 8. Do the same for the other looping belt.
 9. The system will begin to run when there are 40 units Uranium 235 in the centrifuge. It takes the system about 1.5 hours to become self-sufficient after that, but you can put speed modules in the centrifuge or supply more Uranium-235 at the start to make it self-sufficient faster.
 
+# More resources about nuclear power
+* [Tutotial page on the official wiki](https://wiki.factorio.com/Tutorial:Nuclear_power) - A guide page from the official wiki.
+* [Nuclear Energy and You](https://alt-f4.blog/ALTF4-57/) - A guide from the Alt-F4 community fan blog.
+* [Factorio Nuclear Power Plant Calculator](https://factorio-nuclear-power-plant.netlify.app/) - A web calculator that has a cell grid on the left side, where you click on a cell to add or remove a nuclear reactor. On the right side it outputs the numerical results for the power output and the numbers of machines needed to build the power plant.
+
 # [Next Page: Chapter 22 - Armor equipment and guns](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-22-%E2%80%90-Armor-equipment-and-guns)
