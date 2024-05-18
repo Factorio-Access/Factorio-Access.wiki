@@ -3,7 +3,7 @@ The Factorio community has created many mods using the API tools used to build t
 
 Most mods can be found on the official mod portal, [linked here](https://mods.factorio.com/). Factorio Access is now listed on the mod portal as well, but setting it up fully requires you to install and use the mod's own launcher, which is not included in the mod portal version.
 
-# List of Soft Dependent Mods - Last Updated April 13th, 2024
+# List of Soft Dependent Mods - Last Updated May 18th, 2024
 These mods have been integrated into the access mod such that they are required for using some of the functions such as the driving assistant. However, the Access Mod can be used without them.
 
 ## Stop on Red
@@ -23,7 +23,7 @@ Introduces a driver assistance system for cars and tanks that autonomously follo
 [Bugfixed version link here](https://mods.factorio.com/mod/Kruise_Kontrol_Updated) . By EliteHunter.
 Allows you to point to a location and make the character automatically run or drive to it. Also has other automatic actions based on what you point at, such as filling in ghosts or cutting trees.
 
-# List of Fully Compatible Mods - Last Updated April 7th, 2024
+# List of Fully Compatible Mods - Last Updated May 18th, 2024
 These mods work without any issues.
 
 ## AAI Containers & Warehouses 
@@ -37,6 +37,10 @@ These machines are added to the end of a transport belt and they load them into 
 ## Void Chest Plus
 [Mod portal link here](https://mods.factorio.com/mod/VoidChestPlus). By Optera. 
 Everything you move into this chest either by hand or via inserters is gone forever. Useful for getting rid of unwanted byproducts.
+
+## BZ Mods
+[Forum page link here](https://forums.factorio.com/viewtopic.php?f=190&t=98515). By Brevven.
+Each of these mods adds a new type of resource to the game. The recipes involving the resources replace or extend some of the vanilla recipes but the general concept is the same. You can pick individual mods or it is simpler to select one of the BZ Bee modpacks according to the level of complexity you want to add. Note: Compatibility has not been tested for the more complex features, but we can work on any issues upon request.
 
 # Other Mods
 Interested about another mod? You can download and install it from the mod portal to test it. Please then let us know about it on our [Discord server](https://discord.gg/5EbxnhN5Zp). If the mod is compatible or can be made compatible, we can work on it and add it to this list.
