@@ -54,10 +54,11 @@ Interested about another mod? You can download and install it from the mod porta
 # How to install a compatible mod
 1. Go to the mod portal page for this mod.
 2. Go to the "Downloads" tab and download the latest version's zip folder.
-4. If this mod or modpack has other mods listed as required dependencies, go to their own pages and download them as well. Note that some other mods may be listed on the same page as optional dependencies or incompatible mods.
-5. Move your zip files into the "mods" folder under the main Factorio folder. This mods folder should already have the FactorioAccess folder and maybe other mod zip files. You do not need to unzip any mods.
-6. Run the Factorio Access launcher and from the mods menu, check that the mods you want have been enabled.
-7. All done!
+4. Go to the "Dependencies" tab to check whether this mod has other mods listed as required dependencies. Note that this tab lists optional dependencies below the required dependencies using the question marks, and also conflicting dependencies below them using exclamation marks. Optional dependencies can be ignored and conflicting dependencies need to be avoided.
+5. For each required dependency mod, repeat steps 1 through 4.
+6. Move your zip files into the "mods" folder under the main Factorio folder. This mods folder should already have the FactorioAccess folder and maybe other mod zip files. You do not need to unzip any mods.
+7. Run the Factorio Access launcher and from the mods menu, check that the mods you want have been enabled.
+8. All done!
 
 # How to disable or remove a mod
 You can disable a mod from the launcher menu. Also, you can fully remove a mod by deleting its zip file, but this will also delete the modded content from your save game. It might also damage your save game if the mod is complex and changes a lot of things when installed.
