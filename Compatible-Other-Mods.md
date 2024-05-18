@@ -45,7 +45,8 @@ Each of these mods adds a new type of resource to the game. The recipes involvin
 * [BZ Bee: Electronics](https://mods.factorio.com/mod/bzbelectronics): Mod pack including Graphite & Diamonds, Tin, and Natural Gas. Together these mods modify many recipes, including green circuits.
 * [BZ Bee: Intermediates](https://mods.factorio.com/mod/bzbintermediates): Mod pack including Zirconium, Silica & Silicon, Aluminum, and Foundry. Modifies much of the early game and production chains throughout.
 * [Very BZ](https://mods.factorio.com/mod/bzvery): Mod pack for all BZ Mods including Titanium, Lead, Tungsten, Silicon, Zirconium, Foundry & more. Turns on some settings by default, but adds nothing new to the game itself.
-Make sure to individually download all the listed mods in a modpack for it to be enabled. Compatibility has not been tested for the more complex features, but we can work on any issues upon request.
+
+For a modpack to be enabled, you need to download all the listed required mods separately. Most of the added items do not have descriptions but they are otherwise tested and found to work.
 
 # Other Mods
 Interested about another mod? You can download and install it from the mod portal to test it. Please then let us know about it on our [Discord server](https://discord.gg/5EbxnhN5Zp). If the mod is compatible or can be made compatible, we can work on it and add it to this list.
