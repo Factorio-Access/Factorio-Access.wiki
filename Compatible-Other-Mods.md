@@ -40,7 +40,12 @@ Everything you move into this chest either by hand or via inserters is gone fore
 
 ## BZ Mods
 [Forum page link here](https://forums.factorio.com/viewtopic.php?f=190&t=98515). By Brevven.
-Each of these mods adds a new type of resource to the game. The recipes involving the resources replace or extend some of the vanilla recipes but the general concept is the same. You can pick individual mods or it is simpler to select one of the BZ Bee modpacks according to the level of complexity you want to add. Make sure to individually download all the listed mods in a modpack for it to be enabled. Note: Compatibility has not been tested for the more complex features, but we can work on any issues upon request.
+Each of these mods adds a new type of resource to the game. The recipes involving the resources replace or extend some of the vanilla recipes but the general concept is the same. You can pick individual mods or it is simpler to select one or more of the BZ Bee modpacks according to the amount of complexity you want to add:
+* [BZ Bee: Basic Metals](https://mods.factorio.com/mod/bzbbasics): Mod pack including Titanium, Lead, and Tungsten. Together, they modify many core recipes.
+* [BZ Bee: Electronics](https://mods.factorio.com/mod/bzbelectronics): Mod pack including Graphite & Diamonds, Tin, and Natural Gas. Together these mods modify many recipes, including green circuits.
+* [BZ Bee: Intermediates](https://mods.factorio.com/mod/bzbintermediates): Mod pack including Zirconium, Silica & Silicon, Aluminum, and Foundry. Modifies much of the early game and production chains throughout.
+* [Very BZ](https://mods.factorio.com/mod/bzvery): Mod pack for all BZ Mods including Titanium, Lead, Tungsten, Silicon, Zirconium, Foundry & more. Turns on some settings by default, but adds nothing new to the game itself.
+Make sure to individually download all the listed mods in a modpack for it to be enabled. Compatibility has not been tested for the more complex features, but we can work on any issues upon request.
 
 # Other Mods
 Interested about another mod? You can download and install it from the mod portal to test it. Please then let us know about it on our [Discord server](https://discord.gg/5EbxnhN5Zp). If the mod is compatible or can be made compatible, we can work on it and add it to this list.
