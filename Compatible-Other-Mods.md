@@ -56,6 +56,10 @@ This mod removes military tech, weapons, and ammo for an undistracted playthroug
 [Void Chest Plus](https://mods.factorio.com/mod/VoidChestPlus). By Optera. 
 Everything you move into this chest either by hand or via inserters is gone forever. Useful for getting rid of unwanted byproducts.
 
+## Whistle Stop Factories
+[Whistle Stop Factories](https://mods.factorio.com/mod/WhistleStopFactories). By Avongard.
+Spawns massive furnaces and assembly machines around the map to make the game all about building trains to connect them. Tuning the mod settings and world generation settings is recommended so that you can make the most of this mod.
+
 # Other Mods
 Interested about another mod? You can download and install it from the mod portal to test it. Please then let us know about it on our [Discord server](https://discord.gg/5EbxnhN5Zp). If the mod is compatible or can be made compatible, we can work on it and add it to this list.
 
