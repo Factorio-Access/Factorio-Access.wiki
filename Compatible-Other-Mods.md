@@ -23,20 +23,20 @@ Introduces a driver assistance system for cars and tanks that autonomously follo
 [Bugfixed version link here](https://mods.factorio.com/mod/Kruise_Kontrol_Updated) . By EliteHunter.
 Allows you to point to a location and make the character automatically run or drive to it. Also has other automatic actions based on what you point at, such as filling in ghosts or cutting trees.
 
-# List of Fully Compatible Mods - Last Updated May 18th, 2024
+# List of Fully Compatible Mods - Last Updated May 20th, 2024
 These mods work without any issues.
 
 ## AAI Containers & Warehouses 
-[Mod portal link here](https://mods.factorio.com/mod/aai-containers). By Earendel. 
+[AAI Containers & Warehouses](https://mods.factorio.com/mod/aai-containers). By Earendel. 
 A set of containers in the Factorio style with multiple options for inventory sizes. They are bigger in size and capacity than regular chests. They require steel and sometimes concrete and circuits to craft them, and they are researched individually.
 
 ## AAI Loaders
-[Mod portal link here](https://mods.factorio.com/mod/aai-loaders). By Earendel. 
+[AAI Loaders](https://mods.factorio.com/mod/aai-loaders). By Earendel. 
 These machines are added to the end of a transport belt and they load them into a machine or chest or train wagon at full speed. The currently available version is expensive to craft but it works without maintenance or power costs. Note that a bug related to this mod will be resolved in Beta 0.4.6.
 
-## Void Chest Plus
-[Mod portal link here](https://mods.factorio.com/mod/VoidChestPlus). By Optera. 
-Everything you move into this chest either by hand or via inserters is gone forever. Useful for getting rid of unwanted byproducts.
+## Basic Seablock
+[Basic Sea Block](https://mods.factorio.com/mod/BasicSeaBlock-new). By kuhave.
+Seablock is a scenario where you start on a tiny island in the middle of the sea and you build everything out of seawater, except for a handful of machines on hand to get you started. In this basic version, landfill is relatively cheap and with seawater you can grow algae to provide wood or filter out basic ores for smelting. Apart from these changes the vanilla gameplay is the same. While this mod is standalone and is fully compatible with Factorio Access, the most popular version of the Seablock is the [Official Sea Block Pack](https://mods.factorio.com/mod/SeaBlockMetaPack) by Trainwreck. This popular version uses a large combination of mods by Bob and Angel, and it has not been tested for full compatibility.
 
 ## BZ Mods
 [Forum page link here](https://forums.factorio.com/viewtopic.php?f=190&t=98515). By Brevven.
@@ -47,6 +47,14 @@ Each of these mods adds a new type of resource to the game. The recipes involvin
 * [Very BZ](https://mods.factorio.com/mod/bzvery): Mod pack for all BZ Mods including Titanium, Lead, Tungsten, Silicon, Zirconium, Foundry & more. Turns on some settings by default, but adds nothing new to the game itself.
 
 For a modpack to be enabled, you need to download all the listed required mods separately. Most of the added items do not have descriptions but they are otherwise tested and found to work.
+
+## Pacifist
+[Pacifist](https://mods.factorio.com/mod/Pacifist). By derpumu.
+This mod removes military tech, weapons, and ammo for an undistracted playthrough without biters (also removed).
+
+## Void Chest Plus
+[Void Chest Plus](https://mods.factorio.com/mod/VoidChestPlus). By Optera. 
+Everything you move into this chest either by hand or via inserters is gone forever. Useful for getting rid of unwanted byproducts.
 
 # Other Mods
 Interested about another mod? You can download and install it from the mod portal to test it. Please then let us know about it on our [Discord server](https://discord.gg/5EbxnhN5Zp). If the mod is compatible or can be made compatible, we can work on it and add it to this list.
