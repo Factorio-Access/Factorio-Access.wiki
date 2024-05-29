@@ -1,6 +1,9 @@
 This page is for keeping an occasionally updated list of known bugs or issues (for the Beta version). This will help to explain unexpected behavior and keep track of things to fix or improve.
 
-# Known Bugs List - Last updated February 2nd, 2024
+# Note about issues
+In early May 2024 we transitioned to using the Github Issues system for the more effective tracking of bugs and improvement ideas. You can explore the issues list [here](https://github.com/Factorio-Access/FactorioAccess/issues).
+
+# Older Known Bugs List
 
 ## Group 1 Bugs
 We are unable to solve these issues right now due to technical limitations, but we may find a way around them eventually.
@@ -19,9 +22,8 @@ These bugs have lower priority but need to be acknowledged nonetheless.
 1. Nudging bugs
   * Nudged electric poles do not update their wire connections.
   * Not a bug: Transport belts and splitters cannot be nudged: This is an internal game limitation.
-2. Higher tier modules have the same descriptions read as tier 1 modules despite having stronger effects (and different written descriptions).
-3. Lab research speed is reported slightly incorrectly when modules are added.
-4. Electricity connection preview information is sometimes incorrect if you are at the edge of a supply zone.
+2. Lab research speed is reported slightly incorrectly when modules are added.
+3. Electricity connection preview information is sometimes incorrect if you are at the edge of a supply zone.
 
 # Former Known Bugs
 These bugs used to be around for a while but we are happy to have fixed them.
