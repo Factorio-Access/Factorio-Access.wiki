@@ -1,5 +1,8 @@
 This occasionally updated page is for summarizing the development outlook for the mod. It does not include everything and there is no particular order but it helps to explain what to expect.
 
+# Note about issues
+In early May 2024 we transitioned to using the Github Issues system for the more effective tracking and discussion of planned features and improvement ideas. You can explore the issues list [here](https://github.com/Factorio-Access/FactorioAccess/issues). Some of the features discussed below have been added by now or can be found as open issues.
+
 # Features List - Last updated April 6th, 2024
 ## Group 1 Features
 These features have high priority because they are central to the Factorio or mod experience.
