@@ -24,6 +24,8 @@
 
 [A11 - Tutorial Transcript](https://github.com/Factorio-Access/FactorioAccess/wiki/Tutorial-Transcript)
 
+[A12 - Info for Contributors](https://github.com/Factorio-Access/FactorioAccess/wiki/Info-for-Contributors)
+
 [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
 
 [Releases Page](https://github.com/LevFendi/Factorio-Access/releases)
