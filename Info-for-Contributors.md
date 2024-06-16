@@ -1,8 +1,6 @@
-# Info for Factorio Access Contributors
+For those interested in contributing to Factorio Access, this page has some general information about how Factorio mods work, and how this mod in particular works.
 
-Hello and thank you for your interest in contributing to Factorio Access! Here is some general information about how Factorio mods work, and how this mod in particular works.
-
-This document has been updated for Mod Version 0.11.1.
+This document has last been updated for Mod Version 0.11.1.
 
 ## Dev environment setup
 
