@@ -34,6 +34,8 @@
 
 [Alpha Mod Main Page, now outdated](https://github.com/Factorio-Access/Factorio-Access/)
 
+[Factorio Mod Portal Page](https://mods.factorio.com/mod/FactorioAccess)
+
 [Chapter 1 - Gameplay basics](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-1-%E2%80%90-Gameplay-basics)
 
 [Chapter 2 - Resources and mining](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-2-%E2%80%90-Resources-and-mining)
