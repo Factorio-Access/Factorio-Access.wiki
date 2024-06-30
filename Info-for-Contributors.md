@@ -2,6 +2,14 @@ For those interested in contributing to Factorio Access, this page has some gene
 
 This document has last been updated for Mod Version 0.12.0.
 
+## How you can contribute
+
+Factorio Access welcomes many kinds of contributions. For example, you can join in conversations about Issues, preferably on GitHub but also on [the Discord server](https://discord.gg/5EbxnhN5Zp). Discussions can include bug reports and feature suggestions and also the development timeline. We usually coordinate on the `#coding-and-contributing` channel on Discord.
+
+You can also contribute to the code by proposing or selecting an issue to tackle and then submitting a pull request to our main branch about it. 
+
+We also welcome contributors to assist with keeping the mod wiki updated. You can edit wiki pages if you are logged in to GitHub.
+
 ## Dev environment setup
 
 Our normal way for us to receive your proposed code changes is via a GitHub pull request, but you can get in touch with us on Discord about alternatives. These instructions assume a default setup where you fork the mod's repository and use Visual Studio Code. Lots of setup variations are possible though, so take these instructions with a grain of salt, and ask for help with deviations, if needed.
