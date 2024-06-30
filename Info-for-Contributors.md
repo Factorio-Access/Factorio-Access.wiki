@@ -12,7 +12,7 @@ Our normal way for us to receive your proposed code changes is via a GitHub pull
 4. Open a new VS Code window, and from there open that newly created FactorioAccess folder.
 5. VS Code may or may not prompt you to install some extensions, in either case install the recommended extensions. You can find recommended extensions in the "`Extensions`" tab, under the "`Recommended`" section. We generally recommend using the "`Factorio Modding Toolkit (FMTK)`" and "`Factorio Lua API autocomplete`". Meanwhile, we require using "`StyLua`"`so you may wish to set it up to run every time you save.
 6. Save your VS Code workspace using the "`Save Workspace As...`" menu option, under the "`File`" tab. You can save it anywhere you'll remember and you should use that file to reopen your VS Code workspace whenever you want to restart working on Factorio Access. This workspace file is used to store your VS Code settings that are not shared by different developers, like folder locations. 
-7. Update your working branch of the repository, using either the "`main`" branch or the "`next-update`" branch. We usually reserve the `main` branch for stable releases while ongoing work is collected on the `next-update` branch after it has been (mostly) tested and intended for the next release. 
+7. Update your working branch of the repository, using either the "`main`" branch or the "`next-update`" branch. We reserve the `main` branch for tested and stable feature that are ready for release, while ongoing work is collected on other branches.
 8. The code is now ready for editing but we recommend setting up VS Code for testing as well. If you'd like to do live debugging while still hearing what's going on, you'll need a special version of the mod launcher that doesn't have a console. You can find that [linked here](https://github.com/Factorio-Access/Factorio-Access-Launcher/releases). It should be placed next to factorio.exe in the folder "`Factorio\bin\x64\` ".
 9. To get the Factorio Modding Tool Kit (FMTK) working you'll need to select your Factorio version to use for testing in VS Code. Rather than pointing to "`factorio.exe`", you should set it to the launcher downloaded in the previous step. This can be accomplished using `CONTROL + SHIFT + P` and typing in the option for "`Factorio: select version`".
 10. Pick a save file of yours that you'd like to do your debugging on and rename it to "`test.zip`".
@@ -24,23 +24,23 @@ Factorio allows mods to run Lua code either during the startup of the game befor
 
 The startup process includes the settings stage where mods are configured, and the prototype stage where mods define new [prototypes](https://lua-api.factorio.com/latest/prototypes.html) for game content such as sound effects, input keybinds, custom buildings, and more.
 
-The runtime stage takes place alongside normal gameplay, and allows interaction with the game world. Code execution is based on [events](https://lua-api.factorio.com/latest/events.html) being fired for mods to react to, with the API functionality being provided via objects of various [classes](https://lua-api.factorio.com/latest/classes.html) that have been defined specifically for mods.
+The runtime stage takes place alongside normal gameplay, and allows interaction with the game world. Code execution is based on [events](https://lua-api.factorio.com/latest/events.html) being fired for mods to react to, with the API functionality being provided via various [classes](https://lua-api.factorio.com/latest/classes.html) that have been defined specifically for mods.
 
 Like other mods, Factorio Access reacts to three types of events: listened in-game events such as an entity taking damage, player input events such as a key being pressed, and scheduled events such as a function scheduled to be called once per second. 
 
-Factorio runs everything on a single main thread so that the game is deterministic, although it is highly optimized to parallelize independent tasks. The game runs with 60 game ticks per second and multiple events can be called on the same tick.
+Factorio runs everything on a single main thread so that the game is deterministic, although it is highly optimized to use multiple threads for independent subtasks. The game runs with 60 game ticks per second, and multiple events can be called on the same tick.
 
 Read more about the data lifecycle on [this official documentation page](https://lua-api.factorio.com/latest/auxiliary/data-lifecycle.html).
 
 ## Data structures used in Factorio Access
 
-During runtime, the API allows you to reference game objects directly, with read and/or write permissions for their listed properties. Game objects include the `surface`, which is the world made up of `tiles`, and covered in `entities`. Every entity has a `unit_number` that is unqiue to it, and a class `name` explaining what it is and what it can do. Usually doing something in the mod begins with referencing an entity or a tile.
+During runtime, the API allows you to reference game objects directly, using read and/or write permissions for their listed properties. Game objects include the `surface`, which is the world made up of `tiles`, and covered in `entities`. Every entity has a `unit_number` that is unique to itself, and a class `name` explaining what kind of it is and what it can do. It also has a `type` which is an abstract class that groups it along with similar entities. Usually doing something in the mod begins with referencing an entity or a tile. Some entities have inventories, and the slots of the inventories can be referenced in order to access the items in them.
 
-When not referencing game objects, the mod has a global data table where persistent variables can be saved in custom tables. The access mod's most extensively used custom table is `global.players`, where mod-related data for each player is stored separately. This table is usually referenced using a variable named "pindex", which is the index number for a particular player.
+Referencing existing game objects, including custom objects created by mods, is something done by any mod. Meanwhile, some mods like Factorio Access also need to save and read some data so that they can remember things in between events. For this purpose, mods can define custom Lua tables and save them as global variables, which persist between events but not between different game sessions. The Access mod's most extensively used custom table is `global.players`, where mod-related data for each player is stored separately. This table is usually referenced in the code using a variable named "pindex", which is the index number for a particular player. Note that the mod's custom `global.players` table is completely different from Factorio's internal table named `game.players`, but both tables are used extensively.
 
 Other aspects of the runtime can be referenced as well, such as the graphics rendering system, or the remote calls system for interfacing with other mods. Read more about the runtime stage on [the API page for runtime](https://lua-api.factorio.com/latest/index-runtime.html).
 
-Most of the mod work is done using simple Lua types. As of version 0.11, the mod is also setting up its own data structures to let it do more sophisticated things in an elegant way, but this work is still underway.
+Most of the mod work done by the mod uses simple Lua data types, and using global data tables that are only one or two layers deep. However, as of version 0.11, the mod is also setting up more complex data structures to let it do things like audio menus in a more elegant way, but this work is still underway.
 
 ## Key mod files
 
@@ -51,15 +51,16 @@ The standard files for Factorio mods include the following:
 * `settings.lua` is where mod settings are defined in an API-interfaced way. This file is not added yet for this mod but it will be.
 
 * `settings-updates.lua` is where the settings of other mods are overwritten.
-- `data.lua` is where vanilla prototypes are overwritten and mod prototypes are introduced, including sound files, keybinds, and new custom buildings.
 
-- `data-updates.lua` is wheret the prototypes of other mods are overwritten.
+* `data.lua` is where vanilla prototypes are overwritten and mod prototypes are introduced, including sound files, keybinds, and new custom buildings.
 
-- `control.lua` is where all runtime behavior is defined.
+* `data-updates.lua` is where the prototypes of other mods are overwritten.
+
+* `control.lua` is where all runtime behavior is defined.
 
 ### Lua module files
 
-The `scripts`folder contains all the runtime stage code for this mod, separated into Lua modules with one file per module. All of these modules get loaded by `control.lua` and some of them require others. Modules are defined according to the game features they relate to. Some notable modules are:
+The `scripts` folder contains all the runtime stage code for this mod, separated into Lua modules with one file per module. All of these modules get loaded by `control.lua` and some of them require others as dependencies. Modules have been defined and organized according to the game features they relate to. Some notable modules are:
 
 * `fa-utils.lua`contains utility functions that are used across the mod, including position and direction processing, string processing, and the like.
 
@@ -93,11 +94,9 @@ The mod has some ".cfg" files in the `locale` folder, where localised strings ar
 
 ### Mod custom functions
 
-* `schedule(...)` can be called to schedule a particular function after a selected number of ticks.
+* `schedule(...)` can be called to schedule a particular function after a selected number of ticks. At the moment it can only be used within `control.lua`.
 
-* `ent_info(pindex, ent, description)` lists info about an entity after it is selected by the cursor.
-
-* `printout(string,pindex)` prints a string to the launcher for the vocalizer to read.
+* `printout(string, pindex)` prints a string to the launcher for the vocalizer to read.
 
 ## Mod menu system
 
