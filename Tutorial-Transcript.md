@@ -1,7 +1,7 @@
 # About this page
 This page is a transcript for the in-game tutorial steps. Note that the first step for each chapter is the chapter title, so numbering begins at 2.
 
-# Tutorial Transcript for Mod Version 0.10.0
+# Tutorial Transcript for Mod Version 0.12.0
 ## Chapter 1, Welcome to Nauvis, you need iron
 
 ### 2: Status report: You need iron
@@ -26,7 +26,7 @@ When you find an entity with your cursor, it reports some relevant information a
 
 ### 7: Find a wreck piece
 
-Walk among the spaceship wreck pieces until you find one that is reported to contain iron plates, and press "Y" to read its description.
+Walk among the spaceship wreck pieces around point -20, 0, until you find one that is reported to contain iron plates, and press "Y" to read its description.
 
 ### 8: Fast item collection
 
@@ -58,7 +58,7 @@ Press "J" to return the cursor back to you. Press "K" to read the cursor coordin
 
 ### 15: Use cursor mode to explore
 
-Use cursor mode to further explore the crash site and collect any items you find from the wreck pieces by pressing "CONTROL + LEFTBRACKET" as before.
+Use cursor mode to further explore the crash site for a minute, and collect any items you find from the wreck pieces by pressing "CONTROL + LEFTBRACKET" as before.
 
 ### 16: Entity scanner tool part 1
 
@@ -94,13 +94,13 @@ Run the scanner and go through the scan results to find iron ore.
 
 To make the scan results less crowded, you can filter it to include only a specific category of entities. Switch your filter categories by pressing "CONTROL + PAGEUP" or "CONTROL + PAGEDOWN". For example, when scanning for iron ore, you can switch to the scanner category of "Resources".
 
-### 4: Walk over to the iron ore patch
+### 4: Smooth walking mode
+
+While you can go to the iron ore patch using the current Telestep Walking Mode, consider the alternative named Smooth Walking Mode. In this mode, pressing a direction key makes you immediately turn and run towards the relevant direction for as long as you hold down the key. Press "ALT + W" to toggle your walking mode. While smooth walking, you are no longer locked to the coordinate grid and you can also run diagonally. Also in this mode, the cursor does not read the terrain of tiles in front of you. Try this mode now, and switch back when you prefer.
+
+### 5: Walk over to the iron ore patch
 
 Walk over to the iron ore patch. You can keep pressing "HOME" to keep track of its position as you walk.
-
-### 5: Smooth walking mode
-
-An alternate to the current Telestep Walking Mode is Smooth Walking Mode, where pressing a direction key makes you immediately turn and run towards the relevant direction for as long as you hold down the key. Press "CONTROL + W" to toggle your walking mode. While smooth walking, you are no longer locked to the coordinate grid and you can also run diagonally. Also in this mode, the cursor does not read the terrain of tiles in front of you. Try this mode now, and switch back when you prefer.
 
 ### 6: Mining iron ore
 
@@ -130,7 +130,7 @@ With the furnace in hand, walk 4 or 5 tiles into the ore patch and place down th
 
 The furnace is now on the ground as a 2 by 2 building. You can check the status of any building by pressing "RIGHTBRACKET" on it. Check the furnace status now.
 
-### 13: Building status part 3
+### 13: Building status part 2
 
 The furnace reports being out of fuel or raw materials. This is predictable right now because we are going to fill it up, but generally it is useful to check the status of a building to understand what is going on with it.
 
@@ -164,7 +164,7 @@ Examine the working furnace status and its sectors. Some of the input and fuel s
 
 ### 21: Collect iron plates
 
-Collect iron plates from the output sector of the furnace. You will need to mine more iron ore if you want to keep this furnace going, but you can use mining drills to do this for you.
+Press "Q" to empty the coal from your hand. Then press "CONTROL + LEFTBRACKET" to collect iron plates from the output sector of the furnace. You will need to mine more iron ore if you want to keep this furnace going, but you can use mining drills to do this for you.
 
 ### 22: Mining drills
 
@@ -238,7 +238,7 @@ Mine the rock you find by holding "X". Now use the scanner to locate another one
 
 ### 10: Return to your iron area
 
-Use the fast travel menu to return to your furnace and miner and collect iron plates from the furnace output sector, using "CONTROL + RIGHTBRACKET".
+Use the fast travel menu to return to your furnace and miner and collect iron plates from the furnace output sector, using "CONTROL + LEFTBRACKET".
 
 ### 11: Refuel the furnace with coal
 
@@ -298,7 +298,7 @@ Move 2 tiles in any direction and place the second drill. They are now wall to w
 
 ### 25: Self-feeding coal supply part 5
 
-Rotate both mining drills so that they face into each other.
+Press "Q" to empty your hand. Then use "R" to rotate both mining drills so that they face into each other. This can be confirmed by selecting a drill and noting that it outputs into the other drill.
 
 ### 26: Self-feeding coal supply part 6
 
@@ -458,15 +458,15 @@ Manually collecting, transporting, and inserting coal for so many machines can b
 
 ### 3: Craft machines for the coal supply belt
 
-Using iron plates, craft 15 transport belt units, 15 burner inserters, and 15 pipes, all from the logistics category. Also craft 6 burner mining drills, from the production category.
+Using iron plates, craft 15 transport belt units, 15 burner inserters, and 3 chests, all from the logistics category. Also craft 6 burner mining drills, from the production category.
 
 ### 4: Head to the coal patch
 
-Head to your coal patch and stand inside it, at least 2 tiles away from the edges. Like all resource patches, it is roughly circular in shape, and you can find its approximate center by counting its height and width. A quick way to do this is with cursor skipping.
+Head to your coal patch and stand inside it, at least 2 tiles away from the edges. Like all resource patches, it is roughly circular in shape and denser at the center. You can find its approximate center by counting its height and width. You can count by hand, or you can use cursor skipping.
 
 ### 5: About cursor skipping
 
-Cursor skipping is a cursor mode feature where repeating entities or repeating empty tiles get skipped until the cursor reaches something new. You make the cursor skip along a direction by holding "SHIFT" while you press that direction. This logic can be used to measure the heights and widths of resource patches.
+Cursor skipping is a cursor mode feature where repeating entities or repeating empty tiles get skipped until the cursor reaches something new. You make the cursor skip along a direction by holding "SHIFT" while you press that direction. This logic can be used to measure the heights and widths of resource patches, which will be demonstrated now.
 
 ### 6: Find the coal patch center point part 1
 
@@ -482,7 +482,7 @@ Now to find the south edge of the coal patch, press "SHIFT + S" to skip the curs
 
 ### 9: Find the coal patch center point part 4
 
-Find the approximate vertical middle of the coal patch by taking the average of the north and south edge coordinates. You can do this by adding the Y coordinate values and dividing the sum by 2. Note that typically the starting coal patch is around 20 to 40 tiles in height
+Find the approximate vertical middle of the coal patch by counting or calculating the distance between the north and south points, and then counting halfway across. Note that typically the starting coal patch is around 20 to 40 tiles in height
 
 ### 10: Find the coal patch center point part 5
 
@@ -506,15 +506,15 @@ All transport belts carry items on top of them in the direction they are facing 
 
 ### 15: Prepare to place the first drill
 
-Head to the start of the belt and stand on the starting end. Use Cursor Mode to move 1 tile along the belt's direction. A mining drill will be placed at this spot.
+Head to the start of the belt and stand on the starting end. Use Cursor Mode to move 1 tile along the belt's direction. A mining drill will be aligned and placed near this spot.
 
 ### 16: Place the first drill
 
-Move the cursor off the belt by 1 tile and try to place a mining drill there. If the belt is in the way, you need to move 1 more tile away from the belt.
+Move the cursor off the belt by 1 tile and try to place a mining drill there. If the belt is in the way, you need to move 1 more tile away from the belt. If the character is in the way, they will teleport to the edge of the building area.
 
 ### 17: Rotate the first drill
 
-Now the drill needs to be rotated so that it outputs onto the belt. For example, if the belt is located at the East of the drill, the drill needs to face East. A correctly rotated drill will report that it outputs to the belt.
+Empty your hand and then rotate the placed drill so that it outputs onto the belt. For example, if the belt is located at the East of the drill, the drill needs to face East. A correctly rotated drill will report that it outputs to the belt.
 
 ### 18: Fuel up the first drill
 
@@ -524,25 +524,25 @@ Drop 10 units of coal into the drill. It should now start dropping newly mined c
 
 You now have a drill producing coal and dropping it onto the belt. However, the drill is unable to refuel itself and so a pair of inserters will be placed to take some of the coal from further along the belt and drop it back into the drill to keep it running.
 
-### 20: About burner inserters
+### 20: Place a chest for reference
+
+Move the cursor to the coal patch tile that is next to the drill and one unit along the belt. Place a chest here. This chest simply functions as a reference point for placing the inserters, and nothing is supposed to interact with it. The chest should be directly next to the drill and also directly next to a belt unit that has coal on it.
+
+### 21: About burner inserters
 
 An inserter is a machine that can smart collect an item from a building that is directly in front of it and then smart drop the item into a building that is directly behind it. Burner inserters work using fuel, and they can directly use some of the fuel held in their own hands to keep themselves running. In contrast, regular inserters do not need fuel but they need electric power, which will be set up later.
 
-### 21: Place a pipe unit for reference
-
-Move the cursor to the coal patch tile that is next to the drill and one unit along the belt. Place a pipe unit here. This pipe unit simply functions as a reference point for placing the inserters. The pipe should be next to the drill and also next to a belt unit that has coal on it.
-
 ### 22: Place the first burner inserter
 
-After the pipe unit, on the next space along the belt, place a burner inserter. Rotate the inserter to make it face the belt unit next to it. This is also identical to the current direction of the mining drill.
+Grab burner inserters in hand, and on the next tile after the chest, along the side of the belt, place a burner inserter. Empty your hand and rotate this inserter to make it face the belt unit next to it. Note that the inserter's direction should be the same as the direction of the mining drill.
 
 ### 23: Place the second burner inserter
 
-The pipe unit now has a machine on 3 of its 4 sides. On the 4th side, place the second burner inserter. Rotate this inserter to face the same direction as the transport belt's travel direction.
+Examine the chest. It should have the drill on one side, and the first inserter on the opposite side. On its third side should be the transport belt. One empty side remains. On this side, place the second burner inserter. Rotate this inserter to face the same direction as the transport belt's travel direction.
 
 ### 24: Trace the coal unit path part 1
 
-The setup is now complete. You now have coal units making a loop around the pipe unit. You can trace this loop with your cursor.
+The setup is now complete. Some coal units will make a loop around the chest and stop. You can trace this loop with your cursor.
 
 ### 25: Trace the coal unit path part 2
 
@@ -550,11 +550,11 @@ In the loop, the coal is first collected from the ground by the mining drill and
 
 ### 26: Inserters do not completely fill buildings
 
-Note that inserters do not completely fill buildings so that items in front of them can move along to buildings that need them more. In this case, the burner inserters will work only while there are less than 5 coal units in the mining drill's fuel slot.
+Note that the coal refueling has stopped because inserters usually only partially fill a building's input slots. This is so that most of the items in front of the inserters can move along the belts to buildings that need them more. In this case, the burner inserters will work only while there are less than 5 coal units in the mining drill's fuel slot.
 
 ### 27: Mirror the drill setup part 1
 
-Now this arrangement can be mirrored on the other side of the belt. Empty your hand and enable cursor mode. Then move the cursor to the northwest corner of the drill.
+Now this arrangement of a self-refueling drill can be mirrored on the other side of the belt. Empty your hand and enable cursor mode. Then move the cursor to the northwest corner of the drill.
 
 ### 28: Mirror the drill setup part 2
 
@@ -564,17 +564,17 @@ Press "Q" to use the pipette tool. This will bring to hand a mining drill that h
 
 Press "R" twice to make the drill in hand face the opposite direction and place it down. Do not refuel this drill.
 
-### 30: Mirror the pipe placement
+### 30: Mirror the chest placement
 
-Like before, place a pipe unit next to the drill, one tile along the belt.
+Like before, place a chest next to the drill, one tile along the belt.
 
 ### 31: Mirror the first inserter
 
-Place an inserter after the pipe and rotate it to face the belt unit next to it. Note that this should be the opposite direction as the other inserter taking from the same belt unit.
+Place an inserter after the chest and rotate it to face the belt unit next to it. Note that this should be the opposite direction as the other inserter taking from the same belt unit.
 
 ### 32: Mirror the second inserter
 
-In the remaining empty side of the pipe unit place the other inserter. Rotate it to face the same direction as the belt's travel direction.
+In the remaining empty side of the chest, place the other inserter. Rotate it to face the same direction as the belt's travel direction.
 
 ### 33: Mirrored setup complete
 
@@ -590,9 +590,9 @@ You now have the basic version of a transport belt that carries coal from a pair
 
 Now that you have the self-refuelling drills set up on both sides of the belt, you can copy-paste this design along the belt using the blueprint system. Blueprints are planning tools that allow you to copy and paste the layouts of factory areas. First, one side of the belt will be copied.
 
-### 3: Consider removing the reference pipes
+### 3: Consider removing the reference chests
 
-Before copying the designs, consider whether to remove the reference pipes, by mining them with "X". While the pipes do not have a function other than building assistance, you may still prefer to keep them to reduce confusion. It is up to you.
+Before copying the designs, consider whether to remove the reference chests, by mining them with "X". While these chests do not have a function other than building assistance, you may still prefer to keep them to reduce confusion. It is up to you.
 
 ### 4: Grab a blueprint in hand
 
@@ -604,7 +604,7 @@ Move the cursor to the corner of the burner mining drill that is nearest to the 
 
 ### 6: Mark the second selection point
 
-Now move the cursor to the coal item on the ground tile in between the two inserters around the same pipe unit. Press "LEFTBRACKET" to mark the second corner of the blueprint selection area. This will create the blueprint.
+Now move the cursor to the coal item on the ground tile in between the two inserters around the same chest. Press "LEFTBRACKET" to mark the second corner of the blueprint selection area. This will create the blueprint.
 
 ### 7: Examine the blueprint
 
@@ -612,7 +612,7 @@ You now have a filled blueprint in hand. Press "RIGHTBRACKET" to open the bluepr
 
 ### 8: Check the blueprint
 
-Check whether the blueprint has been set up correctly by verifying that it contains 2 burner inserters, 1 burner mining drill, and 1 pipe. Also it should have a size of 2 by 4 tiles. If any of this information is incorrect, try the blueprint selection again. You can use one of the menu options for this.
+Check whether the blueprint has been set up correctly by verifying that it contains 2 burner inserters, 1 burner mining drill, and 1 chest. Also it should have a size of 2 by 4 tiles. If any of this information is incorrect, try the blueprint selection again. You can use one of the menu options for this.
 
 ### 9: Rename the blueprint
 
@@ -636,11 +636,11 @@ Take the blueprint in hand again and determine the position where it needs to go
 
 ### 14: Place and check the blueprint
 
-Place down the blueprint by pressing "LEFTBRACKET" and examine with the cursor whether the ghosts do form the expected coal item loop along the transport belt. If this is wrong, clear the ghosts and try again.
+Place down the blueprint by pressing "LEFTBRACKET" and examine with the cursor whether the ghosts do form the expected coal item loop along the transport belt. If this is wrong, clear the ghosts and try again. If the placement area has no coal on the ground, you may want to extend the start of the belt backward and place the blueprint before the original setup rather than after it.
 
 ### 15: Fill in the ghosts
 
-When the ghosts have been correctly placed, it is easy to fill them in by using the smart pipette tool by pressing "Q". Using the tool on ghosts automatically moves the cursor to the correct position for building it. You find ghosts quickly using the scanner.
+When the ghosts have been correctly placed, empty your hand. Now, it is easy to fill in the ghosts by using the smart pipette tool by pressing "Q". Using the tool on a ghost automatically moves the cursor to the correct position for building it and assumes its rotation. You can find ghosts quickly using the scanner, which has a category for them.
 
 ### 16: New blueprint for mirrored setup
 
@@ -652,11 +652,11 @@ Again, select the drill's nearest corner to the transport belt's starting end an
 
 ### 18: Mirrored second selection point
 
-Now move the cursor to the coal item on the ground tile in between the two inserters around the same pipe unit. Press "LEFTBRACKET" to mark the second corner of the blueprint selection area. This will create the blueprint.
+Now move the cursor to the coal item on the ground tile in between the two inserters around the same chest. Press "LEFTBRACKET" to mark the second corner of the blueprint selection area. This will create the blueprint.
 
 ### 19: Check the mirrored blueprint
 
-Check the new blueprint. Again, you should have a blueprint with 2 burner inserters, 1 burner mining drill, and 1 pipe. Select again if this is incorrect.
+Check the new blueprint. Again, you should have a blueprint with 2 burner inserters, 1 burner mining drill, and 1 chest. Select again if this is incorrect, and remember to give the blueprint a useful name.
 
 ### 20: Align and place the mirrored blueprint
 
@@ -668,11 +668,11 @@ Fill in the mirrored blueprint ghosts. You should now have a total of 4 self-fee
 
 ### 22: Add more drills to the belt
 
-Use your two blueprints to copy more drill setups along the belt until you have 8 drills in total or you reach the edge of the coal patch.
+Use your two blueprints to copy more drill setups along the belt until you have 8 drills in total or you reach the edge of the coal patch. You can also consider extending the belt backwards towards the other edge of the patch so that you can fit more drills along it.
 
 ### 23: Add a chest at the end of the belt
 
-Walk to the stopping end of your coal belt and place a burner inserter that takes from one side of the stopping end, but not from its front. Then place a chest behind this inserter. This chest becomes your coal supply chest and you should set up a fast travel point at it.
+Walk to the stopping end of your coal belt and place a burner inserter that takes from one side of the stopping end unit, but not from its front. Then place a chest behind this inserter. This chest becomes your coal supply chest and you should set up a fast travel point at it. The chest is meant to collect some coal from one side the belt while most of the coal can keep travelling along the belt after it gets extended.
 
 ### 24: The coal supply belt is now ready to use
 
@@ -698,7 +698,7 @@ Take the offshore pump from your inventory and press "LEFTBRACKET" to run its sp
 
 ### 6: Locate the offshore pump
 
-Enabled Cursor Mode and use the scanner to locate the pump that has been placed. The pump itself faces into the water body and its output pipe faces the opposite direction.
+Enable Cursor Mode and use the scanner to locate the pump that has been placed. The pump itself faces into the water body and its output pipe faces the opposite direction.
 
 ### 7: Starting the water pipe
 
@@ -710,15 +710,15 @@ Pipes will automatically connect to any neighboring pipes in any of the four mai
 
 ### 9: Extend the water pipe part 2
 
-Walk on top of the end of the water pipe and grab a stack of pipes in hand. The goal now will be to extend the pipe until the coal chest. Use the scanner to locate it.
+Walk on top of the end of the water pipe and grab a stack of pipes in hand. The goal now will be to extend the pipe until the coal chest. Use the scanner to locate it, from the category for containers.
 
 ### 10: Extend the water pipe part 3
 
-Upon finding the chest from the scan list, press "K" to check its coordinates. Then press "CONTROL + K" to check the coordinates of your character. You can also press "HOME" to reread the scan entry to check the relative distance and direction of the chest, or use "SHIFT + K".
+Upon finding the chest from the scan list, the cursor will jump to it. You can then check the distance you will need to build towards the cursor by pressing "ALT + K". You can also press "HOME" to reread the scan entry to check the relative distance and direction of the chest.
 
 ### 11: Extend the water pipe part 4
 
-You will need to walk from your position to the chest position while placing pipe units along the way. If the direction to the chest is diagonal, you may prefer to draw a large "L" shape instead by aligning just one of the coordinate axes first. Walking and building at the same time can be done more easily using Build Lock Mode.
+You will need to walk from your position to the chest position while placing pipe units along the way. If the direction to the chest is diagonal, you may want to draw a large "L" shape by first covering the vertical distance and then the horizontal distance, or vice versa. Walking and building at the same time can be done more easily using Build Lock Mode.
 
 ### 12: Extend the water pipe part 5
 
@@ -762,7 +762,7 @@ Note: A building that has been placed down cannot change its footprint. Therefor
 
 ### 22: Align the boiler
 
-Nudge the boiler to get its back pipe aligned with the end of the water pipe. Having the boiler back pipes in a straight line makes it much easer to extend the steam system. The connected boiler will fill with water, and you can check the building to verify this.
+Nudge the boiler to get its back pipe aligned with the end of the water pipe. Having the boiler back pipes in a straight line makes it much easier to extend the steam system. The connected boiler will fill with water, and you can check the building to verify this.
 
 ### 23: Fuel the boiler
 
@@ -842,17 +842,25 @@ While you can carry coal from your supply chest to your boiler input chest, it w
 
 ### 42: Connecting the coal chests, part 2
 
-Craft 2 burner inserters and 25 transport belts. Place the first belt unit next to the coal supply chest and make it face towards the boiler input chest.
+Craft 2 burner inserters and 25 transport belts. Place the first belt unit next to the coal supply chest with exactly 1 tile of space in between them. Then rotate it to make it face towards the boiler input chest.
 
 ### 43: Connecting the coal chests, part 3
 
-Extend the new belt until you make it point into the boiler input chest. This should require about 15 to 25 belt units in total.
+Extend the new belt until its stopping end is next to the boiler supply chest, with exactly 1 tile of space in between. This should require about 15 to 25 belt units in total. You may need to make the belt turn along the way. A belt corner forms automatically when you rotate the unit at the stopping end of a belt.
 
 ### 44: Connecting the coal chests, part 4
 
-Replace the starting end of your new transport belt with a burner inserter that takes from the coal supply chest and places onto the belt. Similarly, replace the stopping end of your new belt with a burner inserter that takes from the transport belt and places into the boiler input chest.
+Fill the gap near the starting end of your new transport belt with a burner inserter that takes from the coal supply chest and places onto the belt. Similarly, fill the gap near the stopping end of your new belt with a burner inserter that takes from the transport belt and places into the boiler input chest.
 
-### 45: Power supply done
+### 45: Lock chest slots
+
+You should now have the two chests connected such that the coal supply chest is slowly being drained towards the boiler input chest. While having some coal in both chests is important, perhaps you do not want to use the full capacities of both chests. You can use chest slot locking to assist here.
+
+### 46: Chest inventory slot locking
+
+For an open chest inventory, press "PAGEDOWN" to decrease the number of unlocked slots by 1, starting from the end of the chest inventory. You can also press "SHIFT + PAGEDOWN" to decrease it by 5 or "CONTROL + PAGEDOWN" to decrease it by 100 or down to 0. Alternatively, you can press "PAGEUP" or its modified versions to increase the number of unlocked slots.
+
+### 47: Power supply done
 
 You now have a reliable steam power system that is automatically supplied with water and coal. You are finally ready to start using research labs so that you can research and set up more advanced buildings and systems on your way to building a rocket.
 
@@ -974,7 +982,7 @@ The focus now will be to scale up iron production by switching to rows of electr
 
 ### 5: About electric mining drills
 
-Electric mining drills are better than burner mining drills because they are twice as fast, they mine a wider area that includes the tiles immediately around them, they are more energy efficient, they pollute less, and supplying their energy with electric poles is much easier than setting up coal belts. On the other hand, they are vulnerable to power outages, and so it is recommended to keep your original coal supply belt intact.
+Electric mining drills are better than burner mining drills because they are twice as fast, they mine a wider area that includes the tiles immediately around them, they are more energy efficient, they pollute less, and supplying their energy with electric poles is much easier than setting up coal belts. On the other hand, they are vulnerable to power outages, and so it is recommended to keep some burner mining drills around just in case, especially for producing coal.
 
 ### 6: Craft iron mine supplies
 
@@ -1042,11 +1050,11 @@ In order to supply the furnaces from the coal supply belt, for each furnace plac
 
 ### 22: Prepare to connect the coal belt
 
-The furnace row is now ready to go, except for its coal belt being connected. The goal now will be to extend the coal supply belt and connect it to furnace area. Head to your coal supply chest.
+The furnace row is now ready to go, except for its coal belt being connected. The goal now will be to extend the coal supply belt and connect it to furnace area. Set up a fast travel point at the start of the furnace row, and then head to your coal supply chest.
 
 ### 23: Craft transport belts
 
-Use the scanner to determine the distance to the furnace row. Craft a large number of transport belts accordingly. Also craft 2 pairs of underground belts.
+From the coal supply chest, select the fast travel point for the furnace row and close the menu. Then press "ALT + K" to determine the distance to the furnace row. Craft a large number of transport belts accordingly. Also craft 2 pairs of underground belts.
 
 ### 24: Connect the coal belts
 
@@ -1074,15 +1082,15 @@ You now have a large automatic iron supply, which will make it much easier to fu
 
 ### 30: Invest in military tech
 
-Now is a good time to research "Military 1" technology so that you have better weapons. Craft and equip some light armor while waiting for the research to finish. To recap, you equip an item by taking it in hand and then pressing "SHIFT + LEFTBRACKET".
+Now is a good time to research "Military 1" technology so that you have better weapons. Craft some light armor while waiting for the research to finish. To recap, you normally equip an item by taking it in hand and then pressing "SHIFT + LEFTBRACKET", but the light armor will be equipped automatically when crafting finishes because your armor slot was already empty.
 
 ### 31: Craft and equip a submachine gun
 
-Craft and equip a submachine gun. It may be automatically equipped if any of your three gun slots are empty. Press "TAB" to switch between equipped weapons when no menus are open. To recap, you can press "SPACE" to shoot nearby enemies within range, or press "C" to shoot at the cursor.
+After military research is completed, craft a submachine gun. It may be automatically equipped if any of your three gun slots are empty and it will have no ammo at the start. You can manage your guns in detail from the player inventory. Press "R" to read the equipped guns summary, or press "SHIFT + R" to reload all guns with ammo from the inventory, or press "CONTROL + SHIFT + R" to unequip all guns and ammo.
 
 ### 32: More gun related controls
 
-You can manage your guns in detail from the player inventory. Press "R" to read the equipped guns summary, or press "SHIFT + R" to reload all guns with ammo from the inventory, or press "CONTROL + SHIFT + R" to unequip all guns and ammo.
+To recap, you can press "SPACE" to shoot nearby enemies within range, or press "C" to shoot at the cursor. If you have multiple loaded weapons equipped, press "TAB" to switch between them when no menus are open.
 
 ### 33: Setup a magazine assembler
 
@@ -1108,7 +1116,7 @@ Now that you have better defensive equipment thanks to your large iron supply, y
 
 ### 2: Copper processing goal
 
-The next goal will be to automate copper production. It is a good aim to set up 6 mining drills and 9 furnaces again.
+The next goal will be to automate copper production. It is a good aim to set up 6 mining drills and 9 furnaces again. This will be mostly similar to setting up the iron furnace row.
 
 ### 3: Copper processing building list
 
@@ -1258,7 +1266,7 @@ To build the next areas, it would be good to have at least 100 transport belts, 
 
 ### 3: Find an empty space
 
-Next, you need to find a 50 by 50 space that is close enough to everything you have built so far. You will be building your main factory area here, so even more space would be useful too.
+Next, you need to find a 50 by 50 space that is close enough to everything you have built so far. In this area you will be building a row of assembling machines that take metal plates and produce automation science packs without any hand crafting needed. A large empty area is recommended because you can then build more factory areas around this row.
 
 ### 4: Bring metal plates to the assembly area
 
@@ -1298,7 +1306,7 @@ Also place electric poles at the outer corners of the assembling machines at the
 
 ### 13: Place iron plate inserters
 
-Head to the iron gear wheel assembler and place 2 inserters so that both take iron plates from the belt and drop into the assembler. You need 2 inserters for this because 1 is often not fast enough for this recipe until you unlock some upgrades.
+Head to the iron gear wheel assembler and place 2 inserters so that both take iron plates from the belt and drop into the assembler. You need 2 inserters for this because 1 is often not fast enough for this recipe until you unlock some upgrades.  The inserters will need to be regular or long handed depending on whether the iron belt is the close one or the far one.
 
 ### 14: Place copper plate inserters
 
@@ -1432,7 +1440,7 @@ After building your logistic science area, consider expanding it or building a n
 
 ### 10: Set up steel production
 
-Another goal for the near future is to set up a furnace row for mass producting steel plates. You will need to scale up your iron production accordingly. Note that one furnace producing steel is exactly as fast as one furnace producing iron.
+Another goal for the near future is to set up a furnace row for mass producting steel plates. You will need to scale up your iron production accordingly because 1 steel plate is produced from 5 iron plates. Note that one furnace producing steel is exactly as fast as one furnace producing iron.
 
 ### 11: Building walls
 
@@ -1448,7 +1456,7 @@ With logistic science you can unlock trains in the future. While you can use ver
 
 ### 14: Oil will be needed
 
-To get to technologies after logistic science, you will need to start collecting and processing oil. Crude oil wells are usually far away and so you will need to consider how to bring electric power to your oil fields and how to transport oil back to your main base.
+To get to technologies after logistic science, you will need to start collecting and processing oil. Crude oil wells are usually far away and so you will need to consider how to find them, how to bring electric power to your oil fields and how to transport oil back to your main base.
 
 ## Chapter 13, Tips and tricks
 
@@ -1476,7 +1484,7 @@ You can press "P" to open the warnings menu. In addition to check machine status
 
 Chest inventories have a special feature where you can lock slots, starting from the last one and up until the first one, using "PAGE UP" or "PAGE DOWN". Locked slots can be emptied by inserters as usual, but they cannot be filled by inserters. Therefore you can limit how much a chest can be filled, and thus how much it drains your factory resources.
 
-### 8: Check a building's status
+### 8: Check a building's  status
 
 You can check a building's current status and some other stats like its health level by pressing "RIGHTBRACKET" on it. This will help with figuring out any issues with your production.
 
@@ -1536,14 +1544,19 @@ It is a good idea to keep track of your power grid. Examining any electric pole 
 
 Transport belts have two lanes, and inserters prioritize the lanes using specific rules. When you split or merge or side-load belts, lanes interact in specific ways. You can safely ignore the lanes when you use only one type of item for each belt. Learning and using lane management later on can allow you to reliably transport two types of items on each belt instead of one, or to use the full capacity of a belt when high item traffic is needed.
 
-### 23: Cursor coordinate placement
+### 23: Mixed ores and splitter filters
+
+If two ore patches are touching, a mining drill that covers both of them will produce some of both ore types. Mixed factory inputs are usually troublesome, so it is recommended to use splitter filters to sort out belts that have mixed ore types.
+
+### 24: Cursor coordinate placement
 
 If you want to just move the cursor to specific coordinates, you can press "ALT + T" to open a text box and type them in. You can then teleport to the cursor to reach those coordinates.
 
-### 24: Repeating the last spoken phrase
+### 25: Repeating the last spoken phrase
 
 You can instruct to repeat the last spoken phrase by pressing "CONTROL + TAB". Try this now.
 
-### 25: More info at the wiki
+### 26: More info at the wiki
 
-While the basics are covered here, there are several more features and tricks and shortcuts that you can find on the Factorio Access Wiki. Here is the link: https://github.com/Factorio-Access/Factorio-Access/wiki
+While the basics are covered here, there are several more features and tricks and shortcuts that you can find on the Factorio Access Wiki. Here is the link: https://github.com/Crimso777/Factorio-Access/wiki
+
