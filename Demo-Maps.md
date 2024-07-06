@@ -7,12 +7,12 @@ Demo map saves are now included inside Beta releases. You can open them by choos
 Alternatively, you can download a demo map savegame zip file from the Google Drive folder shared below. To add it to your savegame list, add the downloaded "zip" file to the "saves" folder under the main folder called "Factorio_1.X" where X is the version number. This will make the demo map appear in the launcher, among the games that you can continue playing. Note that the savegame file should be kept as a "zip" file, and also note that there is a different "saves" folder inside the "bin" folder, which is not accessible via the mod.
 
 # Demo Map 0: Compass Valley Fresh
-![fa-compass-valley](https://github.com/Factorio-Access/Factorio-Access/assets/17253691/da851a6b-b090-4d4d-ac2a-df1fe026ac3e)
+![fa-compass-valley](https://github.com/Crimso777/Factorio-Access/assets/17253691/da851a6b-b090-4d4d-ac2a-df1fe026ac3e)
 
 Unlike other demo maps, Map 0 is just a fresh version of Compass Valley freeplay map that makes it easy to share. If you want to play on Compass Valley, you can also just select it from the map creation options when starting a new game at the launcher. [Here is the wiki page about Compass Valley](https://github.com/Factorio-Access/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
 
 # Demo Map 1: Early Systems
-![fa-demo-map-1-v2](https://github.com/Factorio-Access/Factorio-Access/assets/17253691/6bba70b1-2581-4c44-87c5-b93dabeca58c)
+![fa-demo-map-1-v2](https://github.com/Crimso777/Factorio-Access/assets/17253691/6bba70b1-2581-4c44-87c5-b93dabeca58c)
 
 This is a custom made square map with a limited size. In terms of geography, this map features all ore types arranged in a row of square patches along the North edge. On the map there are also some trees and rocks. There are oil pools on the west side and a square-ish lake on the east side. There are also ready built structures, include the following:
 1. Stone brick paths. A large rectangle of stone brick path defines the main streets of the base. These main streets have small electric poles lining both sides to form the backbone of the electric grid. Other stone brick paths branch from the main rectangle, both along the north edge and at a few points inside the rectangle. See Chapter 19 for more information about paths.
@@ -27,7 +27,7 @@ This is a custom made square map with a limited size. In terms of geography, thi
 Note that this base is a little compact and would be difficult (but not impossible) to expand in later stages of the game. Normally it is recommended to leave more space between mines and furnace areas and individual production areas just in case you want to run some new belts through some areas. Meanwhile, the base presents a good example of setting down some main walking paths so that you can align the rest of the base accordingly.
 
 # Demo Map 2: Main Bus 
-![fa-demo-map-2](https://github.com/Factorio-Access/Factorio-Access/assets/17253691/b6671ce1-5dd0-48c7-9ffc-f63cb60c9ff5)
+![fa-demo-map-2](https://github.com/Crimso777/Factorio-Access/assets/17253691/b6671ce1-5dd0-48c7-9ffc-f63cb60c9ff5)
 
 
 This map uses the same geography as Map 1 but a Main Bus base has been built instead of a simpler system. The main bus concept involves large centralized smelting arrays, and the bus itself is made of groups of belts running in parallel. Along the bus, several belts coming out in perpendicular branches and they feed rows of assembling machines, with each role having the same recipe repeated across it. 
@@ -49,7 +49,7 @@ The building groups of this map are as follows:
 7. Along the west side of the main bus, separated by a vertical stone brick path, there is the oil processing area. This area demonstrates the concept of a fluid bus, which follows the main bus logic with pipes instead of belts. The fluid bus begins with a horizontal row of oil refineries and pipes collecting from them. Then the pipes turn a corner and form the vertical fluid bus. There are branches of pipes leading out to rows of chemical plants that repeat the same recipe along each row.
 
 # Demo Map 3: More Systems
-![fa-demo-map-3](https://github.com/Factorio-Access/Factorio-Access/assets/17253691/671990ed-8a48-4b2c-9873-dc64d0fa5c66)
+![fa-demo-map-3](https://github.com/Crimso777/Factorio-Access/assets/17253691/671990ed-8a48-4b2c-9873-dc64d0fa5c66)
 
 This is an extended version of Map 1 with new systems added. The new building groups begin along the horizontal stone brick path that is south of the railway. The groups are:
 1. Solar panels along the horizontal stone brick path south of the railway. More about solar power can be found in Chapter 15.
