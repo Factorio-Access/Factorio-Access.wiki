@@ -11,6 +11,8 @@ If you want to configure the game differently, you can directly edit or delete y
 
 You can also edit the config file yourself line by line using a text editor such as Notepad. In this file, if a line has a semicolon character at the start, it is a comment only and the game ignores it. Some of the comments offer basic info about the settings, but generally you need to know what you are doing. When editing this file, if you want to explore the proposed mod settings and their explanations again, you can find the relevant files inside the "config changes" folder, which has the following path under the main Factorio data folder: "mods\FactorioAccess\config_changes".
 
+If you want to change keybinds, you can find the appropriate line in the config file. A valid keybind may include only one key, with the exception of al including modifier keys such as `CONTROL` or `SHIFT` or `ALT`. The list of keys can be found on [this official wiki page](https://wiki.factorio.com/Prototype/CustomInput#Mandatory_properties) by expanding the table that begins with the line "These names are available for the normal keys".
+
 ## Full list of configuration changes, as of update 0.10.1
 Note: This section is formatted to match the config ini file of the game. The words inside square brackets are settings category names. Lines with semicolons are comments about the settings changes being made or suggested. The lines with equals signs are the settings being overwritten with the recommended values. Some of these changes are optional, and so you can decide for each case separately.
 
