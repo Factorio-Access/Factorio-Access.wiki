@@ -60,31 +60,7 @@ Chapters 1 and 2 introduce the basics of the game such as how inventories work, 
 In addition, we have some non-chapter pages that cover other information about the mod, such as our recommended map called Conpass Valley, or pages that discuss early game milestones, example maps, and unique features of the mod.
 
 # Non-chapter wiki pages
-* [A1 - Factorio Access Unique Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Unique-Features)
-
-* [A2 - Optional preset map - Compass Valley](https://github.com/Factorio-Access/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
-
-* [A3 - Demo Maps](https://github.com/Factorio-Access/Factorio-Access/wiki/Demo-Maps)
-
-* [A4 - Early Game Milestones](https://github.com/Factorio-Access/Factorio-Access/wiki/Early-Game-Milestones)
-
-* [A5 - Compatible Other Mods](https://github.com/Factorio-Access/Factorio-Access/wiki/Compatible-Other-Mods)
-
-* [A6 - Known Bugs](https://github.com/Factorio-Access/Factorio-Access/wiki/Known-Bugs)
-
-* [A7 - Planned Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Planned-Features)
-
-* [A8 - Multiplayer and More Launcher Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features)
-
-* [A9 - Factorio Access Cheat Sheet](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Cheat-Sheet)
-
-* [A10 - About Game Sounds](https://github.com/Factorio-Access/Factorio-Access/wiki/About-Game-Sounds)
-
-* [A11 - Tutorial Transcript](https://github.com/Factorio-Access/FactorioAccess/wiki/Tutorial-Transcript)
-
-* [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
-
-* [Beta Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
+Many wiki pages are not in the chapter system. They include things like the launcher, demo maps, info for contributors, a tutorial transcript, and more. These pages can be found in the navigation sidebar with the numbering of "A1". "A2" and so on.
 
 # Frequently Asked Questions - Last updated April 6th, 2024
 ## Questions about the game in general
