@@ -65,4 +65,4 @@ Consider the following:
 This section is still being written.
 Sometimes robots may oversupply the chests if they happen to be carrying more of an item than was requested. For example, if 1 unit is requested and the robot can carry 4 units, it will try to grab from the supplying chest as many units as it can instead of 1, and deliver all of them.
 
-# Next page: [Chapter 26 - Worker robots part 3 - Blueprints](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints)
+# Next page: [Chapter 26 - Worker robots part 3 - Blueprints and Planners](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints-and-Planners)
