@@ -88,4 +88,8 @@
 
 [Chapter 26 - Worker robots part 3 - Blueprints](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints)
 
-[Chapter 27 - Rocket construction and the late Game](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-27-%E2%80%90-Rocket-Construction-and-the-Late-Game)
+[Chapter 27 - Kruise Kontrol](https://github.com/Factorio-Access/FactorioAccess/wiki/Chapter-27-%E2%80%90-Kruise-Kontrol)
+
+[Chapter 28 - Circuit Networks](https://github.com/Factorio-Access/FactorioAccess/wiki/Chapter-28-%E2%80%90-Circuit-Networks)
+
+[Chapter 29 - Rocket construction and the late Game](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-29-%E2%80%90-Rocket-Construction-and-the-Late-Game)
