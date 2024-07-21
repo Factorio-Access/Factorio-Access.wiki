@@ -26,6 +26,8 @@
 
 [A12 - Info for Contributors](https://github.com/Factorio-Access/FactorioAccess/wiki/Info-for-Contributors)
 
+[A13 - Game Console](https://github.com/Factorio-Access/FactorioAccess/wiki/Game-Console)
+
 [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
 
 [Releases Page](https://github.com/LevFendi/Factorio-Access/releases)
