@@ -30,4 +30,4 @@ When you aim to go larger than a couple thousand SPM, as some mad lads do, your 
 Megabase building strategies may require features such as automatic multi-train systems or flying robots. Some of these features are currently not supported by Factorio Access, but megabasing with existing tools would be possible.
 
 
-# Next Page: Chapter 28 is not written yet
+# Next Page: Missing Link
