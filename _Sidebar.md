@@ -86,7 +86,7 @@
 
 [Chapter 25 - Worker robots part 2 - Logistics networks](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-25-%E2%80%90-Worker-robots-part-2-%E2%80%90-Logistics-networks)
 
-[Chapter 26 - Worker robots part 3 - Blueprints](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints)
+[Chapter 26 - Worker robots part 3 - Blueprints and Planners](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints-and-Planners)
 
 [Chapter 27 - Kruise Kontrol](https://github.com/Factorio-Access/FactorioAccess/wiki/Chapter-27-%E2%80%90-Kruise-Kontrol)
 
