@@ -1,4 +1,4 @@
-# Previous Page: [Chapter 26 - Worker robots part 3 - Blueprints](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints)
+# Previous Page: Missing Link
 
 # Entering the Late Game
 For the sake of this wiki, the late game in Factorio can be considered to begin when you finish researching the rocket silo. Since this research requires 1000 units each of the five main science packs, it puts your production capabilities to the test.
