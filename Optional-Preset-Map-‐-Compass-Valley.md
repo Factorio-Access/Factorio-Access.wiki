@@ -24,7 +24,7 @@ To the northwest, a little beyond the lake, is another large open space that als
 
 In terms of terrain, the east of the valley is dry (dirt 1 to dirt 3), with a sandy area just beyond the ore patches. Meanwhile the west half of the valley is lush grass (grass 1 to grass 3) and there is mostly sparse grass (or grass 4) to the south of the crash site and mostly a mixture of dirt variants to the north.
 
-Beyond the cliffs of the valley, if you keep travelling further in any direction, you will find more ore patches, more oil, and also perhaps enemy structures. Some of the significant locations will be noted now:
+Beyond the cliffs of the valley, if you keep traveling further in any direction, you will find more ore patches, more oil, and also perhaps enemy structures. Some of the significant locations will be noted now:
 
 Far to the north, there is a large iron ore patch among the trees, at +200, -300. 
 
@@ -49,9 +49,9 @@ The preset game settings for new players starting on Compass Valley are the foll
 
 2. Cliff generation has been largely scaled down so that cliffs are not snakey and like mazes to navigate through, but instead they are sparse and mostly rectangular.
 
-3. Enemies have been set to peaceful mode so that they do not attack, even if you go near them, unless you attack them first. This makes combat optional, except for when you need to clear enemies away from a new and distant resource patch. Peacful mode is a popular choice for many first-time players who want to learn the main mechanics of the game before learning combat. It also suits the mod because combat is only partially accessible right now.
+3. Enemies have been set to peaceful mode so that they do not attack, even if you go near them, unless you attack them first. This makes combat optional, except for when you need to clear enemies away from a new and distant resource patch. Peaceful mode is a popular choice for many first-time players who want to learn the main mechanics of the game before learning combat. It also suits the mod because combat is only partially accessible right now.
 
-4. In connection with with making combat optional, enemy bases start farther away from the crash site than usual. Also, enemy evolution is tuned so that time does not affect it but destroying enemy bases affects it a lot and pollution affects it much less than usual.
+4. In connection with making combat optional, enemy bases start farther away from the crash site than usual. Also, enemy evolution is tuned so that time does not affect it but destroying enemy bases affects it a lot and pollution affects it much less than usual.
 
 5. All other settings are the default settings.
 
@@ -70,7 +70,7 @@ If you prefer to use the same map seed but define your own set of game settings,
 * You can use the early game achievements for guidance. [Click here to go to that page.](https://github.com/Factorio-Access/Factorio-Access/wiki/Early-Game-Achievements)
 
 # Space Measurements
-* The lake in the valley's center has a messy shape but it fits within a rectangle that is 50 tiles wide and 55 tiles high, except for on of the extra puddles in the Northeast corner.
+* The lake in the valley's center has a messy shape but it fits within a rectangle that is 50 tiles wide and 55 tiles high, except for one of the extra puddles in the Northeast corner.
 * From the East edge of the lake until the ore patches, there are 60 tiles.
 * From the South edge of the lake until the thick part of the South Forest, there are 75 tiles.
 * From the North edge of the lake until the thick part of the North Forest, there are 20 tiles. 
