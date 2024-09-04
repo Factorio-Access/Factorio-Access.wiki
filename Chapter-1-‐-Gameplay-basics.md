@@ -8,19 +8,19 @@ Be sure to have your screen reader running before starting the launcher. The gam
 
 Loading time can take anywhere between 10 seconds and a few minutes, depending on your computer speed, on whether the game was recently updated, and also on the graphics settings. The game is ready to play when you start hearing ambient sounds, which is usually the starting cut-scene with the sound of fire and explosions. This is your recently crashed spaceship burning, but you are safely outside of it now.
 
-You press "TAB" to end the cut-scene. You are now ready to run around and start interacting with entities. Continue pressing "TAB" to verify that you hear a voice saying that you have your pistol equipped. If you do not hear a voice saying anything then the game is set up incorrectly.
+If the mod is set up correctly, the game will now prompt you to press `TAB` to begin gameplay. You are now ready to run around and start interacting with entities. Continue pressing `TAB` to verify that you hear a voice saying that you have your pistol equipped. If you do not hear a voice saying anything then the game is set up incorrectly.
 
 # Reading the world around you
-Factorio uses a top-down view with a fixed camera. The surface of the planet is mostly flat around you, and so almost everything around can be thought of using only two dimensions. Locations and entities are referenced using compass directions, with the north always being in the "up" direction.
+Factorio uses a top-down view with a fixed camera at a tilted angle. The surface of the planet is mostly flat around you, and so almost everything around can be thought of using only two dimensions. Locations and entities are referenced using compass directions, with the north always being in the "up" direction.
 
 The engineer perceives the world with their attention on one specific point at any given time. This is done using the cursor, which is a representation of their attention. When walking around, the cursor always checks the tile in front of the engineer. However, you can make the cursor move to other points of interest temporarily. For this, you can use Cursor Mode, which moves only the cursor, while the engineer stands in place. Alternatively, you can make the cursor jump directly to nearby or distant entities that were indexed by the engineer's scanner tool.
 
-The world is divided by the navigation system into a grid of square tiles, each about a meter wide. Every tile has coordinates. The zero, zero, point of this grid is the tile you start the game on, just below the crashed spaceship. You can use the grid by pressing "K". This will report the cursor's coordinates, which usually is the tile that you are currently facing or the position of the entity just identified by the entity scanner. 
+The world is divided by the navigation system into a grid of square tiles, each about a meter wide. Every tile has coordinates. The zero, zero, point of this grid is the tile you start the game on, just below the crashed spaceship. You can use the grid by pressing `K`. This will report the cursor's coordinates, which usually is the tile that you are currently facing or the position of the entity just identified by the entity scanner. 
 
 # Walking around
-The engineer can walk around using "W" "A" "S" "D" keys, with "W" walking to the North. There are different walking modes available. By default, you walk in telestep mode, where the engineer walks one tile per key tap. If you tap a new direction key, the engineer turns around accordingly but does not take a step until you tap it again. As you walk or turn, the cursor always moves over to the tile in front of you and announces what is there. This way you can find entities around you. You can walk over most tiles, such as dirt or grass. Telestep Mode announces the type of terrain on the tile in front of you unless there is something more interesting there to announce, such as an entity.
+The engineer can walk around using `WASD` keys, with `W` walking to the North. There are different walking modes available. By default, you walk in telestep mode, where the engineer walks one tile per key tap. If you tap a new direction key, the engineer turns around accordingly but does not take a step until you tap it again. As you walk or turn, the cursor always moves over to the tile in front of you and announces what is there. This way you can find entities around you. You can walk over most tiles, such as dirt or grass. Telestep Mode announces the type of terrain on the tile in front of you unless there is something more interesting there to announce, such as an entity.
 
-You can toggle your walking mode by pressing "CONTROL + W". Some players prefer to use smooth walking for most of the time.
+You can toggle your walking mode by pressing `ALT + W`. Some players prefer to use smooth walking for most of the time.
 
 The other walking mode is smooth walking. In this mode, the engineer runs around freely while taking audible steps. The cursor continues to stay in front of the engineer at all times but it now it announces only entities and not terrain tiles. Smooth walking allows breaking out of grid alignment, which lets the engineer squeeze through between buildings and step around smaller entities. It also makes it possible to miss small entities that you are running toward.
 
@@ -30,28 +30,28 @@ In addition to walking, the engineer is able to move around by driving or riding
 The surface of the planet is covered in entities. Most of them are natural entities such as trees and rocks, but the engineer can add their own artificial entities such as machines. Most entities are fixed in place such that they can only be picked up as items or destroyed. Moving entities can include fish, vehicles, robots, or enemies (if enabled). Apart from entities, the surface of the planet has various terrain types such as dirt, grass, or sand.
 
 # The entity scanner
-The engineer's portable scanner tool indexes and reports nearby entities as well as distant entities in charted areas. The scanner always has enough power to work but it does not run continuously. You can run the scanner by pressing "END". This will take a moment to scan and index all entities within range and create the scan list for you to browse. You can go up and down the entries on this list by pressing "PAGE UP" and "PAGE DOWN" and you can re-check the current entry by pressing "HOME". The "UP" and "DOWN" arrow keys can be used for this as well but not in Cursor Mode. When you read a scan entry, your cursor automatically jumps to the listed position. This allows you to explore around the scanned position in Cursor Mode or to teleport to the position by pressing "SHIFT + T".
+The engineer's portable scanner tool indexes and reports nearby entities as well as distant entities in charted areas. The scanner always has enough power to work but it does not run continuously. You can run the scanner by pressing `END`. This will take a moment to scan and index all entities within range and create the scan list for you to browse. You can go up and down the entries on this list by pressing `PAGE UP` and `PAGE DOWN` and you can re-check the current entry by pressing `HOME`. If you do not have the page keys, there are alternate controls that use the `UP` and `DOWN` arrow keys. When you read a scan entry, your cursor automatically jumps to the listed position. This allows you to explore around the scanned position in Cursor Mode or to teleport to the position by pressing `SHIFT + T`.
 
 Every entry in the scan list represents an entity that existed at that specific position at the time of scanning. Therefore moving or destroyed entities will be listed incorrectly. 
 
-If there are multiple instances of the same entity, they will be all listed in the same entry in the scan list, so that every time you go up or down the scan list, it will read a new type of entry. When you want to switch between different instances of the same entry, such as finding different forests, use "SHIFT + PAGE UP" and "SHIFT + PAGE DOWN".
+If there are multiple instances of the same entity, they will be all listed in the same entry in the scan list, so that every time you go up or down the scan list, it will read a new type of entry. When you want to switch between different instances of the same entry, such as finding different forests, use `SHIFT + PAGE UP` and `SHIFT + PAGE DOWN`.
 
 Some entities have special rules for being organized in the scan list. For example, resource entities such as ore patches, forests, and water bodies, are always listed as aggregate entities. One instance of an aggregate entity represents an entire area filled with the relevant resource, such as an entire lake or entire ore patch, and the reported position for an aggregate entity is usually the position of the closest edge.
 
-By default, entries in the scan list are sorted by distance to the engineer's position at the time of scanning. If you move after completing a scan, the relative distance of an entry according to your current position will change and remain correct, but the reference position used for sorting the list will not change. You can refresh the reference position by scanning again from your new position or by pressing "N" to re-sort. You can also sort scan list entries by number instead of distance, by pressing "SHIFT + N", meaning that the entities counted the most will be listed first.
+By default, entries in the scan list are sorted by distance to the engineer's position at the time of scanning. If you move after completing a scan, the relative distance of an entry according to your current position will change and remain correct, but the reference position used for sorting the list will not change. You can refresh the reference position by scanning again from your new position or by pressing `CONTROL + N` to re-sort. You can also sort scan list entries by number instead of distance, by pressing `SHIFT + N`, meaning that the entities counted the most will be listed first.
 
-The scan list can also be filtered so that it lists only a specific category of entries, such as listing only buildings, or only enemies. You can change the filter category by pressing "CONTROL + PAGE UP" and "CONTROL + PAGE DOWN".
+The scan list can also be filtered so that it lists only a specific category of entries, such as listing only buildings, or only enemies. You can change the filter category by pressing `CONTROL + PAGE UP` and `CONTROL + PAGE DOWN`.
 
 # Cursor mode
-Normally, the cursor is checking the tile in front of the engineer. However, sometimes it is more useful to move the cursor without moving the engineer. You can do this by switching to Cursor Mode by pressing "I". The cursor will begin where it last was, but now pressing "W" "A" "S" "D" moves only it. You can also use the arrow keys for this. 
+Normally, the cursor is checking the tile in front of the engineer. However, sometimes it is more useful to move the cursor without moving the engineer. You can do this by switching to Cursor Mode by pressing `I`. The cursor will begin where it last was, but now pressing `WASD` moves only it. You can also use the `ARROW KEYS` for this. 
 
 Cursor mode is useful for tasks like exploring how buildings are positioned in an area without having to worry about moving the engineer in between them. The mode also helps when you want to precisely place down a machine in hand, or to interact with entities you cannot directly reach due to having obstacles in the way.
 
-The detached cursor can move as far away as you want, but most cursor-based interactions with entities can only happen within the reaching distance of the engineer, which is about 10 tiles. The cursor can be returned back to the engineer by pressing "J" or the engineer can be teleported to the cursor position by pressing "SHIFT + T". Pressing "K" will give the cursor coordinates and "SHIFT + K" will give the relative distance and direction for the cursor position. You can switch out of Cursor Mode by pressing "I".
+The detached cursor can move as far away as you want, but most cursor-based interactions with entities can only happen within the reaching distance of the engineer, which is about 10 tiles. The cursor can be returned back to the engineer by pressing `J` or the engineer can be teleported to the cursor position by pressing `SHIFT + T`. Pressing `K` will give the cursor coordinates and `SHIFT + K` will give the relative distance and direction for the cursor position. You can switch out of Cursor Mode by pressing `I`.
 
 
 # Area scanning with large cursors
-In Cursor Mode, the cursor size can be increased by pressing "SHIFT + I" and decreased by pressing "CONTROL + I". When the cursor size is larger than the default of 1, the cursor is used for area scanning. The area scan counts the entities that fall within the cursor area (based on their anchor points) and then lists the entities found, sorted by count. In addition it scans for paved tiles and water tiles.
+In Cursor Mode, the cursor size can be increased by pressing `SHIFT + I` and decreased by pressing `CONTROL + I`. When the cursor size is larger than the default of 1, the cursor is used for area scanning. The area scan counts the entities that fall within the cursor area (based on their anchor points) and then lists the entities found, sorted by count. In addition it scans for paved tiles and water tiles.
 
 # Finding distant entities by charting areas
 The scanner tool is ready for use around your crash site, but it must be configured if you want to find distant entities: The entity scanner can only scan for entities within charted areas, where the scanner has a map model of the terrain so that it can differentiate between entities and terrain structures. An entity in a charted area can be indexed by the scanner from as far as 2500 tiles away, but an entity in an uncharted area could be as near as 100 tiles while it cannot be indexed. Therefore, charting distant areas is a key part of finding distant entities of interest, such as oil pools or ore patches.
@@ -64,11 +64,11 @@ If you choose to go exploring yourself, you can use the area scanning feature of
 
 
 # Teleporting and fast travel
-You can teleport to the cursor position by pressing "SHIFT + T". This is useful for cases like teleporting to a scan list entry. You cannot teleport while in a vehicle or when a menu is open. If the target location is not somewhere that you can stand, the nearest valid location will be the new target.
+You can teleport to the cursor position by pressing `SHIFT + T`. This is useful for cases like teleporting to a scan list entry. You cannot teleport while in a vehicle or when a menu is open. If the target location is not somewhere that you can stand, the nearest valid location will be the new target.
 
 You can also teleport to fast travel locations, which are locations that you can select and name as you please.
 
-Press "V" to open the fast travel menu. Press "W" and "S" to navigate the fast travel points list, and press "A" and "D" to navigate list options, such as renaming a point, deleting a point, or creating a new point. When creating a new point, the cursor location will be selected and you will be prompted to type in the travel point name and press "ENTER" to submit it.
+Press `V` to open the fast travel menu. Press `W` and `S` to navigate the fast travel points list, and press `A` and `D` to navigate list options, such as renaming a point, deleting a point, or creating a new point. When creating a new point, the cursor location will be selected and you will be prompted to type in the travel point name and press `ENTER` to submit it.
 
 It is useful to set up fast travel to areas you want to revisit frequently, such as your power generation area or storage area. Teleporting is a feature unique to Factorio Access, meant as the alternative to vision-based path finding across an area with several obstacles.
 
@@ -77,18 +77,18 @@ It is useful to set up fast travel to areas you want to revisit frequently, such
 Manually interacting with an entity almost always requires first finding it with the cursor, by walking up to the entity, or using the scanner tool or Cursor Mode. When the cursor identifies an entity, it is considered to be selected. The name of the entity is read out immediately and some basic information. 
 
 For a selected entity, there might be several possible interactions:
-* You can check further information about the entity, such its status, by pressing "RIGHT BRACKET".
-* You can read its written description by pressing "Y".
-* You can read its coordinates by pressing "K".
-* You can check its distance from you by pressing "SHIFT + K".
-* In Cursor Mode, you can read the exact part of an entity under the cursor when you press "K", such as the southwest corner or the north edge. 
-* You can open its menu by pressing "LEFT BRACKET".
-* You can switch between its different sectors using "TAB" and "SHIFT + TAB".
-* You can copy its settings by pressing "SHIFT + RIGHT BRACKET".
-* You can paste settings onto it by pressing "SHIFT + LEFT BRACKET".
-* You can shoot at it (not recommended) by pressing "C".
-* You can try to mine it or pick it up by holding "X". Other mining options are available too, check Chapter 2.
-* You can collect all relevant items from inside it by pressing "CONTROL + LEFT BRACKET"
+* You can check further information about the entity, such its status, by pressing `RIGHT BRACKET`.
+* You can read its written description by pressing `Y`.
+* You can read its coordinates by pressing `K`.
+* In Cursor Mode, you can read the exact part of an entity under the cursor when you press `K`, such as the southwest corner or the north edge. 
+* You can check its distance from you by pressing `SHIFT + K`.
+* You can open its menu by pressing `LEFT BRACKET`.
+* You can switch between its different sectors using `TAB` and `SHIFT + TAB`.
+* You can copy its settings by pressing `SHIFT + RIGHT BRACKET`.
+* You can paste settings onto it by pressing `SHIFT + LEFT BRACKET`.
+* You can shoot at it (not recommended) by pressing `C`.
+* You can try to mine it or pick it up by holding `X`. Other mining options are available too, check Chapter 2.
+* You can collect all relevant items from inside it by pressing `CONTROL + LEFT BRACKET`.
 * You can move items quickly into or out of it with other cursor shortcuts. Most interactions require the engineer to have the entity within reach, which is about 10 tiles.
 
 When mining an entity, it may take a few seconds to pick up the entity and a sound cue is heard during the mining, and also when the mining finishes. This automatically adds the picked up items into your inventory.
@@ -101,15 +101,16 @@ Everything you do in Factorio is about items. You either need to acquire them, d
 Examples of items include pieces of wood or ore, but also deployable buildings such as drills or inserters. Thanks to video game logic, or perhaps space age technology, even huge buildings can exist in the convenient form of small item entities that can be held in hand, and in your fairly large player inventory. When inside inventory slots, most items can "stack", meaning that several of them can be put into a single item slot before the slot is full. The stack sizes are usually 50 to 200 for small items and 1 to 5 for large items. Stacks can also be partially filled.
 
 # Inventory
-The engineer has a fairly large inventory that can hold up to thousands of items. It is composed of a grid of slots that is 10 wide and at least 20 high. Any slot can take any item stack, but only one stack at a time. Press "E" to open the inventory menu, which will immediately select and read the first slot. You can move along slots with "W" "A" "S" "D". Each slot will announce the name of the item in it, maybe give some details, and then give a count of how many units the item stack has. When you reach the end of an inventory row, the cursor cycles back to the start of the same row. Therefore you need to move the cursor in two directions to cover the whole inventory.
+The engineer has a fairly large inventory that can hold up to thousands of items. It is composed of a grid of slots that is 10 wide and at least 20 high. Any slot can take any item stack, but only one stack at a time. Press `E` to open the inventory menu, which will immediately select and read the first slot. You can move along slots with `WASD`. Each slot will announce the name of the item in it, maybe give some details, and then give a count of how many units the item stack has. When you reach the end of an inventory row, the cursor cycles back to the start of the same row. Therefore you need to move the cursor in two directions to cover the whole inventory.
 
 For the selected item slot, you have a few options. 
-* You can press "K" to get the row and column number for this slot. 
-* You can press "Y" to read the item's description, which begins with its deployed sized, if applicable. 
-* You can take the item into your hand by pressing "LEFT BRACKET". This makes the cursor hold the item.
-* You can assign the item to a quickbar slot (explained in a later section) by pressing "CONTROL" and the appropriate number key.
-* If in the inventory menu itself, you can try to equip the item by pressing "SHIFT + LEFT BRACKET".
-* If in a building menu, you can smart-insert the item stack into the building by pressing "SHIFT + LEFT BRACKET".
+* You can press `K` to get the row and column number for this slot. 
+* You can press `Y` to read the item's description, which begins with its deployed sized, if applicable.
+* You can learn about its production statistics by pressing `U`.
+* You can take the item into your hand by pressing `LEFT BRACKET`. This makes the cursor hold the item.
+* You can assign the item to a quickbar slot (explained in a later section) by pressing `CONTROL` and the appropriate number key.
+* If in the inventory menu itself, you can try to equip the item by pressing `SHIFT + LEFT BRACKET`.
+* If in a building menu, you can smart-insert the item stack into the building by pressing `SHIFT + LEFT BRACKET`.
 * More options will be implemented regarding other features.
 
 The game always keeps the player inventory sorted with specific rules. For example, items will start filling in from the first row at the top. When a slot becomes empty, every slot after it shifts back to close the gap. Also, if you have multiple stacks of the same item, they will always be side by side except when the end of one row carries over to the start of the next row. Items are sorted according to their categories, which are further explained in a later section, and within the categories they have a particular order as well, based on a hidden sorting number for each item type.
