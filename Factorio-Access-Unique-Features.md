@@ -1,4 +1,4 @@
-# About Factorio Access unique features list - Last updated April 14th, 2024
+# About Factorio Access unique features list - Last updated September 8th, 2024
 The overall idea of Factorio Access is to translate a smooth visual-heavy experience into a smooth fully-audio experience, while preserving the original experience as much as possible. In this sense, many features are essentially direct translations, such as the audio menus that stand in place for graphical menus. Meanwhile, some audio menus are less direct translations because they combine regular menu interactions along with information that gets visually reported via the tooltip or sprite graphics. Similarly, sometimes mod features are indirect but coherent alternatives to visual features, with the differences being explained on this page.
 
 While preserving the vanilla experience the highest priority, we also recognize that the audio medium has its own strengths, weaknesses, and opportunities. In this sense, the mod also has some unique features that greatly improve the audio game experience while they would not be immediately recognizable to vanilla players, but the mod takes care to add visual elements to these features to make them quickly understandable. Meanwhile, the mod gives great importance to not simplifying the game while making it accessible, and so the impact of each unique feature is weighed and explained on this page so that players may decide what they want to do with them.
@@ -73,21 +73,38 @@ Teleporting has some game-changing advantages such as jumping over barriers and 
 
 # 3. Cursor features, including building and mining
 ## The mod cursor
-The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews. The mouse pointer is locked by the mod to follow the mod cursor so that it displays building previews correctly. This arrangement allows selecting entities correctly, even when the selected location is not on the screen. If desired, the mouse pointer can be unlocked and used for selection either in Vanilla Mode or temporarily by middle clicking the mouse.
+The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews. The mouse pointer is locked by the mod to follow the mod cursor so that it displays building previews correctly. This arrangement allows selecting entities correctly, even when the selected location is not on the screen. If desired, the mouse pointer can be unlocked and used for selection either in Vanilla Mode or temporarily by `middle clicking` the mouse.
 
-When the mod cursor is not on screen, the mouse pointer is brought to the center of the screen. Therefore some late game features still require correct cursor adjustment for them to be used remotely, but this will be worked on later.
+The cursor represents the player's attention and so it is moved to an indexed scanner location or travel location when it is selected from a list. Also, like the mouse pointer, the cursor holds what the player has in hand.
+
+## Cursor resizing and area scanning
+The cursor can be resized so that it covers not a single tile but the center of a larger square. The enlarged cursor can conduct local scans to summarize what can be found within a specific area. It is also used when paving the ground with a large brush.
+
+## Cursor skipping
+While the cursor can be moved by a single tile or by its own size, the mod also supports smart movement via different types of cursor skipping. 
+
+The general form of cursor skipping continues along the same line until it finds something different. It is used to skip over empty areas, water bodies, ore patches, and across large buildings.
+
+The skip-by-preview mode shifts the cursor by the exact length or width of the object in hand so that it can be quickly placed in a repeating pattern.
 
 ## Remote View
-The mod's version of Map View is remote view, which simply locks the camera to the cursor instead of the character. It can be used for remote interactions such as placing blueprints or examining distant areas.
+The mod's version of Map View is remote view, which simply locks the camera (and microphone) to the cursor instead of the character. It can be used for remote interactions such as placing blueprints or examining distant areas.
+
+## Audio Rulers
+As a recently added feature, the player is able to specify a point as the center of an audio ruler, which then extends out four ruler lines into the cardinal directions. Whenever the cursor is next to or on top of a ruler line, the game plays a note. The ruler line are hit also during cursor skipping. This feature allows players to move with respect to points they defined without needing to count or check coordinates. They are alternatives to visual markers in the world or on the map.
+
+Note: Visual drawings of audio rulers is a planned feature.
 
 ## Building previews
-In the mod, a building can either be dropped directly in front of the character, or it can be precisely placed using the mod cursor. When the building is held by the mod cursor, it is always held by its north west corner, for ease of use. The vanilla game holds buildings from the center, and so we force the mouse pointer to offset itself to correctly follow the mod cursor while drawing building previews. 
+In the mod, a building can either be dropped directly in front of the character, or it can be precisely placed using the mod cursor. When the building is held by the mod cursor, it is always held by its north west corner, for ease of use. The vanilla game holds buildings from the center, and so the mod forces the mouse pointer to offset itself to correctly follow the mod cursor while drawing building previews. 
+
+Note: If the mod cursor and mouse pointer are ever out of sync, the mod cursor is the one applied by the mod.
 
 ## Rotating previews and buildings
-Cursor rotation behavior cannot be directly read by the mod. Therefore the mod predicts the rotation behavior and acts accordingly. The mod is always consistent with the building rotation information that it reads out, but it can sometimes lose synchronization with the mouse pointer previews. This can be restored by using the pipette tool, which guarantees synchronization.
+Cursor rotation behavior cannot be directly read by the mod. Therefore the mod predicts the rotation behavior and acts accordingly. The mod is always consistent with the building rotation information that it reads out, but it can sometimes lose synchronization with the mouse pointer previews. This can be restored by using Factorio's own pipette tool, which guarantees synchronization.
 
 ## Build area clearing
-When a previewed building is going to be placed, the mod automatically mines up obstacles in the build preview area for you. The obstacles include trees, rocks, items on the ground, and remnants, but not built structures or structures that need to be removed using special tools. This clearing feature is used a little more aggressively when building rail structures because of their complex shapes.
+When a previewed building is going to be placed, the mod automatically mines up expendable obstacles in the build preview area for you. These obstacles include trees, rocks, items on the ground, and remnants, but not built structures or structures that need to be removed using special tools. This clearing feature is used a little more aggressively when building rail structures because of their complex shapes.
 
 ## Building nudging
 The mod offers the option to nudge placed buildings to the side by 1 tile at a time, if the new spot is a valid building location. This is essentially the same as rapidly picking up and putting down a building one tile to the side.
@@ -96,7 +113,9 @@ The mod offers the option to nudge placed buildings to the side by 1 tile at a t
 In this mode, items are placed down behind the player as they walk or as they move the cursor. This is the alternative to building by dragging the cursor using the mouse. The building previews are adjusted to match this.
 
 ## Area mining and obstacle clearing
-When you press SHIFT + X on an empty tile, this feature lets you instantly mine up obstacles like trees, rocks, and ground items within a 5 tile radius. It also clears away tree stumps and scorch marks. Hunting down the precise locations of these objects is time consuming without visual assistance and so this feature provides a shortcut for that. 
+When you press `SHIFT + X` on an empty tile, this feature lets you instantly mine up obstacles like trees, rocks, and ground items within a 10 tile radius. It also clears away tree stumps and similar remnants. Hunting down the precise locations of these objects is time consuming without visual assistance and so this feature provides a shortcut for that. 
+
+This feature also exists for clearing away ghosts, with also a stronger version that clears ghosts in a 100 tiles radius.
 
 ## Instant mining tool
 In vanilla mode you are able to rapidly pick up buildings using the mouse cursor when you hold down the mining button. This feature follows the same logic by having the player instantly pickup any buildings touched by the cursor while they have the instant mining (cut-paste) tool in hand.
