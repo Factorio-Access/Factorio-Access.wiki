@@ -16,6 +16,8 @@ The good news is that you are a very skilled engineer who can craft a lot of thi
 
 Factorio is played from essentially a top-down perspective on a mostly flat, two dimensional world that can be divided into square tiles such that everything can be referenced using coordinates or compass directions. When the enemies are in peaceful mode or are turned off, you can play the game at your own pace, and gradually you put together sprawling machine systems that do tons of cool things autonomously. The game has very good sound design, but it also has a lot of features that rely on vision, which is where the Factorio Access mod comes in.
 
+More info about the game can be found on **this wiki**, or the game's [official website](https://www.factorio.com/) or [official wiki](https://wiki.factorio.com/).
+
 # Factorio Access intro
 Factorio Access is a free and open source modification that reads the world and behavior inside Factorio so that it can be played without needing vision. The mod is an unofficial Factorio project by volunteers. It is written in Lua, and using the official Factorio modding API, which allows us to access most of the game elements with ease. The mod follows a philosophy of keeping the original experience of the game as much as possible, and so the focus primarily is to give information that would usually be provided visually, while you do the building and planning as usual. The mod also has some unique features, but they are meant to be alternatives to the vanilla features that are dependent on vision. You can read more about these in the [Unique Features page](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Unique-Features).
 
