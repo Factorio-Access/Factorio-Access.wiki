@@ -112,13 +112,18 @@ The mod offers the option to nudge placed buildings to the side by 1 tile at a t
 ## Build lock mode
 In this mode, items are placed down behind the player as they walk or as they move the cursor. This is the alternative to building by dragging the cursor using the mouse. The building previews are adjusted to match this.
 
+Build lock mode can be combined with the large cursor to pave roads around the player as they run outside of cursor mode.
+
 ## Area mining and obstacle clearing
 When you press `SHIFT + X` on an empty tile, this feature lets you instantly mine up obstacles like trees, rocks, and ground items within a 10 tile radius. It also clears away tree stumps and similar remnants. Hunting down the precise locations of these objects is time consuming without visual assistance and so this feature provides a shortcut for that. 
 
 This feature also exists for clearing away ghosts, with also a stronger version that clears ghosts in a 100 tiles radius.
 
-## Instant mining tool
+## Instant mining with the cut-paste tool
 In vanilla mode you are able to rapidly pick up buildings using the mouse cursor when you hold down the mining button. This feature follows the same logic by having the player instantly pickup any buildings touched by the cursor while they have the instant mining (cut-paste) tool in hand.
+
+## Planner tool support
+The mod allows using planner tools such as the copy-paste tool and the blueprint planner using the mod cursor for area selection. This makes using the tools in the mod very similar to how they are in vanilla.
 
 ## Underground belt building assistance
 The mod allows building underground belt chutes without having to rotate the cursor. This clarifies the building process significantly because normally visual observation is used to build these structures easily.
@@ -132,11 +137,11 @@ Steam engine placement is very precise in a way that is not required from mod pl
 ## Autonomous building and mining
 Using the integrated Kruise Kontrol mod, simple bulk actions such as building over ghost markers, removing marked buildings, chopping nearby trees, and mining ores by hand, can all be done autonomously.
 
-## The structure travel tool
-This semi-deprecated tool offers another way to jump the cursor between neighboring entities based on how they are positioned with respect to each other.
 
 # 4. Menus
-Most if not all menus created for the mod draw an icon both on the player's graphical interface and above the player's character on the map. This is for easy visual following of the mod-specific menus being used.
+The mod uses several audio menus as direct alternatives to the graphical menus that open alongside them. Some audio menus have extra information such as those from the vanilla graphical tooltips or sprite animations. Some audio menus provide alternate ways to give vanilla inputs, like train stop menus being used to set train schedules. All audio menus have icons drawn on screen and over the player's head on the map to indicate when they are open. This makes it easier to follow the mod gameplay.
+
+Note: Graphical menus sometimes do not update live while audio menus apply changes to the properties of relevant buildings.
 
 ## The character menu
 The inventory screen is structured the same in both Vanilla and Access, but in the mod its slots are navigated using arrow keys instead of the mouse. The same applies for interacting with slots of building inventories.
@@ -147,7 +152,7 @@ Players of the mod can cycle through the crafting recipe lists and the tabs of t
 ## The technology menu
 The technology menu is also accessed from the character menu, although the graphical interface for the vanilla tech tree is not shown. Therefore a player may be browsing technologies while the screen shows only the character inventory. The current technology menu in the mod simply lists which technologies are available, locked, or completed. For each technology in the three lists, information such as the cost, the prerequisite technologies, and the description can be learned. Players can check ongoing research progress at any time by pressing "T". Meanwhile, the visual technology tree can be accessed and navigated using the graphical buttons as usual. 
 
-## Chest inventories
+## Chest inventory rows
 Currently, chests in the mod have inventory row lengths of 8 so that they can be navigated easily, due to having capacities that are multiples of 8. This does not match with the vanilla chest GUI inventory rows that have a length of 10. Chest inventory slots can be locked in the mod using keybinds instead of the mouse.
 
 ## Warnings menu
@@ -197,12 +202,20 @@ When you stand on or by a rail tile, this feature gives audio cues when trains a
 The mod makes trains honk when you are manually driving towards a closed rail signal or when you are on a train that has other trains in its rail signal block. This serves as audio warning about possible train collisions, as an alternative to visual observation of trains and signals.
 
 ## Stop on Red mod integration
-The mod release packages now include the mod Stop on Red by DaveMcW. The mod makes manually driven trains brake when approaching closed rail signals. This serves as a safety feature, as an alternative to visual observation of signals.
+The mod release packages now include the mod [Stop on Red by DaveMcW](https://mods.factorio.com/mod/stop-on-red). The mod makes manually driven trains brake when approaching closed rail signals. This serves as a safety feature, as an alternative to visual observation of signals.
 
 # 6. Roads and Cars
-## Car driving
-The mod has a driving system where the object ahead of you beeps at a frequency that explains how close it is. Furthermore, autonomous driving at various levels has been added thanks to integrating other mods such as Vehicle Snap, Pavement Driving Assist, and Kruise Kontrol.
+## Car collision alerts
+The mod has a driving system where the object ahead of you beeps at a frequency that explains how close it is. You are able to press a key to read out its name and distance from you.
 
+## Vehicle Snap
+This [mod by Zaflis](https://mods.factorio.com/mods/Zaflis/VehicleSnap) comes packaged with Factorio Access GitHub releases. When manually driving and enabled, the mod helps by snapping the car rotation to a cardinal or diagonal direction with precision.
+
+## Pavement Driving Assist Continued
+This [mod by azaghal](https://mods.factorio.com/mod/PavementDriveAssistContinued) comes packaged with Factorio Access GitHub releases. When manually driving and enabled, this mod makes the vehicle steer itself to stay on paved roads. The mod also adds various paved traffic signs to allow autonomous road driving. It also includes a constant speed driving mode that works off road as well.
+
+## Kruise Kontrol Driving
+Selecting a point with Kruise Kontrol will make the player autonomously drive to the point. Warning: The initial turn the car makes does not avoid obstacles within 10 tiles, so it is important to engage this mode while in a relatively open area or while facing the correct exit from the start area.
 
 # 7. Combat
 
@@ -212,8 +225,11 @@ Depending on how close a player is to the nearest enemy, an alert sound plays. T
 ## Gun aim lock assist tool
 Some guns in the game automatically aim at enemies for you. Others allowed only shooting freely at the cursor. We have added automatic aiming assistance for all guns, and we added a sound cue to indicate when the aim has locked.
 
-## Autonomous combat
-Using the integrated Kruise Kontrol mod, the player is able to specify an enemy and the character fights enemies in that area by themselves.
+## Grenade aiming assist
+When a grenade or similar thrown weapon is used in the mod, it is automatically aimed at enemies within range while also maintaining a minimum safe distance from the throwing player, but not other players.
+
+## Autonomous combat with Kruise Kontrol
+Using the integrated Kruise Kontrol mod, the player is able to specify an enemy and the character fights enemies in that area by themselves. The autonomous fighting is fairly efficient.
 
 ## Building damaged or destroyed alert sounds
 These audio alerts read out damaged or destroyed building locations, as an alternative to the visually drawn arrows and icons used to show damaged or destroyed buildings in the vanilla game.
