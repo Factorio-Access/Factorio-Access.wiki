@@ -3,7 +3,7 @@ The overall idea of Factorio Access is to translate a smooth visual-heavy experi
 
 While preserving the vanilla experience the highest priority, we also recognize that the audio medium has its own strengths, weaknesses, and opportunities. In this sense, the mod also has some unique features that greatly improve the audio game experience while they would not be immediately recognizable to vanilla players, but the mod takes care to add visual elements to these features to make them quickly understandable. Meanwhile, the mod gives great importance to not simplifying the game while making it accessible, and so the impact of each unique feature is weighed and explained on this page so that players may decide what they want to do with them.
 
-# General
+# 1. General
 ## Custom Factorio launcher
 Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports game configuration setup, map setup, savegame loading, toggling mods on or off, and multiplayer setup. It is smoother for Access players to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher is also how the game connects with the system vocalizer. Read more about the launcher in [its own page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
 
@@ -36,7 +36,7 @@ This mode exists for sighted players who want to use the mod to play multiplayer
 ## Automated Actions with Kruise Kontrol Mode
 Kruise Kontrol is originally a mod by Factorio developer Klonan that allows you to let the character do some basic actions autonomously, such as walking or driving to a specific location or placing buildings into locations that are already marked. Factorio Access uses [Kruise Kontrol Remote](https://mods.factorio.com/mod/Kruise_Kontrol_Remote), a custom version of this mod as a strongly-integrated optional feature. The character in Kruise Kontrol Mode makes low level decisions autonomously, such as path finding or crafting something that needs to built. As this feature is optional and unable to make large decisions, it is regarded as a convenience tool for those who would like to use it.
 
-# Navigation
+# 2. Navigation
 ## Map coordinate tracking
 The coordinate grid in Factorio is usually not explained to the player, while players typically use the map tool instead. Factorio Access uses the coordinates extensively, for giving the absolute or relative positions of objects. The origin point of the coordinate grid is the spot by the spaceship crash site where you begin the game.
 
@@ -71,7 +71,7 @@ Teleportation is the alternative to visually checking your path or map in order 
 Teleporting has some game-changing advantages such as jumping over barriers and lakes or outrunning enemies. Players are encouraged to use autonomous walking instead but this option remains for those who prefer the convenience of it.
 
 
-# Cursor features, including building and mining
+# 3. Cursor features, including building and mining
 ## The mod cursor
 The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews. The mouse pointer is locked by the mod to follow the mod cursor so that it displays building previews correctly. This arrangement allows selecting entities correctly, even when the selected location is not on the screen. If desired, the mouse pointer can be unlocked and used for selection either in Vanilla Mode or temporarily by middle clicking the mouse.
 
@@ -116,7 +116,7 @@ Using the integrated Kruise Kontrol mod, simple bulk actions such as building ov
 ## The structure travel tool
 This semi-deprecated tool offers another way to jump the cursor between neighboring entities based on how they are positioned with respect to each other.
 
-# Menus
+# 4. Menus
 Most if not all menus created for the mod draw an icon both on the player's graphical interface and above the player's character on the map. This is for easy visual following of the mod-specific menus being used.
 
 ## The character menu
@@ -144,7 +144,7 @@ This tool allows reading the contents of an entire transport belt by interfacing
 In the mod, logistic requests are managed via keyboard shortcuts per item rather than a character menu with an item selector, but we plan to add that too later on. In addition, logistic networks can be named so that they can be distinguished easily.
 
 
-# Rails and trains
+# 5. Rails and trains
 
 ## Train menu
 The train menu of the mod gives information about the structure and contents and schedule of a train. In vanilla, this information can be obtained from visual observation and sidebar menus and the graphical train menu. Similarly, the train menu allows examining and editing train schedules like in the vanilla menu. 
@@ -180,12 +180,12 @@ The mod makes trains honk when you are manually driving towards a closed rail si
 ## Stop on Red mod integration
 The mod release packages now include the mod Stop on Red by DaveMcW. The mod makes manually driven trains brake when approaching closed rail signals. This serves as a safety feature, as an alternative to visual observation of signals.
 
-# Driving assistance
+# 6. Roads and Cars
 ## Car driving
 The mod has a driving system where the object ahead of you beeps at a frequency that explains how close it is. Furthermore, autonomous driving at various levels has been added thanks to integrating other mods such as Vehicle Snap, Pavement Driving Assist, and Kruise Kontrol.
 
 
-# Combat
+# 7. Combat
 
 ## Enemy proximity alerts
 Depending on how close a player is to the nearest enemy, an alert sound plays. This is an alternative to visually tracking enemies.
