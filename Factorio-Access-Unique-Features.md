@@ -33,8 +33,8 @@ In vanilla, you cannot walk over pipes and you need to navigate around them or m
 ## Vanilla Mode
 This mode exists for sighted players who want to use the mod to play multiplayer with friends, but also want to keep more of the Vanilla Factorio experience. Several mod features are disabled, such as the narrator and the mod cursor.
 
-## Automated Actions with Kruise Kontrol Mode
-Kruise Kontrol is originally a mod by Factorio developer Klonan that allows you to let the character do some basic actions autonomously, such as walking or driving to a specific location or placing buildings into locations that are already marked. Factorio Access uses [Kruise Kontrol Remote](https://mods.factorio.com/mod/Kruise_Kontrol_Remote), a custom version of this mod as a strongly-integrated optional feature. The character in Kruise Kontrol Mode makes low level decisions autonomously, such as path finding or crafting something that needs to built. As this feature is optional and unable to make large decisions, it is regarded as a convenience tool for those who would like to use it.
+## Automated actions with Kruise Kontrol Mode
+Kruise Kontrol is originally [a mod by Factorio developer Klonan](https://mods.factorio.com/mod/Kruise_Kontrol) that allows you to let the character do some basic actions autonomously, such as walking or driving to a specific location or placing buildings into locations that are already marked. Factorio Access uses [Kruise Kontrol Remote](https://mods.factorio.com/mod/Kruise_Kontrol_Remote), a custom version of this mod as a strongly-integrated optional feature. It is included in our GitHub releases. The character in Kruise Kontrol Mode makes low level decisions autonomously, such as path finding or crafting something that needs to built. As this feature is optional and unable to make large decisions, it is regarded as a convenience tool for those who would like to use it.
 
 # 2. Navigation
 ## Map coordinate tracking
@@ -136,8 +136,8 @@ In the mod, when you try to place an offshore pump near water, the game automati
 ## Steam engine building assistance
 Steam engine placement is very precise in a way that is not required from mod players until much later in the game. Therefore we added the optional shortcut to press a keybind and make the mod place a steam engine by itself in front of an available boiler.
 
-## Autonomous building and mining
-Using the integrated Kruise Kontrol mod, simple bulk actions such as building over ghost markers, removing marked buildings, chopping nearby trees, and mining ores by hand, can all be done autonomously.
+## Autonomous building and mining with Kruise Kontrol integration
+Using Kruise Kontrol Mode, simple bulk actions such as building over ghost markers, removing marked buildings, chopping nearby trees, and mining ores by hand, can all be done autonomously. These are convenience actions. If the character does not have items on hand for filling in a ghost, they try to collect materials from nearby belts and craft the buildings autonomously.
 
 
 # 4. Menus
@@ -220,13 +220,13 @@ The mod release packages now include the mod [Stop on Red by DaveMcW](https://mo
 ## Car collision alerts
 The mod has a driving system where the object ahead of you beeps at a frequency that explains how close it is. You are able to press a key to read out its name and distance from you.
 
-## Vehicle Snap
+## Vehicle Snap mod integration
 This [mod by Zaflis](https://mods.factorio.com/mods/Zaflis/VehicleSnap) comes packaged with Factorio Access GitHub releases. When manually driving and enabled, the mod helps by snapping the car rotation to a cardinal or diagonal direction with precision.
 
-## Pavement Driving Assist Continued
+## Pavement Driving Assist Continued mod integration
 This [mod by azaghal](https://mods.factorio.com/mod/PavementDriveAssistContinued) comes packaged with Factorio Access GitHub releases. When manually driving and enabled, this mod makes the vehicle steer itself to stay on paved roads. The mod also adds various paved traffic signs to allow autonomous road driving. It also includes a constant speed driving mode that works off road as well.
 
-## Kruise Kontrol driving
+## Kruise Kontrol driving integration
 Selecting a point with Kruise Kontrol will make the player autonomously drive to the point. Warning: The initial turn the car makes does not avoid obstacles within 10 tiles, so it is important to engage this mode while in a relatively open area or while facing the correct exit from the start area.
 
 ## Car honking
@@ -243,7 +243,7 @@ Some guns in the game automatically aim at enemies for you. Others allowed only 
 ## Grenade aiming assist
 When a grenade or similar thrown weapon is used in the mod, it is automatically aimed at enemies within range while also maintaining a minimum safe distance from the throwing player, but not other players.
 
-## Autonomous combat with Kruise Kontrol
+## Autonomous combat with Kruise Kontrol integration
 Using the integrated Kruise Kontrol mod, the player is able to specify an enemy and the character fights enemies in that area by themselves. The autonomous fighting is fairly efficient.
 
 ## Building damaged or destroyed alert sounds
