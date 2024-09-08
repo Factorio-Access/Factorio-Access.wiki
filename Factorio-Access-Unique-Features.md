@@ -5,13 +5,13 @@ While preserving the vanilla experience the highest priority, we also recognize 
 
 # General
 ## Custom Factorio launcher
-Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports game configuration setup, map setup, savegame loading, toggling mods on or off, and multiplayer setup. It is smoother to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher is also how the game connects with the system vocalizer. Read more about the launcher in [its own page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
+Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports game configuration setup, map setup, savegame loading, toggling mods on or off, and multiplayer setup. It is smoother for Access players to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher is also how the game connects with the system vocalizer. Read more about the launcher in [its own page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
 
 ## Game configuration differences
 Some of the game configuration settings need to be overwritten for the mod to work successfully. This mainly includes keybind changes, as described below. Other changes include settings related to updating the game's mods. In addition, the mod turns down the game's graphics settings to enhance the performance, but this can be safely reverted from graphical menus for users who prefer higher graphics settings. Find the full list of config changes [on the launcher page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
 
 ## Keybind differences
-Many keyboard shortcuts for opening graphical menus need to be disabled by the mod so that the keys can be used for mod features. However, the graphical menus opened by these shortcuts can still be opened using graphical buttons on screen. The mod also uses the keyboard for game inputs that normally depend on the mouse, and so the mouse can be ignored while playing. Find the full list of config changes [on the launcher page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
+Many keyboard shortcuts for opening graphical menus need to be disabled by the mod so that the keys can be used for mod features. However, the graphical menus opened by these shortcuts can still be opened using graphical buttons on the top right corner of the screen. The mod also uses the keyboard for game inputs that normally depend on the mouse, and so the mouse hardware can be ignored while playing. Find the full list of config changes [on the launcher page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
 
 ## Mod tutorial
 The mod has its own tutorial system, which gradually introduces the game from the mod's context, explaining mod features and game features in an ordered set of steps. The steps are divided into chapters for easy navigation, and the tutorial covers the first few hours of the game up until automating the first two science packs' production. Uniquely, the mod tutorial gives the player some salvaged coal at the start of the game to explain building interactions before moving onto the topic of locating and mining coal.
@@ -19,53 +19,57 @@ The mod has its own tutorial system, which gradually introduces the game from th
 The mod tutorial also includes tips and tricks sections, similar to the same feature being provided visually by the game.
 
 ## Demo maps
-The mod releases include some demo map scenarios, where already built factory areas can be found. The demo maps allow observing machines in action and in valid configurations. This is similar to how official tutorial levels include some partially destroyed factory areas. In addition, this is an alternative to exchanging screenshots to explain basic designs.
+The mod releases include some demo map scenarios, where already built factory areas can be found. The demo maps allow observing machines in action. This is similar to how official tutorial levels include some partially destroyed factory areas. In addition, this is an alternative to exchanging screenshots to explain basic designs.
 
 ## Localization
-Vanilla Factorio is very extensively localized and the mod uses the localized names of objects when it can. However, apart from the launcher and some basic interactions, the mod is only partially open to localization. This is being improved gradually, and the actual translations of mod content are being worked on by volunteers in the community. 
+Vanilla Factorio is very extensively localized. The progress in the mod is partial. The launcher and some basic interactions have full localization while other menus are partially or not localized yet. This is being improved gradually, and the actual translations of mod content are being worked on by volunteers in the community. 
 
 ## Extra item info
-Pressing the "Y" key when examining an item in the character menu reads a short description of it. This feature is thanks to the team writing and integrating the short descriptions for every item. The feature is meant to provide the kind of information that is normally obtained through visual observation of the item and its behavior.
+Pressing the "Y" key when examining an item in the character menu reads a short description of it. Vanilla Factorio has a basic version of this but the mod has it fully, and for every item. The feature is meant to provide the kind of information that is normally obtained through visual observation of the item and its behavior.
 
-## Walking over pipes and past single-tile electric poles and inserters
-In vanilla, you cannot walk over pipes and you need to navigate around them or move parts of them underground. Since you tend to need a lot of pipes, some popular Factorio mods include making pipes walkable. We believe that this mod greatly benefits from it too. Meanwhile, walking past one-tile electric poles and inserters is already easy in smooth walking mode, and so we wanted to make it easy to do in every walking mode, and so we removed the already-small collision boxes for them.
+## Walking over pipes and past small objects
+In vanilla, you cannot walk over pipes and you need to navigate around them or move parts of them underground. Since you tend to need a lot of pipes, some popular Factorio mods simply make pipes walkable instead. We believe that this mod greatly benefits from this too. Meanwhile, walking past one-tile electric poles and inserters is already easy in smooth walking mode, and so we wanted to make it easy to do in every walking mode, and so we removed the already-small collision boxes for them. These changes apply when driving cars as well, making driving significantly safer.
 
 ## Vanilla Mode
-This mode exists for players who want to use the mod to play multiplayer with friends, but also want to keep more of the Vanilla Factorio experience. Several mod features are disabled, such as the narrator and the mod cursor.
+This mode exists for sighted players who want to use the mod to play multiplayer with friends, but also want to keep more of the Vanilla Factorio experience. Several mod features are disabled, such as the narrator and the mod cursor.
+
+## Automated Actions with Kruise Kontrol Mode
+Kruise Kontrol is originally a mod by Factorio developer Klonan that allows you to let the character do some basic actions autonomously, such as walking or driving to a specific location or placing buildings into locations that are already marked. Factorio Access uses [Kruise Kontrol Remote](https://mods.factorio.com/mod/Kruise_Kontrol_Remote), a custom version of this mod as a strongly-integrated optional feature. The character in Kruise Kontrol Mode makes low level decisions autonomously, such as path finding or crafting something that needs to built. As this feature is optional and unable to make large decisions, it is regarded as a convenience tool for those who would like to use it.
 
 # Navigation
-## Map coordinates
-The coordinate grid in Factorio is usually not explained to the player, who instead has a visual map of the world. Factorio Access uses the coordinates extensively, for giving the absolute or relative positions of objects. The origin point of the coordinate grid is the spot by the spaceship crash site where you begin the game.
-
-## Telestep walking
-One of the walking modes in the mod is telestep mode, where tapping a direction key moves the character precisely one tile in the selected direction. This keeps the character and the cursor aligned to the grid. In addition, in this mode the terrain type of an empty tile being checked is read out. This mode is an alternative to the default walking setting of smooth walking, which is also available in the mod.
+## Map coordinate tracking
+The coordinate grid in Factorio is usually not explained to the player, while players typically use the map tool instead. Factorio Access uses the coordinates extensively, for giving the absolute or relative positions of objects. The origin point of the coordinate grid is the spot by the spaceship crash site where you begin the game.
 
 ## The scanner tool
 The scanner tool is a unique device that scans entities around the player and reads them out in a navigable audio list. The scanner list can be sorted by entity category and it normally lists entities according to their distance from the player character. 
 
 The scanner feature is an alternative to viewing surrounding areas by zooming out or using the visual map. Note that selecting an entity with the scanner does not center the camera view onto it but instead the entity is visually highlighted and the virtual cursor is moved over to it.
 
-## Access radar building
-The scanner tool requires distant chunks to be charted for it to be able to scan them. This can be achieved by walking to explore or by using radars. We have added a stronger radar known as the "access radar" that reveals less of the nearby areas but is much faster at charting distant areas and has a larger charting radius.
+## Access radars
+The scanner tool requires distant chunks to be charted for it to be able to scan them. This can be achieved by walking to explore or by using radars. We have added a stronger radar known as the "access radar" that actively reveals less of the nearby areas but is much faster at charting distant areas and has a larger charting radius.
 
-## Universal belt immunity
-This feature make players not get moved by belts by default instead of doing it using special in game equipment. It is needed because the mod relies on the player location being constant for some of its features. Also, this feature prevents the unnecessary confusion related to being moved by a belt that you did not notice.
+## Saved map locations
+The mod has a unique menu where any number of points on the map can be saved. You can add a name and description to each point as well. The menu is known as the fast travel menu but it can be generally used to mark and describe all points of interest. This feature is an alternative to using map pins and sign posts (or other in-game means to create such points, such as explanatory blueprints placed inside chests).
+
+## Telestep walking
+One of the walking modes in the mod is telestep mode, where tapping a direction key moves the character precisely one tile in the selected direction. This keeps the character and the cursor aligned to the grid. In addition, in this mode the terrain type of an empty tile being checked is read out. This mode is an alternative to the default walking setting of smooth walking, which is also available in the mod.
 
 ## Player bump and stuck alerts
-The mod gives sound cues when a running player is laterally shifted or gets stuck due to running into an entity. This information helps a lot with smooth walking around, and is already available visually.
+In smooth walking mode, the mod gives sound cues when a running player is laterally shifted or gets stuck due to running into an entity. This information is already available visually.
 
-## The structure travel tool
-This tool offers another way to jump the cursor between neighboring entities based on how they are positioned with respect to each other.
+## Universal belt immunity
+This feature make players not get moved by transport belts by default, instead of achieving this using special in game equipment. This change is needed because the mod relies on the player location being constant for some of its features. Also, this feature prevents the unnecessary confusion related to being moved by a belt that you did not notice.
 
-## Teleportation and fast travel
-The player is able to teleport to the cursor's location, which might be a couple tiles away, or at a scanned object far away. In addition, the player has access to a fast travel menu where they can set and name any number of points in the world that they can teleport to. Teleportation includes a sound effect and a basic animation of jumping through portals in the ground.
+## Autonomous walking or driving
+Using the integrated Kruise Kontrol Remote mod, the player is able to specify a point and the character runs or drives to it themselves. The character will sometimes clear trees and other expendable obstacles in their path.
 
-Teleportation is the alternative to visually checking your path or map in order to run between locations. This is especially important in a crowded factory, when you are unable to squeeze between machines when playing in Telestep walking mode. Teleporting also has some game-changing advantages such as jumping over barriers and lakes. A player who does not want to overly rely on teleporting can place their own restrictions. They can for example choose to use only the fast travel system, or avoid teleporting in combat.
+## Teleportation
+The player is able to teleport to the cursor's location, which might be a couple tiles away, or far away off screen. Teleportation includes a sound effect and a basic animation of jumping through portals in the ground. It is an optional feature, except when used to move the player to the side when a building being placed down.
 
-The fast travel menu also has the benefit of saving locations of interest to visit again later, which is an alternative to the vanilla game's map pins feature.
+Teleportation is the alternative to visually checking your path or map in order to run between locations and it was the only such alternative before Kruise Kontrol was integrated. Navigation assistance is important in a crowded factory, when you are unable to squeeze between machines when playing in Telestep walking mode or you keep running into objects in smooth walking mode. 
 
-## Autonomous walking
-Using the integrated Kruise Kontrol mod, the player is able to specify a point and the character runs to it themselves. This is a recently added alternative to teleporting. The character will clear trees and other simple obstacles in their path.
+Teleporting has some game-changing advantages such as jumping over barriers and lakes or outrunning enemies. Players are encouraged to use autonomous walking instead but this option remains for those who prefer the convenience of it.
+
 
 # Cursor features, including building and mining
 ## The mod cursor
@@ -108,6 +112,9 @@ Steam engine placement is very precise in a way that is not required from mod pl
 
 ## Autonomous building and mining
 Using the integrated Kruise Kontrol mod, simple bulk actions such as building over ghost markers, removing marked buildings, chopping nearby trees, and mining ores by hand, can all be done autonomously.
+
+## The structure travel tool
+This semi-deprecated tool offers another way to jump the cursor between neighboring entities based on how they are positioned with respect to each other.
 
 # Menus
 Most if not all menus created for the mod draw an icon both on the player's graphical interface and above the player's character on the map. This is for easy visual following of the mod-specific menus being used.
