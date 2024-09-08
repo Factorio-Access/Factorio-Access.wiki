@@ -49,7 +49,9 @@ The scanner feature is an alternative to viewing surrounding areas by zooming ou
 The scanner tool requires distant chunks to be charted for it to be able to scan them. This can be achieved by walking to explore or by using radars. We have added a stronger radar known as the "access radar" that actively reveals less of the nearby areas but is much faster at charting distant areas and has a larger charting radius.
 
 ## Saved map locations
-The mod has a unique menu where any number of points on the map can be saved. You can add a name and description to each point as well. The menu is known as the fast travel menu but it can be generally used to mark and describe all points of interest. This feature is an alternative to using map pins and sign posts (or other in-game means to create such points, such as explanatory blueprints placed inside chests).
+The mod has a unique menu where any number of points on the map can be saved. You can add a name and description to each point. The menu is known as the fast travel menu but it can be generally used to mark and describe all points of interest. This feature is an alternative to using map pins and sign posts (or other in-game means to create such points, such as explanatory blueprints placed inside chests).
+
+Travel points are normally kept separately by each player, but you have the option to broadcast a point so that everyone in your team can have it as well.
 
 ## Telestep walking
 One of the walking modes in the mod is telestep mode, where tapping a direction key moves the character precisely one tile in the selected direction. This keeps the character and the cursor aligned to the grid. In addition, in this mode the terrain type of an empty tile being checked is read out. This mode is an alternative to the default walking setting of smooth walking, which is also available in the mod.
@@ -152,6 +154,8 @@ Players of the mod can cycle through the crafting recipe lists and the tabs of t
 ## The technology menu
 The technology menu is also accessed from the character menu, although the graphical interface for the vanilla tech tree is not shown. Therefore a player may be browsing technologies while the screen shows only the character inventory. The current technology menu in the mod simply lists which technologies are available, locked, or completed. For each technology in the three lists, information such as the cost, the prerequisite technologies, and the description can be learned. Players can check ongoing research progress at any time by pressing "T". Meanwhile, the visual technology tree can be accessed and navigated using the graphical buttons as usual. 
 
+Support for the research queue has been added using independent keybinds that work on all menus.
+
 ## Chest inventory rows
 Currently, chests in the mod have inventory row lengths of 8 so that they can be navigated easily, due to having capacities that are multiples of 8. This does not match with the vanilla chest GUI inventory rows that have a length of 10. Chest inventory slots can be locked in the mod using keybinds instead of the mouse.
 
@@ -167,6 +171,14 @@ This tool allows reading the contents of an entire transport belt by interfacing
 ## Logistic menus
 In the mod, logistic requests are managed via keyboard shortcuts per item rather than a character menu with an item selector, but we plan to add that too later on. In addition, logistic networks can be named so that they can be distinguished easily.
 
+## Production statistics
+The production menu itself is no accessible but players are able to generate a summary of recent production and consumption statistics for an item selected in the inventory or the crafting menu.
+
+## Pollution info
+The pollution menu itself is no accessible but players are able to read the pollution level at the cursor by pressing a keybind.
+
+## Menu search
+Most audio menus support searching for single keywords to find matching items or menu entries.
 
 # 5. Rails and trains
 
@@ -214,8 +226,11 @@ This [mod by Zaflis](https://mods.factorio.com/mods/Zaflis/VehicleSnap) comes pa
 ## Pavement Driving Assist Continued
 This [mod by azaghal](https://mods.factorio.com/mod/PavementDriveAssistContinued) comes packaged with Factorio Access GitHub releases. When manually driving and enabled, this mod makes the vehicle steer itself to stay on paved roads. The mod also adds various paved traffic signs to allow autonomous road driving. It also includes a constant speed driving mode that works off road as well.
 
-## Kruise Kontrol Driving
+## Kruise Kontrol driving
 Selecting a point with Kruise Kontrol will make the player autonomously drive to the point. Warning: The initial turn the car makes does not avoid obstacles within 10 tiles, so it is important to engage this mode while in a relatively open area or while facing the correct exit from the start area.
+
+## Car honking
+This feature has been added for cars and tanks for an enhanced audio experience.
 
 # 7. Combat
 
