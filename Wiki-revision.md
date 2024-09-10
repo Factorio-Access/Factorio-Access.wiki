@@ -12,7 +12,7 @@
 
 ## Layout using tech tree
 
-### Before research
+### Starting out
 - Walking modes
 - Scanner tool
 - Mod cursor
@@ -26,19 +26,24 @@
 - Mining and smelting
 - Burner inserters
 - Transport belts
-- Pipes and offshore pumps
-- Steam power
 - Blueprints
 - Other planner tools
 - Kruise Kontrol
 - Machine status and troubleshooting
 - Warnings menu
-- Labs and research
-- Radars
 - Repair packs
+- Pollution
 
 - Combat: Basics
-- Guide: Pollution basics
+
+### Water and power before research
+- Pipes and offshore pumps
+- Steam power
+- Electricity
+- Labs and research
+- Radars
+
+- Guide: Electric networks
 
 ### Automation science technologies
 - Long handed inserters
