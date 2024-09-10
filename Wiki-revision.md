@@ -78,8 +78,6 @@
 - Guide: Circuit Networks
 - Guide: Acquiring oil
 
-(end of early game)
-
 ### Logistics science technologies using oil
 - Basic oil processing
 - Accumulators
