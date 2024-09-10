@@ -67,7 +67,9 @@ Many wiki pages are not in the chapter system. They include things like the laun
 Factorio is a long and deep game that involves a lot of problem solving while you develop various systems like assembly lines, rail networks, and so on. It is also a sandbox game in the sense that you get your components and do whatever you want with them, while there is general progression path by going through the technology tree. It has a decent learning curve and is very highly acclaimed, but still it might not appeal to everyone.
 
 ### Is there a showcase video for the game and the mod?
-An old version of the mod has been showcased on YouTube by Sightless Kombat, [linked here](https://www.youtube.com/watch?v=5XHdjHDtebU). We hope to have more showcases in the coming weeks or months.
+The mod was showcased in a developer stream, which is now available as a [YouTube video](https://youtu.be/QW2-ujG9PSE?si=aXCaSZqyzW7oSSSi). The stream featured update 0.12.3.
+
+Also, an old version of the mod has been showcased on YouTube by Sightless Kombat, [linked here](https://www.youtube.com/watch?v=5XHdjHDtebU).
 
 ### Do I have to pay to use the mod and the game?
 The mod is and always will be free. The game itself costs $35 on [Factorio.com](https://github.com/LevFendi/Factorio-Access/blob/main/www.factorio.com). The game is also sold on Steam and you are able to use your Steam account to login at Factorio.com and download the regular windows version or the zip file version of the game. The game is sold also on GOG and on Humble Bundle. Note that the game never goes on sale on Steam.
@@ -76,7 +78,7 @@ The mod is and always will be free. The game itself costs $35 on [Factorio.com](
 No, in fact no Factorio mods work with the demo. On the other hand, Steam has a refund policy where you can get a refund for the game for any reason, with the conditions that you play for less than two hours in total and apply within two weeks of purchasing the game. Less than two hours will reveal very little about the game, although you do get a grasp about the kind of game it is. Read more about the refund policy on Steam's [info page.](https://store.steampowered.com/steam_refunds)
 
 ### Which versions of the game are supported?
-The mod works for the Windows versions of Factorio, which could be the Windows zip version (recommended), or the regular Windows version, or the Steam version. Linux versions have mixed results.
+The mod works for the Windows versions of Factorio, which could be the Windows zip version (recommended), or the regular Windows version, or the Steam version. As for Linux and Mac, the mod is supported but we do not have as much experience with the troubleshooting side.
 
 The mod supports Factorio update 1.1, which is currently the latest version. We recommend installing the Windows zip version, and at least game version 1.1.100.
 
