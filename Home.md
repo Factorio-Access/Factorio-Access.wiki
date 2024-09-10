@@ -25,7 +25,8 @@ The mod also strives to support a good multiplayer experience, and it is being d
 
 The mod was started by Crimso in the summer of 2022. The original repository has development on pause, while the "beta" repository managed by SirFendi has ongoing development since the summer of 2023.
 
-# Mod accessibility overview - Last updated September 8th, 2024
+# Mod accessibility overview
+Last updated September 8th, 2024
 
 As of the Beta release of version 0.14.0, the mod offers a streamlined singleplayer experience. It is now in the phase where most features of the game are deeply accessible, while every major system is at least surface level accessible. As always, there is room for improvement, and we focus on revising weaker features while also coming up with new unique features tailored to player needs:
 * All basic gameplay features are extensively supported. Examples: navigation, crafting, building, and research.
