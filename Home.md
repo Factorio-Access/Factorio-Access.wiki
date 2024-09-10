@@ -67,7 +67,7 @@ Many wiki pages are not in the chapter system. They include things like the laun
 Factorio is a long and deep game that involves a lot of problem solving while you develop various systems like assembly lines, rail networks, and so on. It is also a sandbox game in the sense that you get your components and do whatever you want with them, while there is general progression path by going through the technology tree. It has a decent learning curve and is very highly acclaimed, but still it might not appeal to everyone.
 
 ### Is there a showcase video for the game and the mod?
-The mod was showcased in a developer stream, which is now available as a [YouTube video](https://youtu.be/QW2-ujG9PSE?si=aXCaSZqyzW7oSSSi). The stream featured update 0.12.3.
+The mod was showcased in a developer stream, which is now available as a [YouTube video](https://youtu.be/QW2-ujG9PSE). The stream featured update 0.12.3.
 
 Also, an old version of the mod has been showcased on YouTube by Sightless Kombat, [linked here](https://www.youtube.com/watch?v=5XHdjHDtebU).
 
