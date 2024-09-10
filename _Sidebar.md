@@ -2,6 +2,8 @@
 
 [[Home]]
 
+### General
+
 [A1 - Factorio Access Unique Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Unique-Features)
 
 [A2 - Optional preset map - Compass Valley](https://github.com/Factorio-Access/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
@@ -28,6 +30,8 @@
 
 [A13 - Game Console](https://github.com/Factorio-Access/FactorioAccess/wiki/Game-Console)
 
+### Non-wiki pages
+
 [Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
 
 [Releases Page](https://github.com/LevFendi/Factorio-Access/releases)
@@ -37,6 +41,8 @@
 [Alpha Mod Main Page, now outdated](https://github.com/Crimso777/Factorio-Access)
 
 [Factorio Mod Portal Page](https://mods.factorio.com/mod/FactorioAccess)
+
+### Wiki chapters
 
 [Chapter 1 - Gameplay basics](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-1-%E2%80%90-Gameplay-basics)
 
