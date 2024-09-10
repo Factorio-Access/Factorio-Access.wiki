@@ -34,7 +34,7 @@
 
 [Beta Mod Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
 
-[Alpha Mod Main Page, now outdated](https://github.com/Factorio-Access/Factorio-Access/)
+[Alpha Mod Main Page, now outdated](https://github.com/Crimso777/Factorio-Access)
 
 [Factorio Mod Portal Page](https://mods.factorio.com/mod/FactorioAccess)
 
