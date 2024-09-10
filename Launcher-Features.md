@@ -217,6 +217,26 @@ The diffusion ratio describes how quickly pollution spreads out over time. The d
 You can load existing or imported save game files from this part of the launcher. Saved games are listed in terms of recency, with the latest on top. These games include worlds that you can rename while exiting a game session, and they also include copies of the demo maps.
 
 # Multiplayer game setup
+Multiplayer is easier to set up for the Factorio Steam version because Steam can handle the connection work for you. Otherwise you need to set up port forwarding. Multiplayer is also possible when hosting the game on a server.
+
+It is essential for every player and the server (if used) to have exactly the same mod versions. If you have the correct Factorio Access version but you still get errors, try to delete the entire Factorio Access folder before re-installing the correct release. This would resolve issues arising from old source code left over in the folder.
+
+### Hosting a game via the launcher
+1. On the mod launcher, create the game world as a single player map and save it.
+2. On the mod launcher, go to Multiplayer mode and follow the relevant instructions.
+
+### Joining a Steam game via Steam Friends List
+1. Add your friend on Steam.
+2. Make sure that both of you are online.
+3. Find your friend on the list. You should see that the friend is playing Factorio.
+4. From the options menu for the friend, select "join game".
+
+### Joining a Steam game via the launcher
+1. On the mod launcher, go to Multiplayer mode. 
+2. Add your friend's Steam username to the launcher's friends list. 
+3. Follow the relevant launcher instructions.
+
+### Note
 This section is still being written but you can contact us on the Discord server about it.
 
 # Enabling and disabling mods
