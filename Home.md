@@ -82,11 +82,16 @@ The mod works for the Windows versions of Factorio, which could be the Windows z
 
 The mod supports Factorio update 1.1, which is currently the latest version. We recommend installing the Windows zip version, and at least game version 1.1.100.
 
+### Will the mod have support for Factorio version 2.0 or the Space Age expansion?
+Support will be delayed depending on the scope of the work needed, which is difficult to predict right now. We definitely want to support the base game update 2.0 without too much delay, but the Space Age expansion content may take a few weeks or months to get ready.
+
 ### Can I play from Steam?
-We recommend playing on the Windows zip version first because it is easier to set up, but we have added support for the Steam version recently, and it is better for multiplayer. For instructions, [check this page here](https://github.com/LevFendi/Factorio-Access/blob/main/README.md).
+We recommend playing on the Windows zip version first because it is easier to set up. The Steam version is supported too and it is better for setting up multiplayer. For instructions, [check this page here](https://github.com/LevFendi/Factorio-Access/blob/main/README.md).
 
 ### What are the minimum computer requirements?
-The minimum system requirements is a 64-bit system with 4GB of RAM, DirectX 10.1 capable GPU with 512MB VRAM, dual core 3GHz processor, and at least 3GB of disk space. Generally speaking, Factorio is a very optimized game and it runs very decently on a medium grade PC, especially with the lowered graphics settings.
+Generally speaking, Factorio is a very optimized game and it runs very decently on a medium grade PC, especially with the lowered graphics settings.
+
+The minimum system requirements is a 64-bit system with 4GB of RAM, DirectX 10.1 capable GPU with 512MB VRAM, dual core 3GHz processor, and at least 3GB of disk space. 
 
 ### How do I install the game and the Access mod?
 Find the instructions on the [readme page, here](https://github.com/LevFendi/Factorio-Access/).
@@ -182,8 +187,6 @@ The wiki content follows the Beta version, which has all the new content. SirFen
 ### What is coming next for the mod, and when?
 Please see the [planned features page, here](https://github.com/Factorio-Access/Factorio-Access/wiki/Planned-Features/) and follow the Discord announcements.
 
-### Will the mod have support for Factorio version 2.0 or the expansion?
-We are not sure about the scope and timeline for this because the 2.0 version and the expansion are both several months away and we need their API content to be released along with them to even start working on making them accessible. 
 
 ### I want to contribute to the mod project. What can I do?
 You can get in touch on our [Discord server](https://discord.gg/Uw7BdZ8bFR) about helping. There are several ways that you can help out:
@@ -191,6 +194,6 @@ You can get in touch on our [Discord server](https://discord.gg/Uw7BdZ8bFR) abou
 2. We also appreciate experienced players helping new players with questions they ask on our Discord server. 
 3. We also welcome suggestions and contributions for our wiki pages. 
 4. Later we will also be looking for volunteer translators as we add localization support for the mod.
-5. You can also contribute to the coding, especially if you are experienced with coding. Feel free to get in touch about the current development situation. 
+5. You can also contribute to the coding, especially if you are experienced with coding. Feel free to get in touch about the current development situation. Feel free to check out the info for contributors page on this wiki.
 
 # [Start main chapters: Chapter 1: Gameplay basics](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-1-%E2%80%90-Gameplay-basics)
