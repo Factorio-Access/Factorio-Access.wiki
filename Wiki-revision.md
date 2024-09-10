@@ -51,7 +51,7 @@
 - Combat: Enemies
 - Guide: Ratios, assembly lines, etc.
 
-### Logistics science technologies before oil
+### Logistics science technologies before oil extraction
 - Pumps, storage tanks, barrels
 - Solar panels
 - Landfill
@@ -64,10 +64,14 @@
 - Combat: Grenades
 - Combat: Military science
 - Combat: Flying robots
-- Guide: Driving cars (in combat too)
+- Guide: Offensive combat
+- Guide: Driving cars
 - Guide: Trains without signals
 - Guide: Rail signals
 - Guide: Circuit Networks
+- Guide: Acquiring oil
+
+(end of early game)
 
 ### Logistics science technologies using oil
 - Basic oil processing
@@ -78,7 +82,6 @@
 - Armor equipment
 
 - Combat: Rocket launcher and flamethrower
-- Guide: Acquiring oil
 
 ### Chemical science technologies
 - Advanced oil processing
