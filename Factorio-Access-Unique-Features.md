@@ -4,13 +4,13 @@ The overall idea of Factorio Access is to translate a smooth visual-heavy experi
 While preserving the vanilla experience the highest priority, we also recognize that the audio medium has its own strengths, weaknesses, and opportunities. In this sense, the mod also has some unique features that greatly improve the audio game experience while they would not be immediately recognizable to vanilla players, but the mod takes care to add visual elements to these features to make them quickly understandable. Meanwhile, the mod gives great importance to not simplifying the game while making it accessible, and so the impact of each unique feature is weighed and explained on this page so that players may decide what they want to do with them.
 
 ### Contents
-1. [General](#General)
-2. [Navigation](#Navigation)
-3. [Cursor features, including building and mining](#Cursor features, including building and mining)
-4. [Menus](#Menus)
-5. [Rails and trains](#Rails and trains)
-6. [Roads and cars](#Roads and cars)
-7. [Combat](#Combat)
+1. [General]
+2. [Navigation]
+3. [Cursor features, including building and mining]
+4. [Menus]
+5. [Rails and trains]
+6. [Roads and cars]
+7. [Combat]
 
 # 1. General
 ## Custom Factorio launcher
