@@ -32,7 +32,7 @@
 
 - Combat: Basics
 
-### Machines and tools before science
+### Early logistics and tools before science
 - Inserters
 - Transport belts
 - Blueprints
