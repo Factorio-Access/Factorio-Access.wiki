@@ -3,6 +3,15 @@ The overall idea of Factorio Access is to translate a smooth visual-heavy experi
 
 While preserving the vanilla experience the highest priority, we also recognize that the audio medium has its own strengths, weaknesses, and opportunities. In this sense, the mod also has some unique features that greatly improve the audio game experience while they would not be immediately recognizable to vanilla players, but the mod takes care to add visual elements to these features to make them quickly understandable. Meanwhile, the mod gives great importance to not simplifying the game while making it accessible, and so the impact of each unique feature is weighed and explained on this page so that players may decide what they want to do with them.
 
+### Contents
+1. [General](#General)
+2. [Navigation](#Navigation)
+3. [Cursor features, including building and mining](#Cursor features, including building and mining)
+4. [Menus](#Menus)
+5. [Rails and trains](#Rails and trains)
+6. [Roads and cars](#Roads and cars)
+7. [Combat](#Combat)
+
 # 1. General
 ## Custom Factorio launcher
 Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports game configuration setup, map setup, savegame loading, toggling mods on or off, and multiplayer setup. It is smoother for Access players to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher is also how the game connects with the system vocalizer. Read more about the launcher in [its own page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
@@ -216,7 +225,7 @@ The mod makes trains honk when you are manually driving towards a closed rail si
 ## Stop on Red mod integration
 The mod release packages now include the mod [Stop on Red by DaveMcW](https://mods.factorio.com/mod/stop-on-red). The mod makes manually driven trains brake when approaching closed rail signals. This serves as a safety feature, as an alternative to visual observation of signals.
 
-# 6. Roads and Cars
+# 6. Roads and cars
 ## Car collision alerts
 The mod has a driving system where the object ahead of you beeps at a frequency that explains how close it is. You are able to press a key to read out its name and distance from you.
 
