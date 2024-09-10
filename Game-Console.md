@@ -7,6 +7,6 @@ In update 0.14.1, Factorio Access added support for notifying when the console h
 
 Console commands can be used to run Lua scripts in game. They are like modding the game while it is live. The commands disable achievements, so the first time you try to input any commands, you will be presented with a warning about this instead of executing the command. You can re-enter the command to pass the warning and subsequent commands can then be entered just once.
 
-Sometimes console commands are discussed by the mod devs or players. We use them for hotfixing bugs or editing map generation settings for already-created maps.
+Sometimes console commands are discussed by the mod devs or players. We use them for hotfixing bugs or editing map generation settings for already-created maps. However, much is possible with them.
 
 More about the console and examples of commands can be found on the [official wiki page for the console](https://wiki.factorio.com/Console).
