@@ -100,6 +100,7 @@
 - Guide: Logistic network management
 
 ### After launching a rocket
+- Infinite research
 - Guide: Megabasing
 - Guide: Speedrunning
 - Guide: Overhaul mods
