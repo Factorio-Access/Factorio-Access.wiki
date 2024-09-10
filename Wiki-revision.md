@@ -12,11 +12,12 @@
 
 ## Layout using tech tree
 
-### Starting out
+### Basic mining and smelting phase
 - Walking modes
 - Scanner tool
 - Mod cursor
 - Travel menu
+- Kruise Kontrol
 - Items and entities
 - Inventory
 - Crafting
@@ -24,11 +25,6 @@
 - Paving tiles
 - Quickbar
 - Mining and smelting
-- Burner inserters
-- Transport belts
-- Blueprints
-- Other planner tools
-- Kruise Kontrol
 - Machine status and troubleshooting
 - Warnings menu
 - Repair packs
@@ -36,7 +32,11 @@
 
 - Combat: Basics
 
-### Water and power before research
+### Machines and tools before science
+- Inserters
+- Transport belts
+- Blueprints
+- Other planner tools
 - Pipes and offshore pumps
 - Steam power
 - Electricity
