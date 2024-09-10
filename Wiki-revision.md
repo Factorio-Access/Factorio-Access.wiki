@@ -35,6 +35,7 @@
 - Warnings menu
 - Labs and research
 - Radars
+- Repair packs
 
 - Combat: Basics
 - Guide: Pollution basics
@@ -49,7 +50,8 @@
 - Combat: Guns
 - Combat: Walls and turrets
 - Combat: Enemies
-- Guide: Ratios, assembly lines, etc.
+- Guide: Ratios, assembly lines, etc.z
+- Guide: The tech tree
 
 ### Logistics science technologies before oil extraction
 - Pumps, storage tanks, barrels
