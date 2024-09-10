@@ -12,13 +12,14 @@
 
 ## Layout using tech tree
 
-### Basic mining and smelting phase
+### Starting out
+- World layout
+- Mod cursor
 - Walking modes
 - Scanner tool
-- Mod cursor
 - Travel menu
 - Kruise Kontrol
-- Items and entities
+- Items
 - Inventory
 - Crafting
 - Building and build lock
