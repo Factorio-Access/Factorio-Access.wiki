@@ -34,6 +34,7 @@
 - Machine status and troubleshooting
 - Warnings menu
 - Labs and research
+- Radars
 
 - Combat: Basics
 - Guide: Pollution basics
@@ -47,27 +48,58 @@
 
 - Combat: Guns
 - Combat: Walls and turrets
+- Combat: Enemies
 - Guide: Ratios, assembly lines, etc.
 
 ### Logistics science technologies before oil
 - Pumps, storage tanks, barrels
-- Solar power
+- Solar panels
 - Landfill
 - Cars
 - Trains
 - Rail builder and train stops
 - Rail signals
+- Circuit networks
 
 - Combat: Grenades
+- Combat: Military science
+- Combat: Flying robots
+- Guide: Driving cars (in combat too)
 - Guide: Trains without signals
 - Guide: Rail signals
+- Guide: Circuit Networks
 
 ### Logistics science technologies using oil
 - Basic oil processing
+- Accumulators
+- Cliff explosives
+- Stack inserters
+- Modules
+- Armor equipment
 
+- Combat: Rocket launcher and flamethrower
 - Guide: Acquiring oil
 
-### Early military science
-
 ### Chemical science technologies
+- Advanced oil processing
+- Nuclear power
+- Lasers
+- Construction robots
+- Logistic robots (mainly personal logistics)
 
+- Guide: Fluid management
+- Combat: Tanks
+
+### Late game technologies
+- Kovarex enrichment
+- Beacons
+- Rocket silo
+- Spidertrons
+- Space science
+- Combat: Artillery
+- Guide: Logistic network management
+
+### After launching a rocket
+- Guide: Megabasing
+- Guide: Speedrunning
+- Guide: Overhaul mods
