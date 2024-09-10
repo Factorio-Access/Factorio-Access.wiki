@@ -18,7 +18,7 @@
 
 [A8 - Launcher Features and Game Setup](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features)
 
-[A9 - Factorio Access Cheat Sheet](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Cheat-Sheet)
+[A9 - Ratios Cheat Sheet](https://github.com/Factorio-Access/Factorio-Access/wiki/Ratios-Cheat-Sheet)
 
 [A10 - About Game Sounds](https://github.com/Factorio-Access/Factorio-Access/wiki/About-Game-Sounds)
 
