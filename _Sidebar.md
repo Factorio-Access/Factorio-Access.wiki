@@ -1,4 +1,4 @@
-# Table of contents
+# Navigation Sidebar
 
 [[Home]]
 
