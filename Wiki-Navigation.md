@@ -1,17 +1,12 @@
-## Types of pages
+## General wiki pages
 - Home page(s)
 - A pages
-- Non-wiki pages
-- Content pages (facts and basic guidance)
-- Guide pages (less about giving facts and more about teaching know-how)
+- Guide: Overhaul mods
 
-## Thoughts
-- Currently the chapter pages serve as content pages or guide pages. They need to be decoupled.
+## Non-wiki pages
+- changelog etc.
 
-- Content pages need a navigation or a layout system
-
-## Layout using tech tree
-
+## Content pages (and guides)
 ### Starting out
 - World layout
 - Mod cursor
@@ -107,9 +102,9 @@
 - Space science
 - Combat: Artillery
 - Guide: Logistic network management
+- Guide: Late game combat
 
 ### After launching a rocket
 - Infinite research
 - Guide: Megabasing
 - Guide: Speedrunning
-- Guide: Overhaul mods
