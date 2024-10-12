@@ -149,7 +149,7 @@ The second option is the rail appender tool, which is used most often. You can u
 
 The third option is the railway structure building menu, which is for building rail turns, train stops, and rail forks. The menu is opened by pressing "SHIFT + LEFT BRACKET" on an end rail in front of you. Then you can go down the menu to select the structure of your choice using "W", "S", and "LEFT BRACKET". The structure builder tool then places all the objects in the correct orientation for you, with the originally selected rail as its anchor point. Note that you cannot build a structure unless you have enough items for it in your inventory. The tool also clears away obstacles in the building area for you, such as trees and rocks.
 
-It is also worth noting that the rail planner options to build 45 degree turns have a shortcut: Select an end rail and press "CONTROL + LEFT" or "CONTROL + RIGHT" to quickly try building a 45 degree turn towards the respective direction.
+It is also worth noting that the rail planner options to build 45 degree turns have a shortcut: Select an end rail and press "ALT + LEFT" or "ALT + RIGHT" to quickly try building a 45 degree turn towards the respective direction.
 
 ## Connecting two independent rail segments
 
