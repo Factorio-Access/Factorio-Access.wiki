@@ -154,7 +154,7 @@ Factorio allows every player to open at most one menu window at a time. Based on
 
 Note 1: The scanner tool does not have its own menu but its features can be used only when no menus are open.
 
-## New release process
+## Typical release process
 1. Contributors are notified so that the final reviews and merges of pull requests are carried out.
 2. A release preparation branch is opened.
 3. All commit messages since the last release are reviewed and the change log (md) is written accordingly. Automatic change log generation can be used as a starting point here.
