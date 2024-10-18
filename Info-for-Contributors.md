@@ -154,6 +154,19 @@ Factorio allows every player to open at most one menu window at a time. Based on
 
 Note 1: The scanner tool does not have its own menu but its features can be used only when no menus are open.
 
+## New release process
+1. Contributors are notified so that the final reviews and merges of pull requests are carried out.
+2. A release preparation branch is opened.
+3. All commit messages since the last release are reviewed and the change log (md) is written accordingly. Automatic change log generation can be used as a starting point here.
+4. A final session of holistic testing is done to validate all the change log notes and to check for bugs. The scope of this may vary. Fixes and change log tweaks are done accordingly.
+5. The `info.json` file is updated.
+6. The summary section of the changelog md version is copied to the txt version.
+7. The README file is updated to reflect the latest versions of the controls.
+8. The release PR is merged. No further file changes beyond this point.
+9. The new release folder is created by modifying a copy of the latest one. The new launcher file is added, if it has been updated. The folder is zipped.
+10. The update tag and zip package are released on Git Hub.
+11. The release announcement is posted on Discord.
+
 ## More resources
 
 * All kinds of info about Factorio Access can be found this wiki. 
