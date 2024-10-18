@@ -166,6 +166,7 @@ Note 1: The scanner tool does not have its own menu but its features can be used
 9. The new release folder is created by modifying a copy of the latest one. The new launcher file is added, if it has been updated. The folder is zipped.
 10. The update tag and zip package are released on Git Hub.
 11. The release announcement is posted on Discord.
+12. The release package is modified such that only the Factorio Access folder is taken. It is zipped and named and uploaded to the official mod portal.
 
 ## More resources
 
