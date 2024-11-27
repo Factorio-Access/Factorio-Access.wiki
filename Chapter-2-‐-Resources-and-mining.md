@@ -75,7 +75,7 @@ Area mining is a unique feature in Factorio Access that mines or collects certai
 * No form of area mining works on mining more than one piece of ore at a time.
 
 # The instant mining tool
-The instant mining tool, also known as the "cut paste tool", is for rapidly mining or collecting everything, except for ores. You take the tool into your hand by pressing "CONTROL + X". Everything the cursor touches will be mined instantly, except for ores. You can put the tool away by pressing "SHIFT + Q". This will not place it in your inventory, but it will still be available when needed again.
+The instant mining tool, also known as the "cut paste tool", is for rapidly mining or collecting everything, except for ores. You take the tool into your hand by pressing "CONTROL + X". Everything the cursor touches will be mined instantly, except for ores. You can put the tool away by pressing "Q". This will not place it in your inventory, but it will still be available when needed again.
 
 The purpose of this tool is to speed up the manual deconstruction of a large factory area in case you want to do some major remodeling. Something similar is available in vanilla Factorio when you hold down the mining button and drag the cursor over everything.
 
