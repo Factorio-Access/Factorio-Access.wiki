@@ -43,4 +43,4 @@ The copy-paste tool is a version of the blueprint planner that creates a tempora
 # Blueprint Books
 Blueprint books are like portable folder items for storing multiple blueprints. Factorio Access supports importing blueprint books and copying blueprints into your hand from them. However, there is no support yet for creating or editing blueprint books.
 
-# Next page: Missing Link
+# Next page: [Chapter 27 ‐ Kruise Kontrol](https://github.com/Factorio-Access/FactorioAccess/wiki/Chapter-27-%E2%80%90-Kruise-Kontrol)
