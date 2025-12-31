@@ -1,3 +1,5 @@
+# Warning: This wiki is currently outdated. It was written for mod and game version 1 while we are now on version 2.
+
 # Wiki intro
 
 Welcome to the Factorio Access wiki! This wiki is being written by the mod developers to introduce the game in the context of the mod. Like the mod, the wiki is a work in progress but we aim to include pages for everything supported in the game. 
