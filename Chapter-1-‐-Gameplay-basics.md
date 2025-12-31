@@ -1,6 +1,6 @@
 # [Previous page: "Home"](https://github.com/Factorio-Access/Factorio-Access/wiki/Home)
 
-# Warning: This wiki is currently outdated. It was written for mod and game version 1 while we are now on version 2.
+# Warning: This wiki is currently outdated. It was written for Factorio version 1 while we are now on version 2.
 
 # Note about this chapter
 This chapter covers the basics and the details about controls and concepts in the game. You can also use the in-game tutorial by pressing "H" and following the steps. This page is more detailed. The addition of details makes this first chapter exceptionally long. Therefore feel free to skip reading some sections depending on what you want to find out about.
