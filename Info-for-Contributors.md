@@ -1,3 +1,10 @@
+# Contributing to Mod Version 2
+
+Please read the dedicated page:
+https://github.com/Factorio-Access/FactorioAccess/blob/main/CONTRIBUTING.md
+
+# Contributing to Mod Version 1 (deprecated)
+
 For those interested in contributing to Factorio Access, this page has some general information about how Factorio mods work, and how this mod in particular works.
 
 This document has last been updated for Mod Version 0.12.0.
