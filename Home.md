@@ -1,4 +1,6 @@
-# Warning: This wiki is currently outdated. It was written for Factorio version 1 while we are now on version 2.
+# Warning: This wiki is currently outdated.
+
+The wiki was written for mod versions up to 0.15 which cover Factorio version 1. The base game is now at version 2, which is different in a few ways. Similarly, Mod version 0.16 for Factorio 2.0 has significant differences.
 
 # Wiki intro
 
