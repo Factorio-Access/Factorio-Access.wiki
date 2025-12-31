@@ -1,4 +1,4 @@
-# Warning: This wiki is currently outdated. It was written for mod and game version 1 while we are now on version 2.
+# Warning: This wiki is currently outdated. It was written for Factorio version 1 while we are now on version 2.
 
 # Wiki intro
 
