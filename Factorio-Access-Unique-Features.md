@@ -26,15 +26,8 @@ Many keyboard shortcuts for opening graphical menus need to be disabled by the m
 ## Mod tutorial
 The mod has its own tutorial system, which gradually introduces the game from the mod's context, explaining both mod features and vanilla features in coherence.
 
-
-## Demo maps
-The mod releases include some demo map scenarios, where already built factory areas can be found. The demo maps allow observing machines in action. This is similar to how official tutorial levels include some partially destroyed factory areas. In addition, this is an alternative to exchanging screenshots to explain basic designs.
-
-## Localization
-Vanilla Factorio is very extensively localized. The progress in the mod is partial. The launcher and some basic interactions have full localization while other menus are partially or not localized yet. This is being improved gradually, and the actual translations of mod content are being worked on by volunteers in the community. 
-
 ## Extra item info
-Pressing the "Y" key when examining an item in the character menu reads a short description of it. Vanilla Factorio has a basic version of this but the mod has it fully, and for every item. The feature is meant to provide the kind of information that is normally obtained through visual observation of the item and its behavior.
+The mod includes extended written descriptions for nearly all in-game items and structures. The feature is meant to provide the kind of information that is normally obtained through visual observation of the item and its behavior.
 
 ## Walking over pipes and past small objects
 In vanilla, you cannot walk over pipes and you need to navigate around them or move parts of them underground. Since you tend to need a lot of pipes, some popular Factorio mods simply make pipes walkable instead. We believe that this mod greatly benefits from this too. Meanwhile, walking past one-tile electric poles and inserters is already easy in smooth walking mode, and so we wanted to make it easy to do in every walking mode, and so we removed the already-small collision boxes for them. These changes apply when driving cars as well, making driving significantly safer.
