@@ -1,16 +1,17 @@
-# About Factorio Access unique features list - Last updated September 8th, 2024
-The overall idea of Factorio Access is to translate a smooth visual-heavy experience into a smooth fully-audio experience, while preserving the original experience as much as possible. In this sense, many features are essentially direct translations, such as the audio menus that stand in place for graphical menus. Meanwhile, some audio menus are less direct translations because they combine regular menu interactions along with information that gets visually reported via the tooltip or sprite graphics. Similarly, sometimes mod features are indirect but coherent alternatives to visual features, with the differences being explained on this page.
+This page lists unique features of the Factorio Access Mod. They are unique in the sense that they do not match the vanilla gameplay. For the most part this happens because the mod is translating a visual-heavy experience into a fully-audio experience. 
 
-While preserving the vanilla experience the highest priority, we also recognize that the audio medium has its own strengths, weaknesses, and opportunities. In this sense, the mod also has some unique features that greatly improve the audio game experience while they would not be immediately recognizable to vanilla players, but the mod takes care to add visual elements to these features to make them quickly understandable. Meanwhile, the mod gives great importance to not simplifying the game while making it accessible, and so the impact of each unique feature is weighed and explained on this page so that players may decide what they want to do with them.
+# Core Philosophy
+The overall intent of Factorio Access is preserving the original experience as much as possible, while making changes and adding extra audio features where appropriate.
 
-### Contents
-1. [General]
-2. [Navigation]
-3. [Cursor features, including building and mining]
-4. [Menus]
-5. [Rails and trains]
-6. [Roads and cars]
-7. [Combat]
+Some features offer direct translation from visual info to audio info, such as audio menus that directly correlate with graphical menus. Example: Building inventory menus.
+
+Some features are indirect translations, meant to serve the same utility as graphical features while organizing information differently. Example: The scanner tool.
+
+Some features are simply useful support features for improving the audio game experience. Example: Audio rulers.
+
+Some features do alter the balance of the gameplay for the sake of improving the experience. Their balancing logic is discussed in the relevant sections.
+
+For a vanilla Factorio player, some of the mod features might be unfamiliar or even confusing unless you read about them. We try to add visualization to make audio features clearer in visual language.
 
 # 1. General
 ## Custom Factorio launcher
