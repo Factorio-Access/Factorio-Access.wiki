@@ -15,18 +15,17 @@ For a vanilla Factorio player, some of the mod features might be unfamiliar or e
 
 # 1. General
 ## Custom Factorio launcher
-Factorio Access has its own launcher that uses a text-based multiple choice menu system. The launcher menu supports game configuration setup, map setup, savegame loading, toggling mods on or off, and multiplayer setup. It is smoother for Access players to use than the main menu of the game, even with full OCR support, because the vanilla game menus rely on some none-button features such as sliders and text fields. The launcher is also how the game connects with the system vocalizer. Read more about the launcher in [its own page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
+Factorio Access has its own Factorio launcher that uses a text-based multiple choice menu system. The launcher replaces all the graphical main menus of the game, taking on tasks such as save file management or map settings. It also interfaces the mod with custom sound effects and screen readers. Read more about the launcher in [its own page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
 
 ## Game configuration differences
-Some of the game configuration settings need to be overwritten for the mod to work successfully. This mainly includes keybind changes, as described below. Other changes include settings related to updating the game's mods. In addition, the mod turns down the game's graphics settings to enhance the performance, but this can be safely reverted from graphical menus for users who prefer higher graphics settings. Find the full list of config changes [on the launcher page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
+Some of the game configuration settings need to be overwritten for the mod to work successfully. This mainly includes keybind changes and some logical settings. Additional changes include reduced graphics settings for improving mod and game performance.
 
-## Keybind differences
-Many keyboard shortcuts for opening graphical menus need to be disabled by the mod so that the keys can be used for mod features. However, the graphical menus opened by these shortcuts can still be opened using graphical buttons on the top right corner of the screen. The mod also uses the keyboard for game inputs that normally depend on the mouse, and so the mouse hardware can be ignored while playing. Find the full list of config changes [on the launcher page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
+## Keybind changes
+Many keyboard shortcuts for opening graphical menus need to be disabled by the mod so that the keys can be used for mod features. However, the graphical menus opened by these shortcuts can still be opened using graphical buttons on the top right corner of the screen. The mod also uses the keyboard for game inputs that normally depend on the mouse, and so the mouse hardware can be ignored while playing.
 
 ## Mod tutorial
-The mod has its own tutorial system, which gradually introduces the game from the mod's context, explaining mod features and game features in an ordered set of steps. The steps are divided into chapters for easy navigation, and the tutorial covers the first few hours of the game up until automating the first two science packs' production. Uniquely, the mod tutorial gives the player some salvaged coal at the start of the game to explain building interactions before moving onto the topic of locating and mining coal.
+The mod has its own tutorial system, which gradually introduces the game from the mod's context, explaining both mod features and vanilla features in coherence.
 
-The mod tutorial also includes tips and tricks sections, similar to the same feature being provided visually by the game.
 
 ## Demo maps
 The mod releases include some demo map scenarios, where already built factory areas can be found. The demo maps allow observing machines in action. This is similar to how official tutorial levels include some partially destroyed factory areas. In addition, this is an alternative to exchanging screenshots to explain basic designs.
