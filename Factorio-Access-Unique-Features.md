@@ -29,50 +29,43 @@ The mod has its own tutorial system, which gradually introduces the game from th
 ## Extra item info
 The mod includes extended written descriptions for nearly all in-game items and structures. The feature is meant to provide the kind of information that is normally obtained through visual observation of the item and its behavior.
 
-## Walking over pipes and past small objects
-In vanilla, you cannot walk over pipes and you need to navigate around them or move parts of them underground. Since you tend to need a lot of pipes, some popular Factorio mods simply make pipes walkable instead. We believe that this mod greatly benefits from this too. Meanwhile, walking past one-tile electric poles and inserters is already easy in smooth walking mode, and so we wanted to make it easy to do in every walking mode, and so we removed the already-small collision boxes for them. These changes apply when driving cars as well, making driving significantly safer.
+## Object collisions
+The mod removes collisions between players and the following objects: small/medium electric poles, inserters, and pipes. Most of these structures have tiny collision boxes already but you use a lot of them and so being able to walk through them makes factory navigation much smoother. The most significant change here is for pipes, which form long continuous collision boxes. In vanilla, you have to keep maneuvering around them. This is a specific challenge that is not universally appreciated and some overhaul mods remove it. We chose to remove it too because it makes it much easier to reason with pipes.
 
 ## Vanilla Mode
 This mode exists for sighted players who want to use the mod to play multiplayer with friends, but also want to keep more of the Vanilla Factorio experience. Several mod features are disabled, such as the narrator and the mod cursor.
 
-## Automated actions with Kruise Kontrol Mode
-Kruise Kontrol is originally [a mod by Factorio developer Klonan](https://mods.factorio.com/mod/Kruise_Kontrol) that allows you to let the character do some basic actions autonomously, such as walking or driving to a specific location or placing buildings into locations that are already marked. Factorio Access uses [Kruise Kontrol Remote](https://mods.factorio.com/mod/Kruise_Kontrol_Remote), a custom version of this mod as a strongly-integrated optional feature. It is included in our GitHub releases. The character in Kruise Kontrol Mode makes low level decisions autonomously, such as path finding or crafting something that needs to built. As this feature is optional and unable to make large decisions, it is regarded as a convenience tool for those who would like to use it.
+## Automated actions with Kruise Kontrol
+Kruise Kontrol is originally [a mod by Factorio developer Klonan](https://mods.factorio.com/mod/Kruise_Kontrol) that allows you to let the character do some basic actions autonomously, such as walking or driving to a specific location, or placing buildings into locations that were already marked via blueprints. Factorio Access has integrated a heavily customized version of KK as an optional feature. It offers meaningful convenience.
 
 # 2. Navigation
 ## Map coordinate tracking
-The coordinate grid in Factorio is usually not explained to the player, while players typically use the map tool instead. Factorio Access uses the coordinates extensively, for giving the absolute or relative positions of objects. The origin point of the coordinate grid is the spot by the spaceship crash site where you begin the game.
+The coordinate grid in Factorio is usually not explained to the player, and vanilla players typically use the map tool instead. Factorio Access uses the coordinates extensively, for giving the absolute or relative positions of objects. The origin point of the coordinate grid is the spot where you begin the game.
 
 ## The scanner tool
-The scanner tool is a unique device that scans entities around the player and reads them out in a navigable audio list. The scanner list can be sorted by entity category and it normally lists entities according to their distance from the player character. 
+The scanner tool is a unique device that scans entities around the player and keeps entries of them in a navigable audio list. The scanner list can be sorted by entity category and it normally lists entities according to their distance from the player character. 
 
 The scanner feature is an alternative to viewing surrounding areas by zooming out or using the visual map. Note that selecting an entity with the scanner does not center the camera view onto it but instead the entity is visually highlighted and the virtual cursor is moved over to it.
 
 ## Access radars
-The scanner tool requires distant chunks to be charted for it to be able to scan them. This can be achieved by walking to explore or by using radars. We have added a stronger radar known as the "access radar" that actively reveals less of the nearby areas but is much faster at charting distant areas and has a larger charting radius.
+Scanning distant chunks with the scanner requires them to be charted. This can be achieved by going out to them to extend the map or by using radars. We have added a stronger radar known as the "access radar" that actively reveals less of the nearby areas but is much faster at charting distant areas and has a larger charting radius.
 
-## Saved map locations
-The mod has a unique menu where any number of points on the map can be saved. You can add a name and description to each point. The menu is known as the fast travel menu but it can be generally used to mark and describe all points of interest. This feature is an alternative to using map pins and sign posts (or other in-game means to create such points, such as explanatory blueprints placed inside chests).
-
-Travel points are normally kept separately by each player, but you have the option to broadcast a point so that everyone in your team can have it as well.
-
-## Telestep walking
-One of the walking modes in the mod is telestep mode, where tapping a direction key moves the character precisely one tile in the selected direction. This keeps the character and the cursor aligned to the grid. In addition, in this mode the terrain type of an empty tile being checked is read out. This mode is an alternative to the default walking setting of smooth walking, which is also available in the mod.
+## List of saved map locations
+The mod has a unique menu where any number of points on the map can be saved as travel points. You can add a name and a description to each point. This feature is an alternative to using map pins and various kinds of sign posts. By quickly navigating the travel points list, you can easily tell KK to walk the character to a travel point or you can teleport to it.
 
 ## Player bump and stuck alerts
-In smooth walking mode, the mod gives sound cues when a running player is laterally shifted or gets stuck due to running into an entity. This information is already available visually.
+The mod gives sound cues when a running player is laterally shifted due to bumping into a small object. This lets you know that your alignment has changed. A separate sound cue plays if the character is trying to run into the side of a large object but is not moving forward.
 
 ## Universal belt immunity
 This feature make players not get moved by transport belts by default, instead of achieving this using special in game equipment. This change is needed because the mod relies on the player location being constant for some of its features. Also, this feature prevents the unnecessary confusion related to being moved by a belt that you did not notice.
 
 ## Autonomous walking or driving
-Using the integrated Kruise Kontrol Remote mod, the player is able to specify a point and the character runs or drives to it themselves. The character will sometimes clear trees and other expendable obstacles in their path.
+This is a Kruise Kontrol feature that lets you point to a map location and let the character walk or drive to it. While moving, the KK character will sometimes clear trees and other expendable obstacles in their path.
 
 ## Teleportation
-The player is able to teleport to the cursor's location, which might be a couple tiles away, or far away off screen. Teleportation includes a sound effect and a basic animation of jumping through portals in the ground. It is an optional feature, except when used to move the player to the side when a building being placed down.
+The player is able to teleport to the cursor's location, which might be a couple tiles away, or far away off screen. Teleportation includes a sound effect and a basic animation of jumping through portals in the ground. It is an optional feature, except when used to move the player out of the way when placing down a large building.
 
-Teleportation is the alternative to visually checking your path or map in order to run between locations and it was the only such alternative before Kruise Kontrol was integrated. Navigation assistance is important in a crowded factory, when you are unable to squeeze between machines when playing in Telestep walking mode or you keep running into objects in smooth walking mode. 
-
-Teleporting has some game-changing advantages such as jumping over barriers and lakes or outrunning enemies. Players are encouraged to use autonomous walking instead but this option remains for those who prefer the convenience of it.
+Teleportation was added primarily as a tool for bypassing complex navigation challenges. We recognize that it can be exploited to outrun enemies or reach unreachable areas. Nowadays Kruise Kontrol is the preferred alternative tool for this purpose.
 
 
 # 3. Cursor features, including building and mining
