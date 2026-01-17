@@ -44,6 +44,11 @@ Kruise Kontrol is originally [a mod by Factorio developer Klonan](https://mods.f
 ## Map coordinate tracking
 The coordinate grid in Factorio is usually not explained to the player, and vanilla players typically use the map tool instead. Factorio Access uses the coordinates extensively, for giving the absolute or relative positions of objects. The origin point of the coordinate grid is the spot where you begin the game.
 
+## The mod cursor
+The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews.
+
+The cursor represents the player's attention and so when you select a scanner list object or a travel list location, the cursor moves there too. Also, like the mouse pointer, the cursor holds what the player has in hand.
+
 ## The scanner tool
 The scanner tool is a unique device that scans entities around the player and keeps entries of them in a navigable audio list. The scanner list can be sorted by entity category and it normally lists entities according to their distance from the player character. 
 
@@ -70,10 +75,6 @@ Teleportation was added primarily as a tool for bypassing complex navigation cha
 The mod has a unique menu where any number of points on the map can be saved as travel points. You can add a name and a description to each point. This feature is an alternative to using map pins and various kinds of sign posts. By quickly navigating the travel points list, you can easily tell KK to walk the character to a travel point or you can teleport to it.
 
 # 3. Cursor features, including building and mining
-## The mod cursor
-The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews.
-
-The cursor represents the player's attention and so when you select a scanner list object or a travel list location, the cursor moves there too. Also, like the mouse pointer, the cursor holds what the player has in hand.
 
 ## Cursor resizing and area scanning
 The cursor can be resized so that it covers not a single tile but the center of a larger square. The enlarged cursor can conduct local scans to summarize what can be found within a specific area. It is also used when paving the ground with a large brush.
