@@ -1,0 +1,1 @@
+This page redirects to: https://github.com/Factorio-Access/FactorioAccess/wiki/Factorio-Access-Features
