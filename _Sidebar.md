@@ -6,7 +6,7 @@
 
 [A1 - Factorio Access Unique Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Unique-Features)
 
-[A2 - Optional preset map - Compass Valley](https://github.com/Factorio-Access/Factorio-Access/wiki/Optional-Preset-Map-%E2%80%90-Compass-Valley)
+[A2 - FAQ](https://github.com/Factorio-Access/Factorio-Access/wiki/Frequently-Asked-Questions)
 
 [A3 - Demo Maps](https://github.com/Factorio-Access/Factorio-Access/wiki/Demo-Maps)
 
