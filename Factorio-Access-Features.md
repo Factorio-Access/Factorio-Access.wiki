@@ -1,6 +1,6 @@
 Note: This page is outdated.
 
-This page lists unique features of the Factorio Access Mod. They are unique in the sense that they do not match the vanilla gameplay. For the most part this happens because the mod is translating a visual-heavy experience into a fully-audio experience. 
+This page lists features of the Factorio Access Mod. They are unique in the sense that they do not match the vanilla gameplay. For the most part this happens because the mod is translating a visual-heavy experience into a fully-audio experience. 
 
 # Core Philosophy
 The overall intent of Factorio Access is preserving the original experience as much as possible, while making changes and adding extra audio features where appropriate.
