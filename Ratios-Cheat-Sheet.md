@@ -74,27 +74,30 @@ Some items have long names, so they have been shortened for the lists on this pa
 * 1 stone furnace making steel needs exactly 1 stone furnace making iron plates. Therefore you can directly put an inserter between them.
 * Steel furnaces and electric furnaces have double the speed as stone furnaces.
 
-# Basic Power
+# Power Generators
 ## Steam power
 * 1 boiler supplies 2 steam engines, producing 1.8 megawatts.
-* 1 offshore pump and 18 electric mining drills supply 20 boilers and 40 steam engines, producing 36 megawatts.
+* 1 offshore pump can supply 1200 units of water per second, which is enough for 200 boilers.
+* 1 basic transport belt that is saturated with coal can supply 34 boilers, producing 61.2 megawatts.
+* 1 unit of coal contains 4 megajoules of burner energy.
 * Wood provides half as much energy as coal.
 * Solid fuel provides 3 times as much energy as coal.
 * Rocket fuel provides 25 times as much energy as coal.
 
 ## Solar power
+* Averaging over the day and night cycle on the planet of Nauvis, one solar panel supplies 42 kilowatts on average.
 * If you generate excess solar power during the day, you can fill accumulators, and then the accumulators can discharge during the night.
-* 25 solar panels and 21 accumulators guarantee a constant supply of about 1 megawatt.
-* Averaging over the day and night cycle, one solar panel supplies 42 kilowatts on average.
-* Based on the above numbers and ignoring modules, you can run 5 electric mining drills almost nonstop using 10 solar panels and 8 accumulators.
-* If you fill your mining drills with efficiency 1 modules, then you can run 23 mining drills nonstop using the same 10 solar panels and 8 accumulators.
+* 25 solar panels and 21 accumulators guarantee a constant supply of 1.05 megawatts.
+* Tip: Solar power is great for mines. Based on the above numbers and ignoring modules, you can run 5 electric mining drills almost nonstop using 10 solar panels and 8 accumulators.
+* Tip: If you fill your mining drills with efficiency 1 modules, then you can run 23 mining drills nonstop using 10 solar panels and 8 accumulators.
 
 ## Nuclear power
-* 1 nuclear reactor by itself produces 40 megawatts. It needs 4 heat exchangers and 7 steam turbines, although it is easier to just connect 2 turbines to each exchanger, and thus use 8 turbines in total.
-* 2 nuclear reactors placed wall to wall will activate the neighbor bonus to give 80 megawatts each, and so 160 megawatts in total. This requires 2 offshore pumps, 16 heat exchangers, and 28 steam turbines, although again you can just connect 2 turbines to each exchanger, and thus use 32 turbines in total.
-* 3 nuclear reactors in a row will produce 280 megawatts in total, requiring 3 offshore pumps, 28 heat exchangers, and 49 steam turbines, or 56 steam turbines using the simple design.
-* 4 nuclear reactors in a row will produce 400 megawatts in total, requiring 4 offshore pumps, 40 heat exchangers, and 69 steam turbines, or 80 steam turbines using the simple design.
-* 4 nuclear reactors in a 2 by 2 square will share more walls and maximize the neighbor bonus to yield 480 megawatts in total, requiring 4 offshore pumps, 48 heat exchangers, and 83 steam turbines, or 96 steam turbines using the simple design.
+* 1 nuclear reactor by itself produces 40 megawatts. It needs 4 heat exchangers and 7 steam turbines.
+* Tip: It is easier to just connect 2 turbines to each exchanger without involving any pipes. In that case, 1 nuclear reactor uses 8 turbines.
+* 2 nuclear reactors, placed wall to wall against each other, activate the neighbor bonus and thus give 80 megawatts each, which is 160 megawatts in total. This requires 2 offshore pumps, 16 heat exchangers, and 28 steam turbines when using pipes for steam.
+* 3 nuclear reactors in a row will produce 280 megawatts in total, requiring 3 offshore pumps, 28 heat exchangers, and 49 steam turbines when using pipes for steam.
+* 4 nuclear reactors in a row will produce 400 megawatts in total, requiring 4 offshore pumps, 40 heat exchangers, and 69 steam turbines when using pipes for steam.
+* 4 nuclear reactors in a 2 by 2 square will share more walls and maximize the neighbor bonus to yield 480 megawatts in total, requiring 4 offshore pumps, 48 heat exchangers, and 83 steam turbines when using pipes for steam.
 
 # More sections coming later.
 
