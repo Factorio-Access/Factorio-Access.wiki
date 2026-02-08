@@ -15,9 +15,9 @@ If there is no machine mixing (assemblers/chemical plants/furnaces) then ratios 
 * Oil refinery crafts 1 per second
 
 ## Science packs
-* Note: assuming assembler 3 is used.
-* Science pack assembler ratio: 5 automation, 6 logistic, 5 military, 12 chemical, 7 production, 7 utility, 0.5 space. This gives 75 science per minute.
-* Science pack assembler ratio doubled: 10 automation, 12 logistic, 10 military, 24 chemical, 14 production, 14 utility, 1 space. This gives 150 science per minute.
+
+* Science pack assembler ratio: 5 automation, 6 logistic, 5 military, 12 chemical, 7 production, 7 utility, 0.5 space. This gives 75 science per minute with assembler 3 without modules for everything.
+* Science pack assembler ratio doubled: 10 automation, 12 logistic, 10 military, 24 chemical, 14 production, 14 utility, 1 space. This gives 150 science per minute with assembler 3 without modules for everything.
 * For reference, it is completely feasible to win the game with as little as 10 science per minute because you need only a few thousand science packs in total. Between 30 and 100 science per minute is a good casual goal.
 
 * 10 automation science requires 1 gear
