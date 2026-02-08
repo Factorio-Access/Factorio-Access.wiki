@@ -55,10 +55,10 @@ Some items have long names, so they have been shortened for the lists on this pa
 * 5 processor assemblers require 6 advanced circuit, 5 basic circuit assemblers
 * 1 tier 1 module assembler (any kind) requires 2 advanced circuit and 0.5 basic circuit assemblers
 * 1 tier 2 module assembler (any kind) requires 2 tier 1 module assemblers
-* 1 tier 3 module assembler (any kind) requires 2 tier 3 module assemblers
+* 1 tier 3 module assembler (any kind) requires 2 tier 2 module assemblers
 * Therefore, 2 tier 3 module assembler (any kind) require 8.4 processor, 31 advanced circuit, 15 basic circuit assemblers, and 6.5 plastic plants
 
-# Belts
+# Transport belt throughput
 * Basic transport belt carries 15 items per second (total of both lanes) and has 4 maximum underground distance.
 * Fast transport belt carries 30 items per second (total of both lanes) and has 6 maximum underground distance.
 * Express transport belt carries 45 items per second (total of both lanes) and has 8 maximum underground distance.
@@ -67,7 +67,7 @@ Some items have long names, so they have been shortened for the lists on this pa
 * Splitters can distribute or filter items.
 * Different belt tiers can be woven underground.
 
-# Material Processing (Furnaces)
+# Furnace Throughput
 * For iron ore and copper ore, 1 basic transport belt can support 48 stone furnaces both in terms of ore input and plate output.
 * Stone is processed twice as quickly as ores, so 1 basic transport can supply 24 stone furnaces.
 * Steel is processed five times as slowly as ores, so 1 basic transport can supply 9.6 stone furnaces and collect from 240 stone furnaces.
