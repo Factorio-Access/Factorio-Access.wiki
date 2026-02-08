@@ -94,10 +94,10 @@ Some items have long names, so they have been shortened for the lists on this pa
 ## Nuclear power
 * 1 nuclear reactor by itself produces 40 megawatts. It needs 4 heat exchangers and 7 steam turbines.
 * Tip: It is easier to just connect 2 turbines to each exchanger without involving any pipes. In that case, 1 nuclear reactor uses 8 turbines.
-* 2 nuclear reactors, placed wall to wall against each other, activate the neighbor bonus and thus give 80 megawatts each, which is 160 megawatts in total. This requires 2 offshore pumps, 16 heat exchangers, and 28 steam turbines when using pipes for steam.
-* 3 nuclear reactors in a row will produce 280 megawatts in total, requiring 3 offshore pumps, 28 heat exchangers, and 49 steam turbines when using pipes for steam.
-* 4 nuclear reactors in a row will produce 400 megawatts in total, requiring 4 offshore pumps, 40 heat exchangers, and 69 steam turbines when using pipes for steam.
-* 4 nuclear reactors in a 2 by 2 square will share more walls and maximize the neighbor bonus to yield 480 megawatts in total, requiring 4 offshore pumps, 48 heat exchangers, and 83 steam turbines when using pipes for steam.
+* 2 nuclear reactors, placed wall to wall against each other, activate the neighbor bonus and thus give 80 megawatts each, which is 160 megawatts in total. This requires 16 heat exchangers, and 28 steam turbines when using pipes for steam.
+* 3 nuclear reactors in a row will produce 280 megawatts in total, 28 heat exchangers, and 49 steam turbines when using pipes for steam.
+* 4 nuclear reactors in a row will produce 400 megawatts in total, 40 heat exchangers, and 69 steam turbines when using pipes for steam.
+* 4 nuclear reactors in a 2 by 2 square will share more walls and maximize the neighbor bonus to yield 480 megawatts in total, requiring 48 heat exchangers, and 84 steam turbines when using pipes for steam.
 
 # More sections coming later.
 
