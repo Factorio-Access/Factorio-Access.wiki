@@ -58,29 +58,21 @@ Some items have long names, so they have been shortened for the lists on this pa
 * 1 tier 3 module assembler (any kind) requires 2 tier 2 module assemblers
 * Therefore, 2 tier 3 module assembler (any kind) require 8.4 processor, 31 advanced circuit, 15 basic circuit assemblers, and 6.5 plastic plants
 
-# Transport belt throughput
+# Transport belt info
 * Basic transport belt carries 15 items per second (total of both lanes) and has 4 maximum underground distance.
 * Fast transport belt carries 30 items per second (total of both lanes) and has 6 maximum underground distance.
 * Express transport belt carries 45 items per second (total of both lanes) and has 8 maximum underground distance.
 * It's common to group belts to form a [Main Bus](https://wiki.factorio.com/Tutorial:Main_bus). 
-* Belts and underground belt entrances/exits can be sideloaded.
-* Splitters can distribute or filter items.
-* Different belt tiers can be woven underground.
+* Tip: Belts and underground belt entrances/exits can be sideloaded.
+* Tip: Splitters can distribute or filter items across belts.
 
-# Furnace Throughput
-* For iron ore and copper ore, 1 basic transport belt can support 48 stone furnaces both in terms of ore input and plate output.
-* Stone is processed twice as quickly as ores, so 1 basic transport can supply 24 stone furnaces.
-* Steel is processed five times as slowly as ores, so 1 basic transport can supply 9.6 stone furnaces and collect from 240 stone furnaces.
-* 1 furnace making steel is exactly as fast as the same furnace type making the five iron plates needed to make the steel.
-* Fast transport belts have double the throughput as basic belts. 
-* Steel furnaces or electric furnaces have double the speed as stone furnaces.
-* One basic belt carrying coal can refuel 666 stone furnaces.
-* 5 electric mining drills are fast enough for 8 stone furnaces making iron or copper plates, and 4 stone furnaces making stone bricks.
-
-# Mining
-* 1 basic belt can collect from 30 electric mining drills. 
-* Burner mining drills are twice as slow as electric mining drills.
-* Fast transport belts are twice as fast as regular transport belts.
+# Mining and smelting
+* For all ores except for uranium, 1 basic belt can collect from 30 electric mining drills. 
+* For iron ore and copper ore, 1 basic transport belt can support 48 stone furnaces, and similarly another basic transport belt can collect from 48 stone furnaces.
+* Stone is processed twice as fast as ores, so 1 basic transport can supply 24 stone furnaces making stone bricks.
+* Steel is processed five times as slowly as ores, so 1 basic transport can supply 9.6 stone furnaces making steel.
+* 1 stone furnace making steel needs exactly 1 stone furnace making iron plates. Therefore you can directly put an inserter between them.
+* Steel furnaces and electric furnaces have double the speed as stone furnaces.
 
 # Basic Power
 ## Steam power
