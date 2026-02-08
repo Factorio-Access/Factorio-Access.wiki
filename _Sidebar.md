@@ -1,48 +1,29 @@
 # Navigation Sidebar
 
-[[Home]]
+## General
 
-### General
+[Wiki Home](https://github.com/Factorio-Access/Factorio-Access/wiki)
 
-[A1 - Factorio Access Unique Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Unique-Features)
+[[Factorio Access Features]]
 
-[A2 - FAQ](https://github.com/Factorio-Access/Factorio-Access/wiki/Frequently-Asked-Questions)
+[[Frequently Asked Questions]]
 
-[A3 - Demo Maps](https://github.com/Factorio-Access/Factorio-Access/wiki/Demo-Maps)
+[[Compatible Other Mods]]
 
-[A4 - Early Game Milestones](https://github.com/Factorio-Access/Factorio-Access/wiki/Early-Game-Milestones)
+[Mod main page (leaves wiki)](https://github.com/Factorio-Access/Factorio-Access)
 
-[A5 - Compatible Other Mods](https://github.com/Factorio-Access/Factorio-Access/wiki/Compatible-Other-Mods)
+[Changelog (leaves wiki)](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
 
-[A6 - Known Bugs](https://github.com/Factorio-Access/Factorio-Access/wiki/Known-Bugs)
 
-[A7 - Planned Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Planned-Features)
+## Non-Chapter Wiki Pages
 
-[A8 - Launcher Features and Game Setup](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features)
+[[Ratios Cheat Sheet]]
 
-[A9 - Ratios Cheat Sheet](https://github.com/Factorio-Access/Factorio-Access/wiki/Ratios-Cheat-Sheet)
+[[Game Console]]
 
-[A10 - About Game Sounds](https://github.com/Factorio-Access/Factorio-Access/wiki/About-Game-Sounds)
+[[About Game Sounds]]
 
-[A11 - Tutorial Transcript](https://github.com/Factorio-Access/FactorioAccess/wiki/Tutorial-Transcript)
-
-[A12 - Info for Contributors](https://github.com/Factorio-Access/FactorioAccess/wiki/Info-for-Contributors)
-
-[A13 - Game Console](https://github.com/Factorio-Access/FactorioAccess/wiki/Game-Console)
-
-### Non-wiki pages
-
-[Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
-
-[Releases Page](https://github.com/LevFendi/Factorio-Access/releases)
-
-[Beta Mod Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
-
-[Alpha Mod Main Page, now outdated](https://github.com/Crimso777/Factorio-Access)
-
-[Factorio Mod Portal Page](https://mods.factorio.com/mod/FactorioAccess)
-
-### Wiki chapters
+## Wiki Chapters
 
 [Chapter 1 - Gameplay basics](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-1-%E2%80%90-Gameplay-basics)
 
