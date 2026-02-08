@@ -1,5 +1,5 @@
 # About this page 
-The [Factorio Cheat Sheet](https://factoriocheatsheet.com/) is a wonderful community-made webpage that summarizes all kinds of cool info such as ratios. Unfortunately it heavily uses icons, like the game itself. Therefore on this page we are converting this short visual guide into a short text guide. The translation is not 100% identical because we take some liberties with ordering the sections and adding extra notes.
+This page summarizes common ratios to use while factory building in version 2.0. It is inspired by the [Factorio Cheat Sheet](https://factoriocheatsheet.com/), which is a community-made webpage that is concise but heavily visual. 
 
 # Common Crafting ratios
 List of common ratios between machines to produce various products optimally (without stalling).
