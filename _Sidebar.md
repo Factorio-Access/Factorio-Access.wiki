@@ -1,103 +1,141 @@
-# Navigation Sidebar
+# Factorio Access Wiki
 
 [[Home]]
 
-### General
+[[Navigation]]
 
-[A1 - Factorio Access Unique Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Factorio-Access-Unique-Features)
+[[Getting Started]]
 
-[A2 - FAQ](https://github.com/Factorio-Access/Factorio-Access/wiki/Frequently-Asked-Questions)
+---
 
-[A3 - Demo Maps](https://github.com/Factorio-Access/Factorio-Access/wiki/Demo-Maps)
+## General Reference
 
-[A4 - Early Game Milestones](https://github.com/Factorio-Access/Factorio-Access/wiki/Early-Game-Milestones)
+[[FAQ]]
 
-[A5 - Compatible Other Mods](https://github.com/Factorio-Access/Factorio-Access/wiki/Compatible-Other-Mods)
+[[Factorio Access Features]]
 
-[A6 - Known Bugs](https://github.com/Factorio-Access/Factorio-Access/wiki/Known-Bugs)
+[[Launcher Features]]
 
-[A7 - Planned Features](https://github.com/Factorio-Access/Factorio-Access/wiki/Planned-Features)
+[[Compass Valley]]
 
-[A8 - Launcher Features and Game Setup](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features)
+[[Compatible Other Mods]]
 
-[A9 - Ratios Cheat Sheet](https://github.com/Factorio-Access/Factorio-Access/wiki/Ratios-Cheat-Sheet)
+[[Game Console]]
 
-[A10 - About Game Sounds](https://github.com/Factorio-Access/Factorio-Access/wiki/About-Game-Sounds)
+[[About Game Sounds]]
 
-[A11 - Tutorial Transcript](https://github.com/Factorio-Access/FactorioAccess/wiki/Tutorial-Transcript)
+[[Mod History]]
 
-[A12 - Info for Contributors](https://github.com/Factorio-Access/FactorioAccess/wiki/Info-for-Contributors)
+[[Contributing]]
 
-[A13 - Game Console](https://github.com/Factorio-Access/FactorioAccess/wiki/Game-Console)
+**Main Repo**
 
-### Non-wiki pages
+[README](https://github.com/Factorio-Access/FactorioAccess)
 
-[Beta Changelog](https://github.com/LevFendi/Factorio-Access/blob/main/CHANGES.md)
+[Changelog](https://github.com/Factorio-Access/FactorioAccess/blob/main/CHANGES.md)
 
-[Releases Page](https://github.com/LevFendi/Factorio-Access/releases)
+[Tutorial Transcript](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/tutorial-transcript.md)
 
-[Beta Mod Main Page, including controls](https://github.com/LevFendi/Factorio-Access/)
+**Docs (Controls)**
 
-[Alpha Mod Main Page, now outdated](https://github.com/Crimso777/Factorio-Access)
+[Basics](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md)
 
-[Factorio Mod Portal Page](https://mods.factorio.com/mod/FactorioAccess)
+[UI](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/ui.md)
 
-### Wiki chapters
+[Rails](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/rails.md)
 
-[Chapter 1 - Gameplay basics](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-1-%E2%80%90-Gameplay-basics)
+[Combat](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/combat.md)
 
-[Chapter 2 - Resources and mining](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-2-%E2%80%90-Resources-and-mining)
+[Blueprints](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/blueprints-and-planners.md)
 
-[Chapter 3 - Furnaces, mining drills, and chests](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-3-%E2%80%90-Furnaces,-mining-drills,-and-chests)
+[Circuit Network](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/circuit-network.md)
 
-[Chapter 4 - Inserters part 1: Inserter logic and burner inserters](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-4-%E2%80%90-Inserters-part-1-%E2%80%90-Inserter-logic-and-burner-inserters)
+**External**
 
-[Chapter 5 - Transport belts part 1: Segments, lanes, and other basics](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-5-%E2%80%90-Transport-belts-part-1-%E2%80%90-Segments,-lanes,-and-other-basics)
+[Official Factorio Wiki](https://wiki.factorio.com/)
 
-[Chapter 6 - Fluid handling part 1: Fluid behavior and pipes](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-6-%E2%80%90-Fluid-handling-part-1-%E2%80%90-Fluid-behavior-and-pipes)
+[Discord](https://discord.gg/CC4QA6KtzP)
 
-[Chapter 7 - Electricity part 1: Basics, power distribution, and steam power](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-7-%E2%80%90-Electricity-part-1-%E2%80%90-Basics,-power-distribution,-and-steam-power)
+---
 
-[Chapter 8 - Technology tree, labs, and science packs](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-8-%E2%80%90-Technology-tree,-labs,-and-science-packs)
+## Mod Features
 
-[Chapter 9 - Inserters part 2: Electric inserters](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-9-%E2%80%90-Inserters-part-2-%E2%80%90-Electric-inserters)
+[[The Cursor System]]
 
-[Chapter 10 - Transport belts part 2: Underground belts and splitters](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-10-%E2%80%90-Transport-belts-part-2-%E2%80%90-Underground-belts-and-splitters)
+[[Scanner Tool]]
 
-[Chapter 11 - Assembling machines and automated production](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-11-%E2%80%90-Assembling-machines-and-automated-production)
+[[Travel Points]]
 
-[Chapter 12 - Factory building guidance](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-12-%E2%80%90-Factory-building-guidance)
+[[Syntrax Language]]
 
-[Chapter 13 - Fluid handling part 2: Flow rates, storage tanks, fluid wagons, pumps, and barrels](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-13-%E2%80%90-Fluid-handling-part-2-%E2%80%90-Flow-rates,-storage-tanks,-fluid-wagons,-pumps,-and-barrels)
+[[Kruise Kontrol]]
 
-[Chapter 14 - Oil processing part 1: Transporting oil, basic oil processing, and early oil products](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-14-%E2%80%90-Oil-processing-part-1-%E2%80%90-Transporting-oil,-basic-oil-processing,-and-early-oil-products)
+[[Audio Features]]
 
-[Chapter 15 - Electricity part 2: Larger electric poles, solar power, and accumulators](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-15-%E2%80%90-Electricity-part-2-%E2%80%90-Larger-electric-poles,-solar-power,-and-accumulators)
+---
 
-[Chapter 16 - Cars and trains](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-16-%E2%80%90-Cars-and-Trains)
+## Game Features
 
-[Chapter 17 - Modules](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-17-%E2%80%90-Modules)
+**Pre-Science**
+- [[Planet Nauvis]]
+- [[Natural Resources]]
+- [[Mining]]
+- [[Smelting]]
+- [[Chests]]
+- [[Inserters]]
+- [[Transport Belt Basics]]
+- [[Fluid Handling Basics]]
+- [[Steam Power and Electric Grids]]
+- [[Early Game Combat]]
+- [[Pollution]]
+- [[Enemies]]
 
-[Chapter 18 - Oil processing part 2: Advanced oil processing and products](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-18-%E2%80%90-Oil-processing-part-2-%E2%80%90-Advanced-oil-processing-and-products)
+**Automation Science**
+- [[Labs and Technologies]]
+- [[Assembling Machines]]
+- [[Transport Belt Systems]]
+- [[Paved Paths]]
+- [[Blueprints and Planners]]
+- [[Walls and Turrets]]
+- [[Radars and Charting]]
 
-[Chapter 19 - Landscaping and paving tiles](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-19-%E2%80%90-Landscaping-and-Paving-Tiles)
+**Logistics Science**
+- [[Cars and Tanks]]
+- [[Trains]]
+- [[Fluid Handling Systems]]
+- [[Oil Logistics and Basic Processing]]
+- [[Solar Power and Accumulators]]
+- [[Modules]]
+- [[Circuit Networks]]
+- [[Armor Equipment and Guns]]
+- [[Combat Robots]]
 
-[Chapter 20 - Worker robots part 1 - Roboports and basic services](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-20-%E2%80%90-Worker-robots-part-1-%E2%80%90-Roboports-and-basic-services)
+**Chemical Science**
+- [[Advanced Oil Processing]]
+- [[Worker Robots Basics]]
+- [[Nuclear Power]]
 
-[Chapter 21 - Electricity part 3: Nuclear power](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-21-%E2%80%90-Electricity-Part-3-%E2%80%90-Nuclear-Power)
+**Lategame**
+- [[Logistic Network Systems]]
+- [[Beacons]]
+- [[Spidertrons]]
+- [[Rocket Construction and Space Science]]
+- [[Infinite Researches]]
 
-[Chapter 22 - Armor equipment and guns](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-22-%E2%80%90-Armor-equipment-and-guns)
+---
 
-[Chapter 23 - Death and enemies](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-23-%E2%80%90-Death-and-enemies)
+## Strategy & Reference
 
-[Chapter 24 - Pollution](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-24-%E2%80%90-Pollution)
+[[Machine Status Signals]]
 
-[Chapter 25 - Worker robots part 2 - Logistics networks](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-25-%E2%80%90-Worker-robots-part-2-%E2%80%90-Logistics-networks)
+[[Factory Building Guidance]]
 
-[Chapter 26 - Worker robots part 3 - Blueprints and Planners](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-26-%E2%80%90-Worker-robots-part-3-%E2%80%90-Blueprints-and-Planners)
+[[Ratios Cheat Sheet]]
 
-[Chapter 27 - Kruise Kontrol](https://github.com/Factorio-Access/FactorioAccess/wiki/Chapter-27-%E2%80%90-Kruise-Kontrol)
+[[Early Game Milestones]]
 
-[Chapter 28 - Circuit Networks](https://github.com/Factorio-Access/FactorioAccess/wiki/Chapter-28-%E2%80%90-Circuit-Networks)
+---
 
-[Chapter 29 - Rocket construction and the late Game](https://github.com/Factorio-Access/Factorio-Access/wiki/Chapter-29-%E2%80%90-Rocket-Construction-and-the-Late-Game)
+## Archive
+
+[v1.1 Chapters](https://github.com/Factorio-Access/FactorioAccess.wiki/tree/master/archive)
