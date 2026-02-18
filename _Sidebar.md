@@ -52,7 +52,7 @@
 
 [Official Factorio Wiki](https://wiki.factorio.com/)
 
-[Discord](https://discord.gg/CC4QA6KtzP)
+[FA Discord](https://discord.gg/CC4QA6KtzP)
 
 ---
 
@@ -122,7 +122,7 @@
 
 ---
 
-## Strategy & Reference
+## Strategy & Quick Ref
 
 [[Machine Status Signals]]
 
