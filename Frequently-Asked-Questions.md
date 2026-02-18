@@ -111,11 +111,11 @@ The mod follows a philosophy of preserving the vanilla experience as much as pos
 
 All of the challenges identified in FAQ 1.2 apply here, but they land differently when you are playing without vision. Notably, spatial thinking and scale creep become more demanding because keeping mental maps of your factory or using map markers thoroughly is much more important than it might be for a sighted player. Similarly, planning in advance matters even more — without it, you are in for a lot of bottleneck hunting, which is significantly harder to do when you cannot visually scan your factory at a glance.
 
-### 2.8. Can I play multiplayer?
+### 2.7. Can I play multiplayer?
 
 Multiplayer is technically supported, but it is a very laggy experience due to structural reasons that we cannot mod away. All players need to have the same mods installed, including Factorio Access. Connecting via LAN is well supported. Connecting via the internet is possible but more difficult to set up unless everyone uses Steam. Vanilla Mode makes it easier for players with different levels of vision to play together. Your experience may vary, and multiplayer documentation is coming soon.
 
-### 2.7. Can sighted players use the mod too?
+### 2.8. Can sighted players use the mod too?
 
 Yes. Sighted players can play with the mod. This is important for multiplayer games where the same mod set is required for every player. Sighted players may be thrown off by how much the mod remaps controls. To make the mod disrupt less, Vanilla Mode exists. Read more about it on the [FA README](https://github.com/Factorio-Access/FactorioAccess).
 
