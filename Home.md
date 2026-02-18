@@ -138,3 +138,7 @@ This wiki is a part of a wider information ecosystem for Factorio and the Factor
 10. [**FA GitHub Issues Page**](https://github.com/Factorio-Access/FactorioAccess/issues) - The issues page is used by developers to track mod bugs and feature development (although a lot of discussion also happens on Discord).
 
 11. [**FA Changelog**](https://github.com/Factorio-Access/FactorioAccess/blob/main/CHANGES.md) - When mod updates are released, the changes are explained here.
+
+---
+
+Ready to browse in detail? Go to [[Navigation]]
