@@ -23,7 +23,19 @@ For comprehensive information about game mechanics, see the [official Factorio w
 
 ### 1.2. How hard is it?
 
-Factorio has a decent learning curve. It is a long and deep game that involves a lot of problem solving while you develop various systems like assembly lines, rail networks, and so on. It is also a sandbox game in the sense that you get your components and do whatever you want with them, while there is a general progression path by going through the technology tree. The game is very highly acclaimed, though it still might not appeal to everyone.
+Factorio has a decent learning curve where you can come in knowing nothing and develop your skills over dozens of hours. In that sense it is approachable but offers a particular set of challenges that you might find fun or frustrating or perhaps even both:
+
+- **LOTS of spatial thinking** - You are constantly arranging machines, belts, and pipes on a tile grid, making sure everything connects and fits. Building a mental map of your factory is a core part of the game, and layouts that seem fine early on often need to be redesigned as your factory grows.
+
+- **Open ended gameplay** - The game gives you goals but rarely tells you how to achieve them. There is usually no single right answer, which is freeing but can also leave you unsure what to do next. Most players find their footing after a few hours of experimenting.
+
+- **Layers upon layers of systems** - The game starts simple, but complexity compounds quickly. You automate a task, then automate the supply of materials to it, then automate the logistics of that supply. Later systems like trains, robots, and circuit networks add entirely new dimensions on top of that foundation. By the late game you are managing a very deep stack of interlocking systems.
+
+- **Scale creep** - What works at small scale often breaks completely as your factory grows. A layout that runs smoothly early on can grind to a halt later when demand increases. Designing with growth in mind is a skill the game teaches gradually and sometimes harshly.
+
+- **Good planning is required, but also taught by doing** - You will build things in ways that turn out to be inefficient or wrong, and tearing things down to rebuild them better is a normal part of the game. Most experienced players have redesigned their base more than once. When planning falls short, you will feel it — bottlenecked belts and starved machines are the game's way of showing you what to do differently next time.
+
+- **Time pressure if you play with enemies** - Biters will eventually attack your factory if your pollution spreads far enough. This creates a steady pressure to automate faster and maintain your defenses. Playing without enemies is a valid and popular choice that removes this pressure entirely and lets you progress at your own pace.
 
 ### 1.3. Would I like it?
 
