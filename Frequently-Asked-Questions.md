@@ -121,7 +121,7 @@ Yes. Sighted players can play with the mod. This is important for multiplayer ga
 
 ### 2.9. Can I combine this mod with other Factorio mods?
 
-In general, using other mods alongside Factorio Access requires them to be both compatible with our mod's code and accessible for players. Some mods are found to be compatible and accessible with little or no extra effort. We maintain a list of these on the [[Compatible Mods]] page. For most other mods, we prefer to work on supporting them after we have finished covering the main game.
+In general, using other mods alongside Factorio Access requires them to be both compatible with our mod's code and accessible for players. Some mods are found to be compatible and accessible with little or no extra effort. We maintain a list of these on the [[Compatible Other Mods]] page. For most other mods, we prefer to work on supporting them after we have finished covering the main game.
 
 ### 2.10. Can I play the mod in different languages?
 
@@ -131,17 +131,11 @@ Factorio itself supports several languages, but the mod's text is mostly in Engl
 
 ## 3. Getting Set Up
 
-For installation and launch instructions, the primary reference is the [FA README](https://github.com/Factorio-Access/FactorioAccess). For details about the launcher's features and options, see the [[Launcher Features]] page.
+### 3.1. How do I install and launch the game and mod?
 
-### 3.1. How do I install the game and mod?
+See the [FA README](https://github.com/Factorio-Access/FactorioAccess) for step-by-step instructions.
 
-See the [FA README](https://github.com/Factorio-Access/FactorioAccess) for step-by-step installation instructions.
-
-### 3.2. How do I launch the game?
-
-After installation, run the mod launcher exe file. The launcher walks you through configuration and then starts the game. For a full breakdown of launcher options, see the [[Launcher Features]] page.
-
-### 3.3. How do I customize keybindings?
+### 3.2. How do I customize keybindings?
 
 Note that the mod changes many default Factorio keybindings during setup so that it works properly. Most of these can still be changed safely.
 
