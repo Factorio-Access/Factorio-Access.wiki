@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Note on this chapter
 This chapter is a little different from the others, because the focus is not features of the game but popular tips and ideas developed by the community. We recommend that you explore game features your own way, but the tips would save you some time and headaches, and the techniques may be interesting to try out.
 

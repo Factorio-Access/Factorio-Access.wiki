@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Fluid flow rates
 While a fluid moves by itself through a fluid system such as a long pipeline, its flow rate decreases as the pipe length increases. The decrease in flow rate does not matter for pipelines with very few machines connected, but the difference becomes a problem if pipeline is super long and the fluid demand from the pipeline is high. An example of a long pipe with high demand is a water pipe that feeds more than 10 boilers or a distant nuclear power plant.
 

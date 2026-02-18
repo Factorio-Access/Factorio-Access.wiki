@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Trains Introduction: What can you do with railways and trains?
 
 Trains in Factorio are used for transporting passengers, items, and fluids. For example, one of the most popular use for trains is transporting oil from distant wells over to your oil processing area. Similarly, you can transport ore from distant mines, or carry intermediate products from one part of a large factory to another part. Nevertheless, using trains is completely optional, because you can use transport belts and pipelines instead. However, trains offer some advantages that are discussed below.

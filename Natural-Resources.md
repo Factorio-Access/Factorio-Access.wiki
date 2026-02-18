@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Natural Resources
 
 Resources that you can collect on Nauvis include wood from trees, water from lakes, stone and coal and various metal ores from appropriate ore patches, and oil from pools. Also, sunlight can be used to generate power.

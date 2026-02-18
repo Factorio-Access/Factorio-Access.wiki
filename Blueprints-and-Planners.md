@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # About planning tools
 ## Planning tool basics
 Planning tools in Factorio are used to manage multiple buildings at the same time. They include the blueprint planner, deconstruction planner, upgrade planner, copy-paste tool, and possibly more. They work by selecting a rectangular area such that all the buildings inside can be selected and have an operation applied, such as copying or upgrading or deconstructing. These tools are available as soon as you crash land, but they have limited usefulness until you unlock construction robots. The blueprint tool is a special planner tool that has extra functions.

@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Welcome to the Factorio Access Wiki!
 
 **Now updated for Factorio 2.0 and Factorio Access v0.16+**

@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 
 # Transport belt tiers and capacities
 A regular transport belt unit can carry about 7.5 items across each lane every second, giving it an overall throughput of 15 items per second. This is a good capacity that can support several machines. For example, given that an electric mining drill outputs 0.5 iron ore units per second, a regular transport belt can support up to 30 mining drills working nonstop while feeding up to 24 iron smelting furnaces nonstop. This should also give an idea of the scales at which mass production can work in Factorio.

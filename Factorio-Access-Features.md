@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 Note: This page is outdated.
 
 This page lists features of the Factorio Access Mod. They are unique in the sense that they do not match the vanilla gameplay. For the most part this happens because the mod is translating a visual-heavy experience into a fully-audio experience. 

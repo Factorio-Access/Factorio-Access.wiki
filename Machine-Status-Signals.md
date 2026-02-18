@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Machine Status Signals
 
 This page explains how to read the status of machines and understand what signals they're sending about their operation. Understanding machine statuses is essential for troubleshooting production problems and maintaining an efficient factory.

@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 
 # Assembling machine
 The assembling machines is the key component for automating production in your factory. It is a 3 by 3 square machine with turning cogs and other parts sticking out of it. Inserters can access the machine from any of the tiles around its perimeter, and long handed inserters can access it from one tile further away. It uses electrical power and its main purpose is to automate crafting for you.

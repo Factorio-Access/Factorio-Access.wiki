@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Frequently Asked Questions - Last updated April 6th, 2024
 ## Questions about the game in general
 

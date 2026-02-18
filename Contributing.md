@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Contributing to Factorio Access
 
 [Intro about how FA is volunteer-developed and welcomes all forms of contribution]

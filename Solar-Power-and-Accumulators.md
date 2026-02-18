@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Medium electric pole
 This electric pole has a 1 by 1 size and a 7 by 7 supply area, meaning that it can power a machine that is up to 3 tiles away, including diagonals. It has a wire reach of 9 tiles and is generally more useful than small electric poles for designing tightly packed factory areas. For example, two assembling machines can fit side-by-side in between two medium electric poles and have every tile around them supplied with electricity. This allows for building very compact assembling machine rows.
 

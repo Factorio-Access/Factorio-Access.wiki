@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Introduction to worker robots
 Worker robots are flying robots that assist you with managing items and construction work. They are not necessary for completing the game but you can do handy things with them. Logistic robots assist with tasks like personal inventory management, simplified assembling machine setups, item transport across the factory, and mall building. Construction robots assist with tasks like automated repairing, rebuilding ghosts of destroyed buildings, and using blueprints to copy and paste building arrangements.
 

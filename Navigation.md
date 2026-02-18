@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Wiki Navigation Guide
 
 This page follows up on the Wiki Home Page. Other pages are introduced and listed here in multiple ways to make them more discoverable.

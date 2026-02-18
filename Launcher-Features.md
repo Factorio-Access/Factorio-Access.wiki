@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # About launcher features - Last updated September 10th, 2024.
 
 Factorio Access uses its own launcher for managing the game and individual save files. This is because the official graphical game menus have limited OCR access because many parts rely on graphical features such as sliders or icons. The launcher is being improved alongside mod development and has a number of features itself. These are explained on this page in detail. The launcher repository is [linked here](https://github.com/Factorio-Access/Factorio-Access-Launcher).

@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Modules basics
 Modules are devices that can be placed inside various electric-powered machines to modify how they behave. Using modules in machines is completely optional but producing some of them is required for progression because they are ingredients for some advanced recipes. A module is universally compatible with any machine that has module slots and it will offer the same effects to any such machine, but in terms of percentages. When multiple modules are used on a machine, their effects add up linearly. 
 

@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 
 # Transport belt
 Transport belts are single-tile machines that can transport items automatically. They are flat conveyor belts that uniquely require no energy source and are actively running in one direction when placed. Belt units can face any of the four main directions. Multiple belt units placed end-to-end can form large belt segments that seamlessly connect. In the context of this guide, we will refer to one belt segment as one or more consecutive transport belt units that are added end-to-end in a straight line. An important feature about transport belts in Factorio is that they all have two lanes, meaning that two different items can travel side-by-side along a belt segment without interacting with each other.

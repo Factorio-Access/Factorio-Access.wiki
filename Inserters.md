@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 Inserters are single-tile machines that can take and place items automatically. They are essentially robotic arms with grippers and they operate by swinging back and forth. They can face four directions. Every inserter takes from only the tile in front of it and places only on the tile behind it. The only exception to this is the long-handed inserter, which takes from exactly 2 tiles ahead and places on the tile exactly 2 behind it. Inserters can take from or place into any machine, as well as transport belts and chests, which makes them essential for nearly all automated systems.  Most inserters can hold only one item at a time but with technology upgrades the base capacity can reach three items. All inserters work using electricity, with the important exception of burner inserters.
 
 Inserters are particularly useful for moving items between machines and chests. In addition, they are great for moving items on and off of transport belts. When an inserter takes from a transport belt, it prefers the closer lane but it can take from both. When an inserter places onto a transport belt, it can only place onto the further lane, even if the nearby line is empty. 

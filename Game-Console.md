@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Game Console
 Factorio has an in-game console that is used for chatting with other players, getting some in-game notifications, and running console commands. The console is opened by pressing the `GRAVE`key, typically on the left of the `1` key. A player can then type command or message text here and then submit it by pressing `ENTER` or cancel and clear it by pressing `ESCAPE`.
 

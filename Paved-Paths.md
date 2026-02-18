@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # What is landscaping?
 Landscaping involves removing geographic obstacles so that you can create flat spaces for building. In addition, you can cover the land with paving tiles such as stone bricks or concrete variants. Landscaping technologies are unlocked in the early game and mid game, but support for these features have been added to the mod with version 0.4.
 

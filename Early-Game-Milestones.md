@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # Early Game Milestones
 
 Since there is a lot you can do at the start of the game, one can often wonder what they should do. Before the mod had the tutorials built in, we offered some high-level guidance using these milestones. They can be considered as unofficial achievements. Each is connected to wiki chapters.

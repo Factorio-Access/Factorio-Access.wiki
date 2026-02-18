@@ -1,3 +1,9 @@
+# Under Construction
+
+This page is being updated for Factorio Access v2.0 and may be incomplete.
+
+---
+
 # About this page
 This page is a transcript for the in-game tutorial steps. Note that the first step for each chapter is the chapter title, so numbering begins at 2.
 
