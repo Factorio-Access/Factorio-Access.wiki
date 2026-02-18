@@ -20,7 +20,7 @@ Wiki pages are grouped into four categories:
 
 4. **Strategy** - These pages offer recommended strategies from players for progressing in the game as opposed to explaining content in a neutral way.
 
-These pages are directly accessible from the [[_Sidebar|Wiki Sidebar]]. They are meant to supplement other information sources about Factorio Access, in ways that are described next.
+These pages are directly accessible from the Wiki Sidebar. They are meant to supplement other information sources about Factorio Access, in ways that are described next.
 
 ---
 
@@ -112,10 +112,9 @@ Then you are at the right place!
 
 Pages that may interest you the most are:
 
-- [[Frequently Asked Questions|FAQ]] - Frequently Asked Questions
-- [[Factorio Access Features|FA Features Overview]] - Briefly introduces mod features from scratch
+- [[Frequently Asked Questions]] - Frequently Asked Questions
+- [[Factorio Access Features]] - Briefly introduces mod features from scratch
 - [[Navigation]] - Pages are listed and introduced here in multiple ways to make them more discoverable
-- [[_Sidebar|Navigation Sidebar]] - Quick links to pages according to the default navigation list
 
 ### Ready to Install and Start Playing?
 
@@ -124,8 +123,8 @@ After you have purchased Factorio, use the README steps to install and use the l
 Pages that may interest you the most are:
 
 - [**FA README**](https://github.com/Factorio-Access/FactorioAccess) - Introductory info to start from
-- [[Launcher Features|FA Launcher Features]] - Details about the launcher features including map setup
-- [[Optional Preset Map - Compass Valley|Compass Valley 2]] - Info about the optional map preset that has the same geography and settings for everyone (while normally maps are randomly generated)
+- [[Launcher Features]] - Details about the launcher features including map setup
+- [[Optional Preset Map ‐ Compass Valley]] - Info about the optional map preset that has the same geography and settings for everyone (while normally maps are randomly generated)
 - [**Tutorial Transcript**](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/tutorial-transcript.md) - The text for the in-game tutorial, which itself works like a mini in-game wiki
 - [**FA Docs**](https://github.com/Factorio-Access/FactorioAccess/tree/main/docs/features) - Lists of keystrokes with accompanying explanations. Good for quick reference
 
@@ -136,6 +135,5 @@ If you are well into the tutorial or have finished it, further info can be brows
 Pages that may interest you the most are:
 
 - [**FA Docs**](https://github.com/Factorio-Access/FactorioAccess/tree/main/docs/features) - Lists of keystrokes with accompanying explanations. Good for quick reference
-- [[Factorio Access Features|FA Features Overview]] - Briefly introduces mod features from scratch
+- [[Factorio Access Features]] - Briefly introduces mod features from scratch
 - [[Navigation]] - Pages are listed and introduced here in multiple ways to make them more discoverable
-- [[_Sidebar|Navigation Sidebar]] - Quick links to pages according to the default navigation list
