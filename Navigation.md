@@ -1,4 +1,4 @@
-# Wiki Navigation Guide
+# Wiki Navigation
 
 This page follows up on the [[Wiki Home Page|Home]]. Other pages are listed here in multiple ways to make them more discoverable.
 
