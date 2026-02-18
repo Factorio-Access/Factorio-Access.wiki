@@ -5,51 +5,19 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 ---
 
 # About this page 
-The [Factorio Cheat Sheet](https://factoriocheatsheet.com/) is a wonderful community-made webpage that summarizes all kinds of cool info such as ratios. Unfortunately it heavily uses icons, like the game itself. Therefore on this page we are converting this short visual guide into a short text guide. The translation is not 100% identical because we take some liberties with ordering the sections and adding extra notes.
+This page summarizes common ratios to use while factory building in version 2.0. It is inspired by the [Factorio Cheat Sheet](https://factoriocheatsheet.com/), which is a community-made webpage that is concise but heavily visual. 
 
-# Common Crafting ratios
-List of common ratios between machines to produce various products optimally (without stalling).
-For example: To make "rails", the right ratio is 1 "iron stick" assembler feeding 2 "rail" assemblers.
-If there is no machine mixing (assemblers/chemical plants/furnaces) then ratios stay the same between assembly tiers.
+# Common crafting ratios
+These ratios refer to how many of each machine is needed for continuously producing specific items without any part of the system stalling.
 
-## Machine speeds
-* The player crafts 1 per second
-* Assembler 1 crafts 0.5 per second
-* Assembler 2 crafts 0.75 per second
-* Assembler 3 crafts 1.25 per second
-* Chemical plant crafts 1 per second
-* Oil refinery crafts 1 per second
+For example: To make "electronic circuits", the right ratio is 3 "copper wire" assemblers feeding 2 "electronic circuit" assemblers.
 
-## Science packs
-* Note: assuming assembler 3 is used.
-* Science pack assembler ratio: 5 automation, 6 logistic, 5 military, 12 chemical, 7 production, 7 utility, 0.5 space. This gives 75 science per minute.
-* Science pack assembler ratio doubled: 10 automation, 12 logistic, 10 military, 24 chemical, 14 production, 14 utility, 1 space. This gives 150 science per minute.
-* For reference, it is completely feasible to win the game with as little as 10 science per minute because you need only a few thousand science packs in total. Between 30 and 100 science per minute is a good casual goal.
-
-* 10 automation science requires 1 gear
-* 12 logistic science pack requires 1 inserters, 0.5 belts, 1.5 gears
-* 10 military science pack requires 3 AP bullets, 8 grenades, 1 wall
-* 24 chemical science pack requires  0.7 sulfur plants, 18 advanced circuits, 20 engines
-* 14 production science pack requires 5 rails, 3.33 electric furnaces, 10 productivity modules
-* 14 utility science pack requires 13.33 processors, 13.33 flying robot frames, 40 low density structures
-* 1 space science rocket silo requires 60 rocket control unit, 44 low density structures, 63 rocket fuel, 2 solar panels, 2 accumulators, 2 processors
-
-## Basic items
-* 1 belt requires 1 gear
-* 1 inserter requires 1 basic circuit and 1 gear
-* 1 gear assembler at tier 1 requires 6.5 stone furnaces making iron plates
-* 1 wall assembler at tier 1 requires 16 stone furnaces making stone bricks
-* 16 electric motors require 3 lubricant plants
-
-## Circuits and modules
-* 2 basic circuits require 3 copper wire
-* 6 advanced circuits require 1 copper wire, 1 basic circuit, and 1.25 plastic plants
-* 5 processors require 6 advanced circuits, 5 basic circuits
-* 2 tier 1 modules require 4 advanced circuits and 1 basic circuit
-* 2 tier 3 modules require 5 tier 2 modules and 10 tier 1 modules
-* 2 tier 3 modules require 10 processors, 38 advanced circuits, 18 basic circuits, 8 plastic plants
+Note that for these ratios, all assemblers should be assumed to be at tier 3, unless otherwise specified. This matters when comparing assemblers and chemical plants but it does not matter when all machines in the ratio are assemblers of the same tier. 
 
 ## List of abbreviations
+
+Some items have long names, so they have been shortened for the lists on this page.
+
 * basic circuit = electronic circuit
 * advanced circuit = advanced electronic circuit
 * processor = processing unit
@@ -57,51 +25,85 @@ If there is no machine mixing (assemblers/chemical plants/furnaces) then ratios 
 * gear = iron gear wheel
 * wire = copper cable / copper wire
 
-# Belts
+## Machine speeds
+
+* The player crafts 1 per second
+* Assembler 1 crafts 0.5 per second
+* Assembler 2 crafts 0.75 per second
+* Assembler 3 crafts 1.25 per second
+* Chemical plant crafts 1 per second
+* Oil refinery crafts 1 per second
+
+## Science pack assemblers
+
+* Science pack assembler ratio: 5 automation, 6 logistic, 5 military, 12 chemical, 7 production, 7 utility, 0.5 space. This gives 75 science per minute with assembler 3 without modules for everything.
+* Science pack assembler ratio doubled: 10 automation, 12 logistic, 10 military, 24 chemical, 14 production, 14 utility, 1 space. This gives 150 science per minute with assembler 3 without modules for everything.
+* For reference, it is completely feasible to win the game with as little as 10 science per minute because you need only a few thousand science packs in total. Between 30 and 100 science per minute is a good casual goal.
+
+* 10 automation science assemblers require 1 gear assembler
+* 12 logistic science assemblers require 1 inserter, 0.5 belt, 1.5 gear assemblers
+* 10 military science assemblers require 3 AP bullet, 8 grenade, 1 wall assemblers
+* 24 chemical science assemblers require  0.7 sulfur plants, and 18 advanced circuit, 20 engine assemblers
+* 14 production science assemblers require 5 rail, 3.33 electric furnace, 10 productivity module assemblers
+* 14 utility science assemblers require 13.33 processor, 13.33 flying robot frame, 30 low density structure assemblers
+* 1 space science rocket silo requires 22 processor, 31.5 rocket fuel, 33 low density structure, 2 solar panel, 2 accumulator assemblers.
+
+## Basic item assemblers
+* 2 basic circuit assemblers require 3 copper wire assemblers
+* 1 belt assembler requires 1 gear assembler
+* 1 inserter assembler requires 1 basic circuit and 1 gear assemblers
+* 1 gear assembler at tier 2 requires 10 stone furnaces making iron plates
+* 1 wall assembler at tier 2 requires 24 stone furnaces making stone bricks
+
+## Circuit and module assemblers
+* 2 basic circuit assemblers require 3 copper wire assemblers
+* 6 advanced circuit assemblers require 1 copper wire, 1 basic circuit assemblers, and 1.25 plastic plants
+* 5 processor assemblers require 6 advanced circuit, 5 basic circuit assemblers
+* 1 tier 1 module assembler (any kind) requires 2 advanced circuit and 0.5 basic circuit assemblers
+* 1 tier 2 module assembler (any kind) requires 2 tier 1 module assemblers
+* 1 tier 3 module assembler (any kind) requires 2 tier 2 module assemblers
+* Therefore, 2 tier 3 module assembler (any kind) require 8.4 processor, 31 advanced circuit, 15 basic circuit assemblers, and 6.5 plastic plants
+
+# Transport belt info
 * Basic transport belt carries 15 items per second (total of both lanes) and has 4 maximum underground distance.
 * Fast transport belt carries 30 items per second (total of both lanes) and has 6 maximum underground distance.
 * Express transport belt carries 45 items per second (total of both lanes) and has 8 maximum underground distance.
 * It's common to group belts to form a [Main Bus](https://wiki.factorio.com/Tutorial:Main_bus). 
-* Belts and underground belt entrances/exits can be sideloaded.
-* Splitters can distribute or filter items.
-* Different belt tiers can be woven underground.
+* Tip: Belts and underground belt entrances/exits can be sideloaded.
+* Tip: Splitters can distribute or filter items across belts.
 
-# Material Processing (Furnaces)
-* For iron ore and copper ore, 1 basic transport belt can support 48 stone furnaces both in terms of ore input and plate output.
-* Stone is processed twice as quickly as ores, so 1 basic transport can supply 24 stone furnaces.
-* Steel is processed five times as slowly as ores, so 1 basic transport can supply 9.6 stone furnaces and collect from 240 stone furnaces.
-* 1 furnace making steel is exactly as fast as the same furnace type making the five iron plates needed to make the steel.
-* Fast transport belts have double the throughput as basic belts. 
-* Steel furnaces or electric furnaces have double the speed as stone furnaces.
-* One basic belt carrying coal can refuel 666 stone furnaces.
-* 5 electric mining drills are fast enough for 8 stone furnaces making iron or copper plates, and 4 stone furnaces making stone bricks.
+# Mining and smelting
+* For all ores except for uranium, 1 basic belt can collect from 30 electric mining drills. 
+* For iron ore and copper ore, 1 basic transport belt can support 48 stone furnaces, and similarly another basic transport belt can collect from 48 stone furnaces.
+* Stone is processed twice as fast as ores, so 1 basic transport can supply 24 stone furnaces making stone bricks.
+* Steel is processed five times as slowly as ores, so 1 basic transport can supply 9.6 stone furnaces making steel.
+* 1 stone furnace making steel needs exactly 1 stone furnace making iron plates. Therefore you can directly put an inserter between them.
+* Steel furnaces and electric furnaces have double the speed as stone furnaces.
 
-# Mining
-* 1 basic belt can collect from 30 electric mining drills. 
-* Burner mining drills are twice as slow as electric mining drills.
-* Fast transport belts are twice as fast as regular transport belts.
-
-# Basic Power
+# Power Generators
 ## Steam power
 * 1 boiler supplies 2 steam engines, producing 1.8 megawatts.
-* 1 offshore pump and 18 electric mining drills supply 20 boilers and 40 steam engines, producing 36 megawatts.
+* 1 offshore pump can supply 1200 units of water per second, which is enough for 200 boilers.
+* 1 basic transport belt that is saturated with coal can supply 34 boilers, producing 61.2 megawatts.
+* 1 unit of coal contains 4 megajoules of burner energy.
 * Wood provides half as much energy as coal.
 * Solid fuel provides 3 times as much energy as coal.
 * Rocket fuel provides 25 times as much energy as coal.
 
 ## Solar power
+* Averaging over the day and night cycle on the planet of Nauvis, one solar panel supplies 42 kilowatts on average.
 * If you generate excess solar power during the day, you can fill accumulators, and then the accumulators can discharge during the night.
-* 25 solar panels and 21 accumulators guarantee a constant supply of about 1 megawatt.
-* Averaging over the day and night cycle, one solar panel supplies 42 kilowatts on average.
-* Based on the above numbers and ignoring modules, you can run 5 electric mining drills almost nonstop using 10 solar panels and 8 accumulators.
-* If you fill your mining drills with efficiency 1 modules, then you can run 23 mining drills nonstop using the same 10 solar panels and 8 accumulators.
+* 25 solar panels and 21 accumulators guarantee a constant supply of 1.05 megawatts.
+* Tip: Solar power is great for mines. Based on the above numbers and ignoring modules, you can run 5 electric mining drills almost nonstop using 10 solar panels and 8 accumulators.
+* Tip: If you fill your mining drills with efficiency 1 modules, then you can run 23 mining drills nonstop using 10 solar panels and 8 accumulators.
 
 ## Nuclear power
-* 1 nuclear reactor by itself produces 40 megawatts. It needs 4 heat exchangers and 7 steam turbines, although it is easier to just connect 2 turbines to each exchanger, and thus use 8 turbines in total.
-* 2 nuclear reactors placed wall to wall will activate the neighbor bonus to give 80 megawatts each, and so 160 megawatts in total. This requires 2 offshore pumps, 16 heat exchangers, and 28 steam turbines, although again you can just connect 2 turbines to each exchanger, and thus use 32 turbines in total.
-* 3 nuclear reactors in a row will produce 280 megawatts in total, requiring 3 offshore pumps, 28 heat exchangers, and 49 steam turbines, or 56 steam turbines using the simple design.
-* 4 nuclear reactors in a row will produce 400 megawatts in total, requiring 4 offshore pumps, 40 heat exchangers, and 69 steam turbines, or 80 steam turbines using the simple design.
-* 4 nuclear reactors in a 2 by 2 square will share more walls and maximize the neighbor bonus to yield 480 megawatts in total, requiring 4 offshore pumps, 48 heat exchangers, and 83 steam turbines, or 96 steam turbines using the simple design.
+* 1 nuclear reactor by itself produces 40 megawatts. It needs 4 heat exchangers and 7 steam turbines.
+* Tip: It is easier to just connect 2 turbines to each exchanger without involving any pipes. In that case, 1 nuclear reactor uses 8 turbines.
+* 2 nuclear reactors, placed wall to wall against each other, activate the neighbor bonus and thus give 80 megawatts each, which is 160 megawatts in total. This requires 16 heat exchangers, and 28 steam turbines when using pipes for steam.
+* 3 nuclear reactors in a row will produce 280 megawatts in total, 28 heat exchangers, and 49 steam turbines when using pipes for steam.
+* 4 nuclear reactors in a row will produce 400 megawatts in total, 40 heat exchangers, and 69 steam turbines when using pipes for steam.
+* 4 nuclear reactors in a 2 by 2 square will share more walls and maximize the neighbor bonus to yield 480 megawatts in total, requiring 48 heat exchangers, and 84 steam turbines when using pipes for steam.
 
 # More sections coming later.
 
