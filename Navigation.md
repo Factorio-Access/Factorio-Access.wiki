@@ -1,6 +1,6 @@
 # Wiki Navigation Guide
 
-This page follows up on the Wiki Home Page. Other pages are introduced and listed here in multiple ways to make them more discoverable.
+This page follows up on the [[Wiki Home Page|Home]]. Other pages are listed here in multiple ways to make them more discoverable.
 
 ---
 
@@ -213,6 +213,4 @@ Optimizing, controlling, and planning your factory.
 
 ---
 
-## Can't Find What You're Looking For?
-
-If you are just getting started or if you want to explore the wider information ecosystem, please explore links and lists on the [[Home]].
+[[Home]]
