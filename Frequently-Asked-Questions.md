@@ -149,27 +149,19 @@ Note that most keys already have a function assigned because Factorio has a lot 
 
 ## 4. Gameplay
 
-### 4.1. How do I start a new game?
+### 4.1. How should I choose a map?
 
-After setting up your options in the launcher menus, the game session will start loading, including a musical riff. The gameplay cutscene begins with the sound of explosions from your newly crashed spaceship. When you hear this sound cue, press TAB to exit the cutscene and start the game.
+We recommend newcomers start on [[Compass Valley]] because the map is well balanced and is the same for everyone, making it easy to discuss with other players. For later playthroughs, the map settings offer several tweaks. See the [[Launcher Features]] page for details.
 
-### 4.2. What do I do first?
+### 4.2. Should I play with enemies enabled?
 
-Press H to jump straight into the tutorial. This will guide you through most of the early game.
+Unless you are in peaceful mode, such as when starting in [[Compass Valley]], enemies will attack you if you go near them or if you generate too much pollution. Many players choose to first try the game in peaceful mode or with enemies disabled, but others enjoy the challenge. The tutorial includes some combat information, and the relevant wiki pages cover the details.
 
 ### 4.3. What do I do after the tutorial?
 
 Generally you can follow the tech tree to unlock new systems and then use them to produce new research items, working your way toward building a rocket. The wiki's strategy pages and the [[Navigation]] page can help point you toward further reading.
 
-### 4.4. Should I play with enemies enabled?
-
-Unless you are in peaceful mode, such as when starting in [[Compass Valley]], enemies will attack you if you go near them or if you generate too much pollution. Many players choose to first try the game in peaceful mode or with enemies disabled, but others enjoy the challenge. The tutorial includes some combat information, and the relevant wiki pages cover the details.
-
-### 4.5. Can I find examples of built factories?
-
-Yes. Demo map scenarios can be opened from the launcher's new game menu and include examples of already built factories. Community members also share save files on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
-### 4.6. How does the mod affect achievements?
+### 4.4. How does the mod affect achievements?
 
 Factorio Access being installed makes your sessions count as modded sessions. The game uses the modded achievements set in this case, which is identical to the non-modded set except for the modded status. However, Steam achievements reference only the non-modded set and unfortunately cannot be unlocked by mod users. A few achievements may still trigger on their own. Full achievement support is something we hope to improve over time.
 
