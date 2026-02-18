@@ -39,7 +39,7 @@ Factorio has a decent learning curve where you can come in knowing nothing and d
 
 ### 1.3. Would I like it?
 
-If you enjoy problem solving, building systems, and the satisfaction of watching a well-oiled machine run, Factorio is likely a good match. It can be pretty deep and in some ways open-ended, which makes it a little overwhelming at times, but also highly enjoyable and potentially addictive. There is a free demo available, so you can try a slice of it before purchasing.
+FAQ 1.2 gives the best answer to this. If that challenge set sounds engaging, Factorio is very likely a good match — players who click with it tend to find it highly enjoyable and potentially addictive. The game is very highly acclaimed, but those same challenges do not appeal to everyone, and that is perfectly fine.
 
 ### 1.4. Do I need a powerful computer for it?
 
