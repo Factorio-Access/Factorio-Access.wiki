@@ -26,7 +26,7 @@
 
 [[Contributing]]
 
-**Main Repo**
+### Main Repo
 
 [README](https://github.com/Factorio-Access/FactorioAccess)
 
@@ -34,7 +34,7 @@
 
 [Tutorial Transcript](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/tutorial-transcript.md)
 
-**Docs (Controls)**
+### Docs (Controls)
 
 [Basics](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md)
 
@@ -48,7 +48,7 @@
 
 [Circuit Network](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/circuit-network.md)
 
-**External**
+### External
 
 [Official Factorio Wiki](https://wiki.factorio.com/)
 
@@ -74,7 +74,7 @@
 
 ## Game Features
 
-**Pre-Science**
+### Pre-Science
 - [[Planet Nauvis]]
 - [[Natural Resources]]
 - [[Mining]]
@@ -88,7 +88,7 @@
 - [[Pollution]]
 - [[Enemies]]
 
-**Automation Science**
+### Automation Science
 - [[Labs and Technologies]]
 - [[Assembling Machines]]
 - [[Transport Belt Systems]]
@@ -97,7 +97,7 @@
 - [[Walls and Turrets]]
 - [[Radars and Charting]]
 
-**Logistics Science**
+### Logistics Science
 - [[Cars and Tanks]]
 - [[Trains]]
 - [[Fluid Handling Systems]]
@@ -108,12 +108,12 @@
 - [[Armor Equipment and Guns]]
 - [[Combat Robots]]
 
-**Chemical Science**
+### Chemical Science
 - [[Advanced Oil Processing]]
 - [[Worker Robots Basics]]
 - [[Nuclear Power]]
 
-**Lategame**
+### Lategame
 - [[Logistic Network Systems]]
 - [[Beacons]]
 - [[Spidertrons]]
