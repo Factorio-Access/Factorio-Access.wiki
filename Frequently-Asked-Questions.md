@@ -43,26 +43,35 @@ FAQ 1.2 gives the best answer to this. If that challenge set sounds engaging, Fa
 
 ### 1.4. Do I need a powerful computer for it?
 
-Generally speaking, Factorio is a very optimized game and runs very decently on a medium grade PC, especially with lowered graphics settings. The minimum system requirements are a 64-bit system with 4GB of RAM, a DirectX 10.1 capable GPU with 512MB VRAM, a dual core 3GHz processor, and at least 3GB of disk space.
+Generally speaking, Factorio is a very optimized game and runs very decently on a medium grade PC, especially with lowered graphics settings. Note that large late-game factories can be demanding even on capable hardware.
+
+Minimum system requirements:
+
+- OS: Windows 10, 8, or 7
+- Processor: Dual core 3GHz+
+- RAM: 4 GB
+- Graphics: DirectX 10.1 capable GPU with 512 MB VRAM
+- Storage: 3 GB
+
+Recommended system requirements:
+
+- OS: Windows 11 or 10
+- Processor: Quad core 4GHz+ from 2020 or newer
+- RAM: 16 GB
+- Graphics: DirectX 11 capable GPU with 4 GB VRAM
+- Storage: 10 GB
 
 ### 1.5. Where can I buy it?
 
-Factorio costs $35 and is available from several places:
-
-- [Factorio.com](https://www.factorio.com/) — the official store, DRM-free
-- Steam
-- GOG
-- Humble Bundle
-
-Note that a Steam purchase lets you log in at Factorio.com to also download the DRM-free version.
+Factorio costs $35. All official purchasing options are listed on the [Factorio buy page](https://factorio.com/buy). Note that a Steam purchase also unlocks access to the DRM-free version on Factorio.com.
 
 ### 1.6. When is the next Steam sale for it?
 
-Factorio never goes on sale. The developers have stated this is intentional and permanent.
+Factorio very rarely goes on sale and the developers have stated it will not. This is often reframed as the game always being on sale, especially given the price per hour of playtime.
 
 ### 1.7. Is there a free demo?
 
-Yes, there is a free demo available on Steam. Note that Factorio mods do not work with the demo, including Factorio Access. See FAQ 2.8 for more on that. If you purchase the full game on Steam and change your mind, Steam allows refunds for any reason provided you have played less than two hours in total and apply within two weeks of purchase. Read more on Steam's [refund info page](https://store.steampowered.com/steam_refunds).
+Yes, there is a free demo available on Steam. However, no Factorio mods work with the demo, including Factorio Access. If you purchase the full game and change your mind, Steam allows refunds for any reason provided you have played less than two hours in total and apply within two weeks of purchase. Less than two hours will reveal very little about the game, although you do get a grasp of the kind of game it is. Read more on Steam's [refund info page](https://store.steampowered.com/steam_refunds).
 
 ### 1.8. Which version do I need to buy?
 
@@ -72,11 +81,7 @@ As for platform, Factorio is available on Windows, Linux, and Mac. The mod is be
 
 ### 1.9. Where can I find more info about the game?
 
-- [The official Factorio wiki](https://wiki.factorio.com/) — comprehensive and well maintained
-- [The official Factorio website](https://www.factorio.com/)
-- [The Factorio forums](https://forums.factorio.com/)
-- [The official Factorio Discord server](https://discord.com/invite/factorio)
-- [The Factorio subreddit](https://www.reddit.com/r/factorio/)
+The [Information Sources Overview](Home#information-sources-overview) section of the wiki home page lists and describes all the main resources for both Factorio and Factorio Access, including the official wiki, forums, Discord server, and more.
 
 ---
 
