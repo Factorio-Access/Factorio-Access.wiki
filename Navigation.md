@@ -24,7 +24,7 @@ Wiki pages are more dynamic than docs pages and are open to editing by all GitHu
 
 - [[Launcher Features]] - Details about the launcher features including map setup
 
-- [[Optional Preset Map - Compass Valley]] - Info about the optional map preset that has the same geography and settings for everyone (while normally maps are randomly generated)
+- [[Compass Valley]] - Info about the optional map preset that has the same geography and settings for everyone (while normally maps are randomly generated)
 
 - [[Compatible Other Mods]] - Mods that work well with Factorio Access
 

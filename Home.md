@@ -124,7 +124,7 @@ Pages that may interest you the most are:
 
 - [**FA README**](https://github.com/Factorio-Access/FactorioAccess) - Introductory info to start from
 - [[Launcher Features]] - Details about the launcher features including map setup
-- [[Optional Preset Map ‐ Compass Valley]] - Info about the optional map preset that has the same geography and settings for everyone (while normally maps are randomly generated)
+- [[Compass Valley]] - Info about the optional map preset that has the same geography and settings for everyone (while normally maps are randomly generated)
 - [**Tutorial Transcript**](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/tutorial-transcript.md) - The text for the in-game tutorial, which itself works like a mini in-game wiki
 - [**FA Docs**](https://github.com/Factorio-Access/FactorioAccess/tree/main/docs/features) - Lists of keystrokes with accompanying explanations. Good for quick reference
 
