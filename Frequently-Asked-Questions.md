@@ -135,7 +135,19 @@ Factorio itself supports several languages, but the mod's text is mostly in Engl
 
 See the [FA README](https://github.com/Factorio-Access/FactorioAccess) for step-by-step instructions.
 
-### 3.2. How do I customize keybindings?
+### 3.2. How should I choose a map?
+
+We recommend newcomers start on [[Compass Valley]] because the map is well balanced and is the same for everyone, making it easy to discuss with other players. For later playthroughs, the map settings offer several tweaks. See the [[Launcher Features]] page for details.
+
+### 3.3. Should I play with enemies enabled?
+
+Unless you are in peaceful mode, such as when starting in [[Compass Valley]], enemies will attack you if you go near them or if you generate too much pollution. Many players choose to first try the game in peaceful mode or with enemies disabled, but others enjoy the challenge. The tutorial includes some combat information, and the relevant wiki pages cover the details.
+
+### 3.4. What do I do first when I launch the map?
+
+Once the map has loaded, press CONTROL + T to open the tutorial, which will guide you through most of the early game. If there is an intro cutscene, press TAB to skip it first.
+
+### 3.5. How do I customize keybindings?
 
 Note that the mod changes many default Factorio keybindings during setup so that it works properly. Most of these can still be changed safely.
 
@@ -149,19 +161,11 @@ Note that most keys already have a function assigned because Factorio has a lot 
 
 ## 4. Gameplay
 
-### 4.1. How should I choose a map?
-
-We recommend newcomers start on [[Compass Valley]] because the map is well balanced and is the same for everyone, making it easy to discuss with other players. For later playthroughs, the map settings offer several tweaks. See the [[Launcher Features]] page for details.
-
-### 4.2. Should I play with enemies enabled?
-
-Unless you are in peaceful mode, such as when starting in [[Compass Valley]], enemies will attack you if you go near them or if you generate too much pollution. Many players choose to first try the game in peaceful mode or with enemies disabled, but others enjoy the challenge. The tutorial includes some combat information, and the relevant wiki pages cover the details.
-
-### 4.3. What do I do after the tutorial?
+### 4.1. What do I do after the tutorial?
 
 Generally you can follow the tech tree to unlock new systems and then use them to produce new research items, working your way toward building a rocket. The wiki's strategy pages and the [[Navigation]] page can help point you toward further reading.
 
-### 4.4. How does the mod affect achievements?
+### 4.2. How does the mod affect achievements?
 
 Factorio Access being installed makes your sessions count as modded sessions. The game uses the modded achievements set in this case, which is identical to the non-modded set except for the modded status. However, Steam achievements reference only the non-modded set and unfortunately cannot be unlocked by mod users. A few achievements may still trigger on their own. Full achievement support is something we hope to improve over time.
 
@@ -183,7 +187,7 @@ A crash can be identified by all sound cutting out. When this happens, your scre
 - [The FA Discord server](https://discord.gg/CC4QA6KtzP) — for questions, discussion, and community support
 - The [[Navigation]] page — for finding specific wiki pages
 
-### 5.4. How can I contribute to the prpject?
+### 5.4. How can I contribute to the project?
 
 See the [[Contributing]] page and feel free to get in touch on Discord.
 
