@@ -181,19 +181,12 @@ A crash can be identified by all sound cutting out. When this happens, your scre
 
 - This wiki — written by the mod team specifically for mod players
 - [The FA Discord server](https://discord.gg/CC4QA6KtzP) — for questions, discussion, and community support
-- [FA GitHub Issues](https://github.com/Factorio-Access/FactorioAccess/issues) — for bug tracking and feature discussion
 - The [[Navigation]] page — for finding specific wiki pages
 
-### 5.4. How can I contribute?
+### 5.4. How can I contribute to the prpject?
 
-There are several ways to help:
-
-1. **Playtesting and feedback** — always welcome, especially feature discussions and bug reports
-2. **Helping other players** — experienced players answering questions on the Discord server is a big help
-3. **Wiki contributions** — suggestions and edits to wiki pages are welcome
-4. **Translation** — as we add localization support, we will be looking for volunteer translators
-5. **Coding** — contributions to the mod code are welcome, especially from those experienced with Lua. See the [[Contributing]] page and feel free to get in touch on Discord.
+See the [[Contributing]] page and feel free to get in touch on Discord.
 
 ### 5.5. What is planned for future versions?
 
-See the [planned features page](https://github.com/Factorio-Access/FactorioAccess/wiki/Planned-Features/) and follow announcements on the [Discord server](https://discord.gg/CC4QA6KtzP).
+Follow announcements on the [Discord server](https://discord.gg/CC4QA6KtzP). Generally speaking, our main aim for 2026 is adding support for Space Age features.
