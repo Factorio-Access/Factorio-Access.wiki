@@ -8,7 +8,7 @@ This wiki provides supplementary information for playing Factorio with the Facto
 
 ## Getting Started
 
-If you are new here, reading through the rest of this home page first is recommended to get your bearings.
+If you are new here, reading through the rest of this home page first is recommended as the introduction.
 
 ### Just Exploring or Considering to Play Factorio Access?
 
@@ -16,6 +16,7 @@ Then you are at the right place!
 
 Pages that may interest you the most are:
 
+- This home page, introducing the mod, the game, and all available information sources.
 - [[Frequently Asked Questions]] - Frequently Asked Questions
 - [[Factorio Access Features]] - Briefly introduces mod features from scratch
 - [[Navigation]] - Pages are listed and introduced here in multiple ways to make them more discoverable
