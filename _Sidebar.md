@@ -4,8 +4,6 @@
 
 [[Navigation]]
 
-[[Getting Started]]
-
 ---
 
 ## General Reference
