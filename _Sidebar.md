@@ -10,7 +10,7 @@
 
 ## General Reference
 
-[[FAQ]]
+[[Frequently Asked Questions]]
 
 [[Factorio Access Features]]
 
