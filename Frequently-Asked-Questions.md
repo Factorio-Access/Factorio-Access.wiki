@@ -97,18 +97,7 @@ Yes. The mod is and always will be free.
 
 ### 2.3. How much of the game is accessible?
 
-The accessibility coverage of this mod is very extensive:
-
-- All core features of the base game are covered.
-- All advanced features of the base game such as circuit networks are covered.
-- Several other Factorio mods, especially ones that do not add custom mechanics, are automatically covered because of using the same framework.
-
-Meanwhile, there is still room to cover further:
-
-- Multiplayer gameplay is technically covered but it is a very laggy experience due to structural reasons that we cannot mod away. Your experience may vary.
-- Some features of the Factorio Space Age expansion are not covered and we do not officially support it yet.
-- Some side features such as Steam achievements are only partially covered.
-- Several other Factorio mods that have custom mechanics requiring their own accessibility features are not yet covered.
+The accessibility coverage of this mod is very extensive. The latest situation is tracked on the [Accessibility Coverage](Home#accessibility-coverage) section of the wiki home page.
 
 ### 2.4. How does the game feel different when you play with the mod?
 
@@ -116,29 +105,25 @@ The mod follows a philosophy of preserving the vanilla experience as much as pos
 
 ### 2.5. What are the main challenges sightless players describe?
 
-Because the game is focused on building machines across the world according to specific rules, players have noted that it requires keeping mental notes or using other techniques to remember what you have built where. There are helpful tools like fast travel points that assist with this. Some patience may also be needed with bugs or underdeveloped features, though we have been steadily improving things thanks to feedback and continuous effort. Another aspect of the game, a universal one, is that it is pretty deep and in some ways open-ended. This makes it a little overwhelming at times, but also highly enjoyable and potentially addictive.
+All of the challenges identified in FAQ 1.2 apply here, but they land differently when you are playing without vision. Notably, spatial thinking and scale creep become more demanding because keeping mental maps of your factory or using map markers thoroughly is much more important than it might be for a sighted player. Similarly, planning in advance matters even more — without it, you are in for a lot of bottleneck hunting, which is significantly harder to do when you cannot visually scan your factory at a glance.
 
-### 2.6. Can sighted players use it too?
+### 2.6. Can sighted players use the mod too?
 
-Yes. For sighted players who prefer the vanilla experience, the mod includes Vanilla Mode, toggled using CONTROL + ALT + V by default. This mode is almost the same as the vanilla experience. The main differences are that many keyboard shortcuts are reserved for mod functions, and rotating items in hand uses SHIFT + R instead of R. If you open an unknown menu by accident, close it by pressing E. Vanilla Mode also makes it easier for players with different levels of vision to play together in multiplayer.
+Yes. Sighted players can play with the mod. This is important for multiplayer games where the same mod set is required for every player. Sighted players may be thrown off by how much the mod remaps controls. To make the mod disrupt less, Vanilla Mode exists. Read more about it on the [FA README](https://github.com/Factorio-Access/FactorioAccess).
 
-### 2.7. Do I need a screen reader?
-
-The mod launcher is able to call the native Windows text-to-speech, but a screen reader is necessary for some of the in-game menus. We have tested with and recommend NVDA by NV Access, which is free to download.
-
-### 2.8. Does the mod work on the free demo?
+### 2.7. Does the mod work on the free demo?
 
 No. No Factorio mods work with the free demo, including Factorio Access. See FAQ 1.7 for information about the Steam refund policy as an alternative way to try the game.
 
-### 2.9. Can I play multiplayer?
+### 2.8. Can I play multiplayer?
 
 Multiplayer is technically supported, but it is a very laggy experience due to structural reasons that we cannot mod away. All players need to have the same mods installed, including Factorio Access. Connecting via LAN is well supported. Connecting via the internet is possible but more difficult to set up unless everyone uses Steam. Vanilla Mode makes it easier for players with different levels of vision to play together. Your experience may vary, and multiplayer documentation is coming soon.
 
-### 2.10. Can I combine this mod with other Factorio mods?
+### 2.9. Can I combine this mod with other Factorio mods?
 
 In general, using other mods alongside Factorio Access requires them to be both compatible with our mod's code and accessible for players. Some mods are found to be compatible and accessible with little or no extra effort. We maintain a list of these on the [[Compatible Mods]] page. For most other mods, we prefer to work on supporting them after we have finished covering the main game.
 
-### 2.11. Can I play the mod in different languages?
+### 2.10. Can I play the mod in different languages?
 
 Factorio itself supports several languages, but the mod's text is mostly hardcoded in English. We are working on adding localization support and will ask for help from volunteer translators as that work progresses.
 
