@@ -101,71 +101,6 @@ When positioned at an enemy:
 - Focuses on threats systematically
 - **Warning:** Can still die if overwhelmed or poorly equipped
 
-## Practical Use Cases
-
-### Large-Scale Mining
-
-Instead of manually mining an entire ore patch:
-1. Position cursor at center of patch
-2. Activate Kruise Kontrol
-3. Character mines autonomously
-4. Cancel when desired yield collected
-
-### Tree Clearing
-
-Clearing forests for factory expansion:
-1. Select a tree in the forest
-2. Activate Kruise Kontrol
-3. Character clears trees in area
-4. Monitor progress and cancel when sufficient space cleared
-
-### Blueprint Construction
-
-Placing large blueprints becomes manageable:
-1. Place blueprint ghosts
-2. Fill inventory with required items
-3. Select a ghost with cursor
-4. Activate Kruise Kontrol
-5. Character builds the entire blueprint automatically
-
-**Advanced:** Set up supply belts nearby—Kruise Kontrol may collect items from them to continue building.
-
-### Factory Renovation
-
-Removing old factory sections:
-1. Mark buildings for deconstruction
-2. Select a marked building
-3. Activate Kruise Kontrol
-4. Character dismantles entire marked area
-
-### Enemy Base Clearing
-
-Attacking enemy bases with less micromanagement:
-1. Equip appropriate weapons and armor
-2. Deploy supporting defenses (gun turrets)
-3. Select an enemy
-4. Activate Kruise Kontrol
-5. Character engages enemies autonomously
-6. **Stay alert:** Be ready to cancel and retreat if overwhelmed
-
-## Integration with Other Features
-
-**Scanner + Kruise Kontrol:**
-- Scan for distant ore patch
-- Select it from scanner list
-- Activate Kruise Kontrol
-- Character walks there and begins mining
-
-**Travel Points + Kruise Kontrol:**
-- Teleport near construction site
-- Activate Kruise Kontrol on blueprint ghost
-- Character builds while you monitor or multitask
-
-**Combat + Kruise Kontrol:**
-- Combine with defender capsules for additional firepower
-- Place gun turrets first for fallback positions
-- Use vehicles for added protection
-
 ## Limitations and Considerations
 
 **Inventory management:** Kruise Kontrol stops if inventory fills during resource collection. Periodically clear inventory or use logistic networks for automatic storage.
@@ -201,13 +136,6 @@ The version integrated into Factorio Access includes:
 - **Compatibility** with other Factorio Access systems
 
 These modifications ensure Kruise Kontrol works seamlessly within the accessibility framework.
-
-## Related Pages
-
-- [[The Cursor System]] - Selecting targets for Kruise Kontrol
-- [[Scanner Tool]] - Finding distant targets
-- [[Travel Points]] - Combining teleportation with automation
-- [[Worker-Robots-Basics]] - Alternative automation approach
 
 ---
 
