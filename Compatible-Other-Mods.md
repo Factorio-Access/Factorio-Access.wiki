@@ -6,7 +6,7 @@ Most mods can be found on the official mod portal, [linked here](https://mods.fa
 
 ## Table of Contents
 
-- [List of Fully Compatible Mods](#list-of-fully-compatible-mods)
+- [Fully Compatible Mods](#fully-compatible-mods)
   - [AAI Containers & Warehouses](#aai-containers--warehouses)
   - [AAI Loaders](#aai-loaders)
   - [Basic Seablock](#basic-seablock)
@@ -20,7 +20,7 @@ Most mods can be found on the official mod portal, [linked here](https://mods.fa
 
 ---
 
-## List of Fully Compatible Mods
+## Fully Compatible Mods
 
 **Last Updated May 20th, 2024**
 
