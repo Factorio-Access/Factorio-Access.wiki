@@ -1,18 +1,18 @@
 # Contributing to Factorio Access
 
-Factorio Access is a volunteer-driven project and welcomes contributions. The Discord server is the best place to introduce yourself and coordinate on contributions: [Discord server](https://discord.gg/CC4QA6KtzP). This page lists the many ways you can help.
+Factorio Access is a volunteer-driven project and welcomes contributions. The Discord server is the best place to introduce yourself and coordinate on contributions: [Discord server](https://discord.gg/CC4QA6KtzP). This page has guidelines on the many ways you can help.
 
-## Non-Code Contributions
+## How you can contribute
 
-These options are open to everyone and require no technical background.
+You can contribute to Factorio Access in the following ways:
 
-- **Playtesting and feedback:** Testing the mod and sharing your experience is valuable, especially bug reports and design discussions.
-- **Accessibility and UX expertise:** If you have a professional or academic background in accessibility or user experience, a structured review of the mod's design and related feature decisions is genuinely valuable.
-- **Helping other players:** Experienced players helping newcomers with questions on Discord is a meaningful contribution to the community.
-- **Wiki contributions:** Wiki pages can be edited by any GitHub user who is logged in. If you spot something outdated or missing, feel free to improve it. For larger contributions, please review the wiki's philosophy on the [[Home]] page and get in touch.
-- **Compatible mod assessment:** Reviewing and testing other Factorio mods for compatibility with Factorio Access and reporting your findings helps grow the [[Compatible Other Mods]] list for all to enjoy. See the section below for more about this.
-- **Word of mouth:** If you know someone personally who might benefit from or enjoy this project, telling them about it is a simple and appreciated contribution.
-- **Translation support:** We are interested in getting help with translations but the mod is not quite there yet. This is further discussed in the section below about Translations.
+1. **Playtesting and feedback:** Testing the mod and sharing your experience is valuable, especially bug reports and design discussions.
+2. **Accessibility and UX expertise:** If you have a professional or academic background in accessibility or user experience, a structured review of the mod's design and related feature decisions is genuinely valuable.
+3. **Helping other players:** Experienced players helping newcomers with questions on Discord is a meaningful contribution to the community.
+4. **Wiki contributions:** Wiki pages can be edited by any GitHub user who is logged in. If you spot something outdated or missing, feel free to improve it. For larger contributions, please review the wiki's philosophy on the [[Home]] page and get in touch.
+5. **Compatible mod assessment:** Reviewing and testing other Factorio mods for compatibility with Factorio Access and reporting your findings helps grow the [[Compatible Other Mods]] list for all to enjoy. See the section below for more about this.
+6. **Code contributions:**
+7. **Translation support:** We are interested in getting help with translations but we need contributors who will be committed to it for the long term. This is further discussed in the section below about Translations.
 
 ## Reviewing Other Mods for Compatibility
 
@@ -50,7 +50,7 @@ The following are areas where contributions are actively sought. This list refle
 - **Mod compatibility.** Every mod is its own case, but more mods can be made more compatible. If a mod has custom logic, it may need custom accessibility logic. What is needed where becomes clearer as more people test more mods.
 - **Visualization features.** Visualization is valuable for partially sighted players and for sighted audiences watching blind players stream. However, visualization code must be non-invasive and self-contained (or at least easy to disable) because maintainers are not always sighted and cannot be relied upon to catch regressions in visual features.
 
-If any of these align with your interests and skills, we would like to hear from you. If you have an idea not on this list, please read the important notes below and get in touch before you start coding.
+If any of these align with your interests and skills, we would like to hear from you. If you would like to help with other items on our GitHub Issues list or if you have other ideas, please get in touch BEFORE you start coding. All code contributors should consider the important notes below.
 
 ### Important Notes
 
