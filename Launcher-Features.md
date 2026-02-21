@@ -47,6 +47,7 @@ enable-new-mods=true
 ```
 
 </details>
+
 Note: With the recent addition of the ability to toggle mods on or off from the launcher, this setting be set to false in future updates, making things easier for players with lots of mods installed.
 
 #### [interface]
@@ -72,6 +73,7 @@ enable-recipe-notifications=false
 ```
 
 </details>
+
 #### [controls]
 
 <details>
@@ -149,6 +151,7 @@ build-ghost-alternative=SHIFT + LEFTBRACKET
 ```
 
 </details>
+
 #### [sound]
 
 <details>
@@ -167,6 +170,7 @@ zoom-volume-coefficient=0.0000
 ```
 
 </details>
+
 #### [graphics]
 
 <details>
@@ -288,4 +292,3 @@ Factorio Access GitHub releases come with some other mods included for supportin
 
 The launcher has a menu where you can examine which mods are currently installed and toggle them on or off.
 
-## [Return to Homepage](https://github.com/Factorio-Access/Factorio-Access/wiki)
