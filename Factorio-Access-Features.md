@@ -6,6 +6,8 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 
 This page has an overview of the features of the Factorio Access Mod.
 
+[ToC]
+
 # Core Philosophy
 The overall intent of Factorio Access is preserving the original experience as much as possible, while making changes and adding extra audio features where appropriate for the audio game experience without changing the game balance.
 
@@ -43,6 +45,8 @@ The mod has its own in-game tutorial system, which gradually introduces the game
 ## Extra item info
 The mod includes extended written descriptions for nearly all in-game items and entities. The feature is meant to provide the kind of information that is normally obtained through visual observation of the item and its behavior. By default you can check this info by pressing "y".
 
+Example: Info for a boiler unit: `3x2, Consumes burner fuels to boil water. Accepts water at either of the pipe interfaces that are located at its back corners and are facing its shorter sides. Excess water passes through it. When it has fuel, it audibly produces steam into a pipe interface amid its front side, fast enough for running two steam engines.`
+
 ## Vanilla Mode
 This mode exists for sighted players who want to use the mod to play multiplayer with friends, but also want to keep more of the Vanilla Factorio experience. Several mod features are disabled, such as the narrator and the mod cursor. Accordingly, you can use the mouse easily.
 
@@ -55,31 +59,47 @@ Kruise Kontrol is originally [a mod by Factorio developer Klonan](https://mods.f
 The coordinate grid in Factorio is usually not explained to the player, and vanilla players typically use the map tool instead. Factorio Access uses the coordinate system extensively, for purposes like giving the absolute or relative positions of objects. The origin point of the coordinate grid is the spot where you first land on the planet.
 
 ## The scanner tool
-The scanner tool is a unique device that scans entities around the player and keeps entries of them in a navigable audio list. The scanner list can be sorted by entity category and it normally lists entities according to their distance from the player character. 
+The scanner tool is a unique device that scans entities around the player and keeps entries of them in a navigable audio list. The scanner list (by default) sorts entities by their distance from the player character. The list can also be filtered to include only entities from a specific category, e.g. resource patches. 
 
-The scanner feature is an alternative to viewing surrounding areas by zooming out or using the visual map. Note that selecting an entity with the scanner does not center the camera view onto it but instead the entity is visually highlighted and the virtual cursor is moved over to it.
+The scanner uses an extensive caching system such that you do not need to run it repeatedly. It also does not run out of battery.
+
+The scanner tool is meant as an alternative to viewing surrounding areas by zooming out in the map or using the abstract world map. Similarly, the scanner can cover about as much area as has been charted in the abstract world map. 
+
+Note that selecting an entity with the scanner does not center the camera view onto it but instead the entity is visually highlighted and the mod cursor is moved over to it, even if off-screen.
 
 ## Access radars
-Scanning distant chunks with the scanner requires them to be charted. This can be achieved by going out to them to extend the map or by using radars. We have added a stronger radar known as the "access radar" that actively reveals less of the nearby areas but is much faster at charting distant areas and has a larger charting radius.
+Scanning distant map chunks with the scanner requires them to be charted. This can be achieved by physically venturing out to them to extend the map, or by using radar towers. Factorio has a default radar tower already but the mod adds a second, stronger radar known as the "access radar". It actively reveals less of the nearby areas but is much faster at charting distant areas and has a larger charting radius.
 
 ## Player bump and stuck alerts
-The mod gives sound cues when a running player is laterally shifted due to bumping into a small object. This lets you know that your alignment has changed. A separate sound cue plays if the character is trying to run into the side of a large object but is not moving forward.
+To assist with navigating the character across the terrain, the mod generates some sound hints.
 
-## Object collisions
-The mod removes collisions between players and the following objects: small/medium electric poles, inserters, and pipes. Most of these structures have tiny collision boxes already but you use a lot of them and so being able to walk through them makes factory navigation much smoother. The most significant change here is for pipes, which form long continuous collision boxes. In vanilla, you have to keep maneuvering around them. This is a specific challenge that is not universally appreciated and some overhaul mods remove it. We chose to remove it too because it makes it much easier to reason with pipes.
+For example, when a running player is laterally shifted due to bumping into an object, a tripping sound is played. This lets you know that your alignment has changed. If a similar shift occurs when running across a cliff edge, then a sliding gravel sound is played.
+
+In addition to bumping sounds, there is the stuck warning. If a running player is running against a large object without moving forward, an alert beep begins playing.
+
+## Walking through electric poles and inserters
+The mod removes collisions between players and certain smaller objects such as small/medium electric poles and inserters. These structures already have tiny collision boxes but you use a lot of them and normally when you run near them you get a lot of tripping sounds. Being able to walk through them makes factory navigation much smoother. Note that other entities like vehicles can still crash into these objects.
+
+## Walking over pipes
+The mod lets players walk over pipes on the ground. Pipes normally form long and snaky walls that are annoying to navigate around. This is a specific challenge that gets in the way of building pipe systems. The challenge is often not appreciated and some overhaul mods remove player and pipe collisions so that you can focus on weaving pipes. Factorio Access does the same.
 
 ## Universal belt immunity
-This feature make players not get moved by transport belts by default, instead of achieving this using special in game equipment. This change is needed because the mod relies on the player location being constant for some of its features. Also, this feature prevents the unnecessary confusion related to being moved by a belt that you did not notice.
+In vanilla Factorio, standing on top of a transport belt make the character get moved by it. While there is utility to this, it can get annoying pretty fast. There is an in-game item known as belt-immunity equipment that lets you stand still on top of belts instead. The mod has the effect of this equipment universally applied.
+
+This change is needed because the mod relies on the character's location being constant for some of its features. Also, the feature prevents the unnecessary confusion related to being moved by a belt that you did not notice.
 
 ## Autonomous walking or driving
-This is a Kruise Kontrol feature that lets you point to a map location and let the character walk or drive to it. While moving, the KK character will sometimes clear trees and other expendable obstacles in their path.
+One of the core features of Kruise Kontrol is autonomous walking or driving to a map location of your choice. KK applies some basic path-finding logic such that you go around large obstacles. Meanwhile, the feature also lets you navigate through certain obstacles: For example, trees and rocks that get in the way are often just mined and player-made walls can be temporarily picked up, passed through, and dropped back. If a location is not reachable due to obstacles like water bodies, the navigation stops.
+
 
 ## Teleportation
-The player is able to teleport to the cursor's location, which might be a couple tiles away, or far away off screen. Teleportation includes a sound effect and a basic animation of jumping through portals in the ground. It is an optional feature, except when used to move the player out of the way when placing down a large building.
+As an optional navigation feature, the player is able to teleport to the cursor's location, which might be a couple tiles away, or far away off screen. Teleportation includes a sound effect and a basic animation of jumping through portals in the ground.
 
-Teleportation was added primarily as a tool for bypassing complex navigation challenges. We recognize that it can be exploited to outrun enemies or reach unreachable areas. Nowadays Kruise Kontrol is the preferred alternative tool for this purpose.
+Teleportation was added primarily as a tool for bypassing complex navigation challenges. We recognize that it can be exploited to outrun enemies or reach unreachable areas. Nowadays Kruise Kontrol is the preferred alternative tool for this purpose but we still keep teleporting as an option for players who prefer to abstract away this particular challenge.
 
-## List of travel points
+Note that automatic teleporting happens in this one special case: If you are placing down a large building and the player character is standing in the way, they are teleported a few tiles to the side to get out of the way. 
+
+## Travel points
 The mod has a unique menu where any number of points on the map can be saved as travel points. You can add a name and a description to each point. This feature is an alternative to using map pins and various kinds of sign posts. By quickly navigating the travel points list, you can easily tell KK to walk the character to a travel point or you can teleport to it.
 
 # 3. Cursor features, including building and mining
