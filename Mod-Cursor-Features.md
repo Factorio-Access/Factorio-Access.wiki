@@ -6,8 +6,6 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 
 # Mod Cursor Features
 
-## Overview
-
 The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews. It gets visualized with a small square that is drawn at ground level.
 
 The cursor represents the player's attention on the physical map. Accordingly, when you select an object from a menu list, the cursor moves over to it on the map. Similarly, an item held in hand is held at the cursor, just like with the graphical mouse pointer.
@@ -21,7 +19,8 @@ You can query the cursor's current coordinates by pressing `K`. The world uses a
 ## Cursor Mode
 
 Cursor Mode allows you to move the cursor independently without moving your character. This is essential for:
-- Exploring how buildings are positioned without moving between them
+
+- Exploring how buildings are positioned without walking between them
 - Precisely placing machines
 - Interacting with entities you cannot directly reach due to obstacles
 - Area scanning with enlarged cursors
@@ -29,8 +28,9 @@ Cursor Mode allows you to move the cursor independently without moving your char
 **Toggle Cursor Mode:** Press `I`
 
 **Movement in Cursor Mode:**
+
 - Use `W A S D` or `ARROW KEYS` to move the cursor
-- Cursor moves in single-tile steps across the grid
+- Cursor moves in single-tile steps across the grid (or n-tile steps for larger cursors of size n)
 - Character remains stationary
 
 **Exit Cursor Mode:** Press `I` again or start moving your character
