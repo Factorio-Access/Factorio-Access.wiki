@@ -1,35 +1,37 @@
 # Contributing to Factorio Access
 
-Factorio Access is a volunteer-driven project and welcomes contributions. Discord is the best place to introduce yourself or ask questions: [Discord server](https://discord.gg/CC4QA6KtzP).
+Factorio Access is a volunteer-driven project and welcomes contributions. The Discord server is the best place to introduce yourself and coordinate on contributions: [Discord server](https://discord.gg/CC4QA6KtzP).
 
 ## Non-Code Contributions
 
-These are open to everyone and require no technical background.
+These options are open to everyone and require no technical background.
 
-- **Playtesting and feedback:** Testing the mod and sharing your experience is valuable, especially bug reports and feature discussions.
+- **Playtesting and feedback:** Testing the mod and sharing your experience is valuable, especially bug reports and design discussions.
+- **Accessibility and UX expertise:** If you have a professional or academic background in accessibility or user experience, a structured review of the mod's design and related feature decisions is genuinely valuable. Please do get in touch!
 - **Helping other players:** Experienced players helping newcomers with questions on Discord is a meaningful contribution to the community.
-- **Wiki contributions:** Wiki pages can be edited by any GitHub user who is logged in. If you spot something outdated or missing, feel free to improve it.
-- **Compatible mod assessment:** Reviewing and testing other Factorio mods for compatibility with Factorio Access and reporting your findings helps grow the [[Compatible Other Mods]] list. See the section below for more about this.
-- **Accessibility and UX expertise:** If you have a professional or academic background in accessibility or user experience, a structured review of the mod's design and feature decisions is genuinely valuable. Get in touch on Discord.
+- **Wiki contributions:** Wiki pages can be edited by any GitHub user who is logged in. If you spot something outdated or missing, feel free to improve it. For larger contributions, please review the wiki home page about its philosophy and get in touch.
+- **Compatible mod assessment:** Reviewing and testing other Factorio mods for compatibility with Factorio Access and reporting your findings helps grow the [[Compatible Other Mods]] list for all to enjoy. See the section below for more about this.
 - **Word of mouth:** If you know someone personally who might benefit from or enjoy this project, telling them about it is a simple and appreciated contribution.
 
 ## Reviewing Other Mods for Compatibility
 
-Assessing a mod for compatibility is a three-stage process. You do not need to complete all three stages — even a first-stage assessment is useful feedback.
+Assessing a mod for compatibility is a three-stage process. You do not need to complete all three stages — even a first-stage assessment is useful feedback. Please report your findings to the `#other-mods` channel on the Discord server so that we can extend the compatible mods list together.
 
 **1. Mod portal assessment**
 
 Before downloading anything, the mod's portal page gives a useful first impression. Things to look for:
 
-- Does the mod add a large number of features that would likely use non-standard interfaces or custom entities rather than standard Factorio classes? More of these means more potential compatibility work.
-- Does it introduce a new front-end or replace existing menus with custom ones? These are harder to make accessible.
+- Does the mod change a lot of things about the game? This would make it likely (but not certain) to need a lot of work to make compatible.
+- Does it introduce a new front-end or replace existing menus with custom ones? This makes it very likely that custom accessibility work will be needed, although it might not be a lot.
 - Does it have several required dependencies? Each dependency is its own compatibility question and together they raise the overall complexity.
 
-A mod that scores well here — few custom interfaces, no front-end replacement, minimal dependencies — is a good candidate to test further.
+A mod that scores well here — few custom interfaces, no front-end replacement, minimal dependencies — is a good candidate to examine further.
 
-**2. Code review**
+**2. Brief code review**
 
-If the mod's source is available, a quick look at the file structure tells you a lot. A mod with no `control.lua` has no custom runtime logic, which is a strong sign that it will work with Factorio Access without any changes. If there is a `control.lua`, skim it to get a sense of how much it does and whether it touches things like GUIs or player interactions.
+If the mod's source code is available, a quick look at the file structure tells you a lot. A mod with no `control.lua` has no custom runtime logic, which is a strong sign that it will work with Factorio Access without any changes. If there is a `control.lua`, skim it to get a sense of how much it does and whether it touches things like GUIs or player interactions.
+
+For more information about the moving parts of Factorio mods, examine the [Data Lifecycle page](https://lua-api.factorio.com/latest/auxiliary/data-lifecycle.html) in the official API docs.
 
 **3. In-game playtesting**
 
@@ -45,14 +47,16 @@ The following are areas where contributions are actively sought. This list refle
 
 - **Space Age expansion support.** We have partial coverage but cannot officially support Space Age until all key features across all planets are substantially covered. Some features are waiting on API solutions; others need dedicated design and polish work.
 - **Mod compatibility.** Every mod is its own case, but more mods can be made more compatible. If a mod has custom logic, it may need custom accessibility logic. What is needed where becomes clearer as more people test more mods.
-- **Visualization features.** Visualization is valuable for partially sighted players and for sighted audiences watching blind players stream. Visualization code must be non-invasive and self-contained — maintainers are not always sighted and cannot be relied upon to catch regressions in visual features.
+- **Visualization features.** Visualization is valuable for partially sighted players and for sighted audiences watching blind players stream. However, visualization code must be non-invasive and self-contained (or at least easy to disable) because maintainers are not always sighted and cannot be relied upon to catch regressions in visual features.
 
-If any of these align with your interests and skills, we would like to hear from you. If you have an idea not on this list, get in touch before you start coding.
+If any of these align with your interests and skills, we would like to hear from you. If you have an idea not on this list, please read the important notes below and get in touch before you start coding.
+
+### Important Notes
 
 A few things worth knowing before diving in:
 
 - **AI-assisted development is welcome.** The project itself is largely maintained with Claude Code, and contributors using AI tools are encouraged to do the same. That said, AI tends to be agreeable rather than critical — it is important to apply your own judgment and not take generated output at face value, especially on design questions.
-- **Outside of the areas above, the likely answer to new features is no.** The mod is large, mature, and stable. Every addition needs to be taught, maintained, and can have wide consequences. The question is not just whether something works but whether it is the right thing to add, the best solution available, and something the team is willing to own long-term. Discussion before coding is strongly encouraged.
+- **Outside of the areas above, the likely answer to new features is "no".** The mod is large, mature, and stable. Every addition needs to be taught, maintained, and can have wide consequences. The question is not just whether something works but whether it is the right thing to add, the best solution available, and something the team is willing to own long-term. Discussion before coding is strongly encouraged.
 - **Getting alignment early saves everyone time.** The `#coding-and-contributing` channel on Discord is the right place for that conversation. You do not need a finished implementation to start it.
 
 The full contributing guidelines, including setup instructions, code standards, and a detailed framework for proposing new features, are on the main repository:
