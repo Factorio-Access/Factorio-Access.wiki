@@ -1,142 +1,47 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 # Kruise Kontrol
 
-## About Kruise Kontrol
+Kruise Kontrol (spelled with two Ks) is a mod originally by Factorio developer Klonan, forked and integrated into Factorio Access as a dependency. It lets your character act autonomously — walking somewhere, collecting resources, building from ghosts, fighting enemies — based on what the cursor is targeting when you activate it.
 
-Kruise Kontrol (note the spelling with two "K"s) is a mod originally created by Factorio developer Klonan. It allows you to instruct your character to perform actions automatically—walking to locations, mining resources, building from blueprints, deconstructing areas, and even engaging in combat. A customized version has been integrated into Factorio Access as a dependency, with bug fixes and interface improvements for accessibility.
+The key to understanding Kruise Kontrol is that **the action is determined by the target, not a mode you select**. Point the cursor at empty ground and activate, and your character walks there. Point it at a ghost and activate, and your character builds. The same key covers all these cases.
 
-## How Kruise Kontrol Works
+**Activate:** `CTRL + ALT + RIGHT BRACKET`
+**Cancel:** `ENTER`
 
-Kruise Kontrol operates on a simple principle: **select a target location, activate Kruise Kontrol, and your character autonomously performs the appropriate action for what's at that location.**
+## Actions
 
-The action taken depends on the target:
+What happens depends on what the cursor is pointing at:
 
-**Empty tile:** Character walks or drives to that location
+- **Empty tile** — your character walks or drives to that location
+- **Resource, rock, or tree** — your character walks there and mines everything of that type in the area
+- **Building ghost** — your character walks there and builds all ghosts in the area, crafting items as needed and gathering materials from nearby belts if required
+- **Building marked for deconstruction or upgrade** — your character mines all marked entities in the area, or performs the upgrades
+- **Entity that takes fuel** — your character refuels it
+- **Enemy unit or structure** — your character engages using equipped weapons
 
-**Rock, ore patch, or tree:** Character walks there and begins collecting the resource
+Kruise Kontrol continues until there is nothing left to act on nearby — all the ghosts are built, the enemies defeated, or the ore exhausted — or until you press `ENTER` to cancel.
 
-**Building ghost:** Character walks there and builds ghosts in the area using inventory items (may craft needed items or gather materials from nearby belts)
+While working, Kruise Kontrol periodically reports its current status so you have context about what your character is doing.
 
-**Building marked for deconstruction:** Character walks there and mines all marked buildings in the area
+## Walking and Obstacles
 
-**Enemy unit or structure:** Character walks there and engages enemies using equipped weapons
+While walking to a target, Kruise Kontrol clears obstacles automatically. Trees, rocks, and similar mineable things in the path are removed as your character moves through them. Walls without gates are mined to pass through, then replaced afterward.
 
-## Activating Kruise Kontrol
+## Queuing
 
-See [basics.md](../FactorioAccess/docs/features/basics.md) for Kruise Kontrol controls.
+Activating Kruise Kontrol on a second target while it is still working queues the new action — your character finishes the first task, then moves to the second. For simpler behavior, cancel the current action with `ENTER` before triggering a new one.
 
-**Basic workflow:**
-1. Select target location with cursor (or scanner, or any other method)
-2. Activate Kruise Kontrol
-3. Character begins autonomous action
-4. Kruise Kontrol reports status periodically
-5. Cancel when desired or wait until task completes
+## Vehicles
 
-## Canceling Kruise Kontrol
+Kruise Kontrol works in vehicles and can drive to a destination. Note that Kruise Kontrol cannot be triggered while a blueprint or blueprint book is held in your hand; deconstruction planners are not affected.
 
-See [basics.md](../FactorioAccess/docs/features/basics.md) for cancel controls.
+## Factorio Access Modifications
 
-Kruise Kontrol continues until it runs out of things to do or you manually cancel. You should cancel if:
-- The task is complete
-- You need to regain manual control
-- An emergency arises
-- You want to queue a different action
+The version integrated into Factorio Access includes bug fixes by EliteHunter and interface modifications by AHicks that allow the mod to integrate smoothly with the accessibility framework.
 
-## Queuing Actions
+## Related Pages
 
-You can activate Kruise Kontrol on multiple locations in sequence, and it will perform the actions one after another. However, for simpler behavior, many players prefer to manually cancel the current action before instructing a new one.
-
-**Example queuing workflow:**
-1. Activate Kruise Kontrol at iron ore patch (character begins mining)
-2. While mining continues, activate Kruise Kontrol at copper ore patch
-3. After iron depletes, character automatically walks to and mines copper
-
-## Special Behaviors
-
-### Walking to Locations
-
-When walking to a target, Kruise Kontrol has smart obstacle handling:
-
-**Trees and rocks:** Mines them automatically if they're in the way
-
-**Walls (no gate):** Mines walls to pass through, then replaces them after passing
-
-**Pathing:** Generally finds efficient routes around obstacles
-
-### Resource Collection
-
-When instructed to collect rocks, trees, or ore:
-- Walks to the target area
-- Mines everything of that type in the immediate area
-- Does not require you to specify exact boundaries
-- Stops when area is cleared or inventory is full
-
-### Building from Ghosts
-
-When positioned at a building ghost:
-- Attempts to build all ghosts in the area
-- Uses items from character inventory
-- May automatically craft required items if resources available
-- May gather resources from nearby belts to craft items
-- Builds systematically, not randomly
-
-### Deconstruction
-
-When positioned at a marked-for-deconstruction entity:
-- Mines all entities marked for deconstruction in the area
-- Collects items into inventory
-- Useful for large-scale factory renovations
-- Can handle mixed entity types
-
-### Combat
-
-When positioned at an enemy:
-- Uses equipped weapons intelligently
-- Maintains reasonable distance from dangerous enemies
-- Focuses on threats systematically
-- **Warning:** Can still die if overwhelmed or poorly equipped
-
-## Limitations and Considerations
-
-**Inventory management:** Kruise Kontrol stops if inventory fills during resource collection. Periodically clear inventory or use logistic networks for automatic storage.
-
-**Blueprint resources:** Cannot build if required items unavailable in inventory or nearby belts.
-
-**Combat risk:** Kruise Kontrol fights reasonably but isn't perfect. Ensure good equipment and monitor health.
-
-**Pathfinding:** Occasionally gets stuck on complex obstacles. Cancel and reposition if this occurs.
-
-**Vehicle behavior:** Can use vehicles for transport but may exit vehicles unexpectedly in some situations.
-
-## Tips and Best Practices
-
-**Start small:** Test Kruise Kontrol on simple tasks before relying on it for complex operations.
-
-**Monitor status reports:** Kruise Kontrol periodically announces what it's doing. Listen for completion or problems.
-
-**Cancel liberally:** Don't hesitate to cancel if behavior seems incorrect. It's better to regain manual control than to let automation cause issues.
-
-**Prepare inventory:** Before activating for building/crafting tasks, ensure you have necessary items or raw materials.
-
-**Save before combat:** Always save before using Kruise Kontrol for combat. Enemy encounters can be deadly.
-
-**Combine with logistics:** Use logistic bots to resupply inventory during long Kruise Kontrol sessions.
-
-## Factorio Access Customizations
-
-The version integrated into Factorio Access includes:
-- **Bug fixes** by EliteHunter for more reliable operation
-- **Interface improvements** by AHicks for smooth integration with accessibility features
-- **Status reporting** optimized for screen reader users
-- **Compatibility** with other Factorio Access systems
-
-These modifications ensure Kruise Kontrol works seamlessly within the accessibility framework.
-
----
-
-*For v2.0 specific Kruise Kontrol controls, see [basics.md](../FactorioAccess/docs/features/basics.md) in the main repository.*
+- [[Mod Cursor Features]] — positioning the cursor before activating
+- [[Scanner Tool]] — locating entities to target with Kruise Kontrol
+- [[Travel Points]] — the KK walk option as an alternative to teleporting
