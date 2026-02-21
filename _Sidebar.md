@@ -54,6 +54,8 @@
 
 [FA Discord](https://discord.gg/CC4QA6KtzP)
 
+[FA Mod Portal page](https://mods.factorio.com/mod/FactorioAccess)
+
 ---
 
 ## Mod Features
