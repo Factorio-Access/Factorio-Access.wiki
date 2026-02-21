@@ -8,13 +8,15 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 
 ## Overview
 
-The cursor is your primary way of interacting with the Factorio world as a blind player. It represents a position on the game's tile grid and identifies what's at that location. The cursor can move independently of your character, can be resized for area scanning, and supports numerous shortcuts for rapid interaction with entities.
+The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews. It gets visualized with a small square that is drawn at ground level.
+
+The cursor represents the player's attention on the physical map. Accordingly, when you select an object from a menu list, the cursor moves over to it on the map. Similarly, an item held in hand is held at the cursor, just like with the graphical mouse pointer.
 
 ## Basic Cursor Behavior
 
-Normally, the cursor automatically stays in front of your character, identifying entities and terrain as you walk. When the cursor identifies an entity, it announces the entity's name and basic information. This is considered "selecting" the entity, which enables further interactions.
+Normally, the cursor automatically stays in front of your character, moving with you as you walk and turn, and identifying entities and terrain that you encounter. When the cursor identifies an entity, it announces the entity's name and basic information. This is considered "selecting" the entity, which enables further interactions.
 
-You can query the cursor's current coordinates by pressing `K`. The world uses a coordinate system where (0, 0) is the tile where you started the game, just below the crashed spaceship.
+You can query the cursor's current coordinates by pressing `K`. The world uses a coordinate system where (0, 0) is the tile where you started the game upon landing on the planet.
 
 ## Cursor Mode
 
