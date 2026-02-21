@@ -2,14 +2,14 @@
 
 Factorio Access is a volunteer-driven project and welcomes contributions. The Discord server is the best place to introduce yourself and coordinate on contributions: [Discord server](https://discord.gg/CC4QA6KtzP). This page lists the many ways you can help.
 
-## Non-Code Contributions Overview
+## Non-Code Contributions
 
 These options are open to everyone and require no technical background.
 
 - **Playtesting and feedback:** Testing the mod and sharing your experience is valuable, especially bug reports and design discussions.
-- **Accessibility and UX expertise:** If you have a professional or academic background in accessibility or user experience, a structured review of the mod's design and related feature decisions is genuinely valuable. Please do get in touch!
+- **Accessibility and UX expertise:** If you have a professional or academic background in accessibility or user experience, a structured review of the mod's design and related feature decisions is genuinely valuable.
 - **Helping other players:** Experienced players helping newcomers with questions on Discord is a meaningful contribution to the community.
-- **Wiki contributions:** Wiki pages can be edited by any GitHub user who is logged in. If you spot something outdated or missing, feel free to improve it. For larger contributions, please review the wiki home page about its philosophy and get in touch.
+- **Wiki contributions:** Wiki pages can be edited by any GitHub user who is logged in. If you spot something outdated or missing, feel free to improve it. For larger contributions, please review the wiki's philosophy on the [[Home]] page and get in touch.
 - **Compatible mod assessment:** Reviewing and testing other Factorio mods for compatibility with Factorio Access and reporting your findings helps grow the [[Compatible Other Mods]] list for all to enjoy. See the section below for more about this.
 - **Word of mouth:** If you know someone personally who might benefit from or enjoy this project, telling them about it is a simple and appreciated contribution.
 - **Translation support:** We are interested in getting help with translations but the mod is not quite there yet. This is further discussed in the section below about Translations.
@@ -38,7 +38,7 @@ For more information about the moving parts of Factorio mods, examine the [Data 
 
 Install the mod and test it in cheat mode so you can quickly reach any features it adds. Work through its main features and note what is and is not accessible. Be aware that some parts of this stage may require sighted assistance, particularly for mods that add visual interfaces.
 
-After testing, share your findings on the [Discord server](https://discord.gg/CC4QA6KtzP) so they can be reviewed and potentially added to the [[Compatible Other Mods]] list.
+After testing, share your findings in the `#other-mods` channel so they can be reviewed and potentially added to the [[Compatible Other Mods]] list.
 
 ## Code Contributions
 
@@ -66,4 +66,4 @@ The full contributing guidelines, including setup instructions, code standards, 
 
 ## Translations
 
-Factorio itself supports many languages and we are interested in the mod supporting languages other than English. In its earlier iterations, the mod had many hardcoded strings rather than localizable ones but meaningful progress has been made to make the mod localizable. However, this mod has a LOT of custom text in its locale files, in the tutorial, and elsewhere. With so much text to maintain, we are subjected a critical mass problem: We can only maintain a language if speakers of that language are perpetually willing to contribute and stay in sync with mod development AND support. This would be feasible for very few languages. With the above concern in mind, we still welcome contributions to the locale files because any critical mass needs to start somewhere. If you are willing to contribute to translation efforts while weighing these considerations, please get in touch.
+Factorio itself supports many languages and we are interested in the mod supporting languages other than English. In its earlier iterations, the mod had many hardcoded strings rather than localizable ones but meaningful progress has been made to make the mod localizable. However, this mod has a LOT of custom text in its locale files, in the tutorial, and elsewhere. With so much text to maintain, we are subject to a critical mass problem: We can only maintain a language if speakers of that language are perpetually willing to contribute and stay in sync with mod development AND support. This would be feasible for very few languages. With the above concern in mind, we still welcome contributions to the locale files because any critical mass needs to start somewhere. If you are willing to contribute to translation efforts while weighing these considerations, please get in touch.
