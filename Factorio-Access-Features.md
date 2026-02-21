@@ -228,6 +228,8 @@ This feature has been added for cars and tanks for an enhanced audio experience.
 
 # 7. Combat
 
+NOTE: This section is partially outdated.
+
 ## Enemy proximity alerts
 Depending on how close a player is to the nearest enemy, an alert sound plays. This is an alternative to visually tracking enemies.
 
