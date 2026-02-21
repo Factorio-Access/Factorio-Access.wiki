@@ -10,7 +10,7 @@ Development during the alpha phase began with Crimso and established the core ar
 
 The original repository eventually went on pause, but the work done there became the foundation for everything that followed.
 
-### Beta Phase (SirFendi's Repository, organization repository)
+### Beta Phase (SirFendi's Repository, Switch to Organization)
 
 In the summer of 2023, a new repository managed by SirFendi was created to continue development under the **Beta** label. This phase saw substantial expansion of the mod's feature set across versions `0.4.x` through `0.15.x`, including improvements to trains, combat, logistics, circuit networks, Kruise Kontrol integration, and much more. At one point the project was re-organized to belong to the Factorio Access organization on GitHub, which better reflected how the project was the work of several contributors.
 
