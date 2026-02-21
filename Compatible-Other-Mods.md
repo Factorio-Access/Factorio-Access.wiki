@@ -4,6 +4,8 @@ The Factorio community has created many mods using the API tools used to build t
 
 Most mods can be found on the official mod portal, [linked here](https://mods.factorio.com/). Factorio Access is now listed on the mod portal as well, but setting it up fully requires you to install and use the mod's own launcher, which is not included in the mod portal version.
 
+NOTE: For other mods to be compatible with Factorio Access, they first need to become compatible with Factorio 2.0.
+
 ## Table of Contents
 
 - [Fully Compatible Mods](#fully-compatible-mods)
@@ -34,19 +36,18 @@ A set of containers in the Factorio style with multiple options for inventory si
 [AAI Loaders](https://mods.factorio.com/mod/aai-loaders). By Earendel. 
 These machines are added to the end of a transport belt and they load them into a machine or chest or train wagon at full speed. The currently available version is expensive to craft but it works without maintenance or power costs. Note that a bug related to this mod will be resolved in Beta 0.4.6.
 
-### Basic Seablock
-[Basic Sea Block](https://mods.factorio.com/mod/BasicSeaBlock-new). By kuhave.
-Seablock is a scenario where you start on a tiny island in the middle of the sea and you build everything out of seawater, except for a handful of machines on hand to get you started. In this basic version, landfill is relatively cheap and with seawater you can grow algae to provide wood or filter out basic ores for smelting. Apart from these changes the vanilla gameplay is the same. While this mod is standalone and is fully compatible with Factorio Access, the most popular version of the Seablock is the [Official Sea Block Pack](https://mods.factorio.com/mod/SeaBlockMetaPack) by Trainwreck. This popular version uses a large combination of mods by Bob and Angel, and it has not been tested for full compatibility.
-
 ### BZ Mods
 [Forum page link here](https://forums.factorio.com/viewtopic.php?f=190&t=98515). By Brevven.
-Each of these mods adds a new type of resource to the game. The recipes involving the resources replace or extend some of the vanilla recipes but the general concept is the same. You can pick individual mods or it is simpler to select one or more of the BZ Bee modpacks according to the amount of complexity you want to add:
-* [BZ Bee: Basic Metals](https://mods.factorio.com/mod/bzbbasics): Mod pack including Titanium, Lead, and Tungsten. Together, they modify many core recipes.
-* [BZ Bee: Electronics](https://mods.factorio.com/mod/bzbelectronics): Mod pack including Graphite & Diamonds, Tin, and Natural Gas. Together these mods modify many recipes, including green circuits.
-* [BZ Bee: Intermediates](https://mods.factorio.com/mod/bzbintermediates): Mod pack including Zirconium, Silica & Silicon, Aluminum, and Foundry. Modifies much of the early game and production chains throughout.
-* [Very BZ](https://mods.factorio.com/mod/bzvery): Mod pack for all BZ Mods including Titanium, Lead, Tungsten, Silicon, Zirconium, Foundry & more. Turns on some settings by default, but adds nothing new to the game itself.
 
-For a modpack to be enabled, you need to download all the listed required mods separately. Most of the added items do not have descriptions but they are otherwise tested and found to work.
+Each of these mods adds a new type of resource to the game. The recipes involving the resources replace or extend some of the vanilla recipes but the general concept is the same.
+
+Some BZ mods are compatible with Factorio 2.0 while others are not yet. The compatible ones are:
+
+- [Lead](https://mods.factorio.com/mod/bzlead)
+- [Silica & Silicon](https://mods.factorio.com/mod/bzsilicon)
+- [Tin](https://mods.factorio.com/mod/bztin)
+- [Titanium](https://mods.factorio.com/mod/bztitanium)
+- [Zirconium](https://mods.factorio.com/mod/bzzirconium)
 
 ### Pacifist
 [Pacifist](https://mods.factorio.com/mod/Pacifist). By derpumu.
@@ -60,10 +61,19 @@ Everything you move into this chest either by hand or via inserters is gone fore
 [Whistle Stop Factories](https://mods.factorio.com/mod/WhistleStopFactories). By Avongard.
 Spawns massive furnaces and assembly machines around the map to make the game all about building trains to connect them. Tuning the mod settings and world generation settings is recommended so that you can make the most of this mod.
 
+## Outdated Compatible Mods
+
+These mods used to be compatible with Factorio Access but are currently not because they do not yet support Factorio 2.0.
+
+### Basic Seablock
+[Basic Sea Block](https://mods.factorio.com/mod/BasicSeaBlock-new). By kuhave.
+Seablock is a scenario where you start on a tiny island in the middle of the sea and you build everything out of seawater, except for a handful of machines on hand to get you started. In this basic version, landfill is relatively cheap and with seawater you can grow algae to provide wood or filter out basic ores for smelting. Apart from these changes the vanilla gameplay is the same. While this mod is standalone and is fully compatible with Factorio Access, the most popular version of the Seablock is the [Official Sea Block Pack](https://mods.factorio.com/mod/SeaBlockMetaPack) by Trainwreck. This popular version uses a large combination of mods by Bob and Angel, and it has not been tested for full compatibility.
+
 ## Other Mods
 Interested about another mod? You can download and install it from the mod portal to test it. Please then let us know about it on our [Discord server](https://discord.gg/5EbxnhN5Zp). If the mod is compatible or can be made compatible, we can work on it and add it to this list.
 
 ## How to install a compatible mod
+
 1. Go to the mod portal page for this mod.
 2. Go to the "Downloads" tab and download the latest version's zip folder.
 4. Go to the "Dependencies" tab to check whether this mod has other mods listed as required dependencies. Note that this tab lists optional dependencies below the required dependencies using the question marks, and also conflicting dependencies below them using exclamation marks. Optional dependencies can be ignored and conflicting dependencies need to be avoided.
