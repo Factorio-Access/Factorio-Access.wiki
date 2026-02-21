@@ -102,17 +102,19 @@ Note that automatic teleporting happens in this one special case: If you are pla
 ## Travel points
 The mod has a unique menu where any number of points on the map can be saved as travel points. You can add a name and a description to each point. This feature is an alternative to using map pins and various kinds of sign posts. By quickly navigating the travel points list, you can easily tell KK to walk the character to a travel point or you can teleport to it.
 
-# 3. Cursor features, including building and mining
+# 3. Cursor features, including enhanced building and mining
 
 ## Cursor resizing and area scanning
-The cursor can be resized so that it covers not a single tile but the center of a larger square. The enlarged cursor can conduct local scans to summarize what can be found within a specific area. It is also used when paving the ground with a large brush.
+The cursor can be resized so that it covers not a single tile but a larger square, spanning up to dozens or hundreds of tiles. The enlarged cursor scans what it covers and reads out a summary of it. This is useful for getting a broader understanding of an area. The enlarged cursor is also used as a large brush when you are paving the ground with bricks or concrete.
 
 ## Cursor skipping
-While the cursor can be moved by a single tile, the mod also supports smart movement via different types of cursor skipping. 
+While the cursor can be moved by a single tile, the mod also supports smart movement options via different types of cursor skipping. 
 
-The general form of cursor skipping makes it continue along the same line until it finds something different. It is used to skip over empty areas, water bodies, ore patches, and across large buildings.
+The usual form of cursor skipping makes it continue along the same line until it finds something different from before. By this logic, it is used to skip over empty ground, water bodies, ore patches, and large buildings.
 
-When placing down large objects in hand, the skip-by-preview mode shifts the cursor by the exact length or width of the object in hand so that it can be quickly placed in a repeating pattern.
+As a more specific example, when placing down large objects in hand, the skip-cursor-by-preview mode is used. It shifts the cursor by the exact length or width of the object in hand so that it can be quickly placed in a repeating pattern.
+
+As another example, you can skip along a transport belt until you reach the next intersection.
 
 ## Cursor bookmark
 You can bookmark the cursor's position as a quick way to get back to a point that is temporarily interesting.
@@ -157,42 +159,17 @@ In the mod, when you try to place an offshore pump near water, the game automati
 Using Kruise Kontrol Mode, simple bulk actions such as building over ghost markers, removing marked buildings, chopping nearby trees, and mining ores by hand, can all be done autonomously. These are convenience actions. If the character does not have items on hand for filling in a ghost, they try to collect materials from nearby belts and craft the buildings autonomously.
 
 
-# 4. Menus
-The mod uses several audio menus as direct alternatives to the graphical menus that open alongside them. Some audio menus have extra information such as those from the vanilla graphical tooltips or sprite animations. Some audio menus provide alternate ways to give vanilla inputs, like train stop menus being used to set train schedules. All audio menus have icons drawn on screen and over the player's head on the map to indicate when they are open. This makes it easier to follow the mod gameplay.
+# 4. Audio Menus
+The mod uses several audio menus as alternatives to the graphical menus. There are three broad types of audio menus: 
 
-Note: Graphical menus sometimes do not update live while audio menus apply changes to the properties of relevant buildings.
+1. Some audio menus directly correspond to specific graphical menus and can be easily mapped. Example: Menus of buildings.
+2. Some audio menus cover a particular game feature but have a completely different way for it than the graphical menus. Example: Train schedule building.
+1. Some audio menus cover unique mod features and naturally they have no vanilla counterparts.
 
-## The character menu
-The inventory screen is structured the same in both Vanilla and Access, but in the mod its slots are navigated using arrow keys instead of the mouse. The same applies for interacting with slots of building inventories.
+## Visualization of audio menus
+Audio menus have a limited amount of visualization that is intended for sighted players or sighted audiences. There is room for improvement here but it depends on having sufficient demand and maintainer availability.
 
-The mod switches from the inventory to the crafting menu when you press TAB while the graphical interface for both menus are always shown side by side.
-Players of the mod can cycle through the crafting recipe lists and the tabs of the audio menu using the keyboard. The selections made are not reflected by the graphical menu (it is not supported by the API). The situation is similar for the crafting queue.
-
-## The technology menu
-The technology menu is also accessed from the character menu, although the graphical interface for the vanilla tech tree is not shown. Therefore a player may be browsing technologies while the screen shows only the character inventory. The current technology menu in the mod simply lists which technologies are available, locked, or completed. For each technology in the three lists, information such as the cost, the prerequisite technologies, and the description can be learned. Players can check ongoing research progress at any time by pressing "T". Meanwhile, the visual technology tree can be accessed and navigated using the graphical buttons as usual. 
-
-Support for the research queue has been added using independent keybinds that work on all menus.
-
-## Chest inventory rows
-Currently, chests in the mod have inventory row lengths of 8 so that they can be navigated easily, due to having capacities that are multiples of 8. This does not match with the vanilla chest GUI inventory rows that have a length of 10. Chest inventory slots can be locked in the mod using keybinds instead of the mouse.
-
-## Warnings menu
-The warnings menu opens when you press "P". The menu allows navigating between buildings that are giving warnings using a list like the scanner results list. Many of the warnings match the warnings made by the game using flashing visual icons.
-
-## Electric network menu
-The mod includes tools that point to the nearest electric pole for you. These features work as the alternative to visually searching for nearby electric poles. The mod also reads electric network data from electric poles. This data is normally given in a graphical menu that opens when you click on an electric pole.
-
-## Transport belt analyzer menu
-This tool allows reading the contents of an entire transport belt by interfacing with a single tile of it. It is able to read what items are on a transport belt's lanes, both upstream and downstream from the selected location. This feature is an alternative to visually observing the transport belt contents.
-
-## Logistic menus
-In the mod, logistic requests are managed via keyboard shortcuts per item rather than a character menu with an item selector, but we plan to add that too later on. In addition, logistic networks can be named so that they can be distinguished easily.
-
-## Production statistics
-The production menu itself is no accessible but players are able to generate a summary of recent production and consumption statistics for an item selected in the inventory or the crafting menu.
-
-## Pollution info
-The pollution menu itself is no accessible but players are able to read the pollution level at the cursor by pressing a keybind.
+In some cases, the corresponding graphical menu opens alongside an audio menu just for visualization purposes. In other cases, a simple menu icon is rendered on the screen to reflect the purpose of the audio menu. As another visualization feature, audio menus can have icons drawn onto the map, above the player's head.
 
 ## Menu search
 Most audio menus support searching for single keywords to find matching items or menu entries.
