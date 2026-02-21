@@ -4,7 +4,23 @@ The Factorio community has created many mods using the API tools used to build t
 
 Most mods can be found on the official mod portal, [linked here](https://mods.factorio.com/). Factorio Access is now listed on the mod portal as well, but setting it up fully requires you to install and use the mod's own launcher, which is not included in the mod portal version.
 
-## List of Fully Compatible Mods 
+## Table of Contents
+
+- [List of Fully Compatible Mods](#list-of-fully-compatible-mods)
+  - [AAI Containers & Warehouses](#aai-containers--warehouses)
+  - [AAI Loaders](#aai-loaders)
+  - [Basic Seablock](#basic-seablock)
+  - [BZ Mods](#bz-mods)
+  - [Pacifist](#pacifist)
+  - [Void Chest Plus](#void-chest-plus)
+  - [Whistle Stop Factories](#whistle-stop-factories)
+- [Other Mods](#other-mods)
+- [How to install a compatible mod](#how-to-install-a-compatible-mod)
+- [How to disable or remove a mod](#how-to-disable-or-remove-a-mod)
+
+---
+
+## List of Fully Compatible Mods
 
 **Last Updated May 20th, 2024**
 
