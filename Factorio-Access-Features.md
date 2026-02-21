@@ -30,7 +30,6 @@ Some of the game configuration settings need to be overwritten for the mod to wo
 ## Keybind changes
 Several keybinds are changed to make room for mod features and to remove shortcuts for inaccessible graphical menus. Most significantly, character movement is done with arrow keys, while WASD are allocated to moving the mod cursor and the mouse hardware is unused. Note that for sighted players of the mod, graphical menus can still be opened from the graphical buttons on the top right corner of the screen, above the mini-map.
 
-
 ## The mod cursor
 The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews. It gets visualized with a small square that is drawn at ground level.
 
