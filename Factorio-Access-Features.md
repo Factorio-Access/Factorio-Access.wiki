@@ -34,7 +34,7 @@ The cursor represents the player's attention on the physical map. Accordingly, w
 In many cases the graphical mouse pointer on the screen gets bound to the mod cursor. This allows for graphics such as building previews are accurately depicted by the mod. If needed, you can middle click the mouse to unbind the mouse pointer. 
 
 ## Mod tutorial
-The mod has its own in-game tutorial system, which gradually introduces the game from the mod's context, explaining both mod features and vanilla features in coherence. The tutorial is opened in game by pressing "CONTROL + T". It is a full learning resource of its own and its transcript can be found [here]().
+The mod has its own in-game tutorial system, which gradually introduces the game from the mod's context, explaining both mod features and vanilla features in coherence. The tutorial is opened in game by pressing "CONTROL + T". It is a full learning resource of its own and its transcript can be found [here](https://github.com/Factorio-Access/Factorio-Access/wiki/Tutorial-Transcript).
 
 ## Extra item info
 The mod includes extended written descriptions for nearly all in-game items and entities. The feature is meant to provide the kind of information that is normally obtained through visual observation of the item and its behavior. By default you can check this info by pressing "y".
@@ -114,7 +114,7 @@ As another example, you can skip along a transport belt until you reach the next
 You can bookmark the cursor's position as a quick way to get back to a point that is temporarily interesting.
 
 ## Audio Rulers
-As a recently added feature, the player is able to specify a point as the center of an audio ruler, which then extends out four ruler lines into the cardinal directions. Whenever the cursor is moved next to or on top of a ruler line, the game plays a note. The ruler line are hit also during cursor skipping. This feature allows players to navigate with respect to points they defined without needing to count or check coordinates. They are alternatives to visual markers in the world or on the map.
+As a recently added feature, the player is able to specify a point as the center of an audio ruler, which then extends out four ruler lines into the cardinal directions. Whenever the cursor is moved next to or on top of a ruler line, the game plays a note. The ruler lines are hit also during cursor skipping. This feature allows players to navigate with respect to points they defined without needing to count or check coordinates. They are alternatives to visual markers in the world or on the map.
 
 Note: Visual drawings of audio rulers is a planned feature.
 
@@ -147,7 +147,7 @@ The mod allows using planner tools such as the copy-paste tool and the blueprint
 The mod allows building underground belt chutes without having to rotate the cursor. This clarifies the building process significantly because normally visual observation is used to build these structures easily.
 
 ## Offshore pump building assistance
-In the mod, when you try to place an offshore pump near water, the game automatically find and lists valid locations, starting from those nearest to you. Upon selecting an option, the pump is automatically placed. This feature is an alternative to to the visual overlay that shows which pump placements are valid.
+In the mod, when you try to place an offshore pump near water, the game automatically find and lists valid locations, starting from those nearest to you. Upon selecting an option, the pump is automatically placed. This feature is an alternative to the visual overlay that shows which pump placements are valid.
 
 ## Autonomous building and mining with Kruise Kontrol integration
 Using Kruise Kontrol Mode, simple bulk actions such as building over ghost markers, removing marked buildings, chopping nearby trees, and mining ores by hand, can all be done autonomously. These are convenience actions. If the character does not have items on hand for filling in a ghost, they try to collect materials from nearby belts and craft the buildings autonomously.
@@ -159,7 +159,7 @@ The mod uses several audio menus as alternatives to the graphical menus. There a
 
 1. Some audio menus directly correspond to specific graphical menus and can be easily mapped. Example: Menus of buildings.
 2. Some audio menus cover a particular game feature but have a completely different way for it than the graphical menus. Example: Train schedule building.
-1. Some audio menus cover unique mod features and naturally they have no vanilla counterparts.
+3. Some audio menus cover unique mod features and naturally they have no vanilla counterparts.
 
 ## Visualization of audio menus
 Audio menus have a limited amount of visualization that is intended for sighted players or sighted audiences. There is room for improvement here but it depends on having sufficient demand and maintainer availability.
