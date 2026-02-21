@@ -80,6 +80,8 @@ These mods were tested and found to not be compatible because a significant amou
 ## Other Mods
 Interested about another mod? You can download and install it from the mod portal to test it. Please then let us know about it on our [Discord server](https://discord.gg/5EbxnhN5Zp). If the mod is compatible or can be made compatible, we can work on it and add it to this list.
 
+If you would like to contribute to expanding this list more systematically, see the [[Contributing]] page for guidelines on how to assess mods for compatibility.
+
 ## How to install a compatible mod
 
 1. Go to the mod portal page for this mod.
