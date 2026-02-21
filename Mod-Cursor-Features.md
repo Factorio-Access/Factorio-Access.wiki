@@ -1,190 +1,128 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 # Mod Cursor Features
 
-The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews. It gets visualized with a small square that is drawn at ground level.
+The mod replaces the mouse with a keyboard-controlled cursor. This cursor can move anywhere on the tile grid — including off-screen tiles — and handles everything the mouse would in vanilla Factorio: selecting entities, creating building previews, and performing actions in the world.
 
-The cursor represents the player's attention on the physical map. Accordingly, when you select an object from a menu list, the cursor moves over to it on the map. Similarly, an item held in hand is held at the cursor, just like with the graphical mouse pointer.
+Understanding the cursor, and in particular the relationship between the cursor and your character, is the foundation for everything else in the mod.
 
-## Basic Cursor Behavior
+## Table of Contents
 
-Normally, the cursor automatically stays in front of your character, moving with you as you walk and turn, and identifying entities and terrain that you encounter. When the cursor identifies an entity, it announces the entity's name and basic information. This is considered "selecting" the entity, which enables further interactions.
+- [The Cursor and Your Character](#the-cursor-and-your-character)
+- [Cursor Mode](#cursor-mode)
+- [Coordinates and Navigation](#coordinates-and-navigation)
+- [Area Scanning](#area-scanning)
+- [Building with the Cursor](#building-with-the-cursor)
+- [Interacting with Entities](#interacting-with-entities)
+- [Teleportation](#teleportation)
+- [Further Reading](#further-reading)
 
-You can query the cursor's current coordinates by pressing `K`. The world uses a coordinate system where (0, 0) is the tile where you started the game upon landing on the planet.
+## The Cursor and Your Character
+
+The **cursor** is where you are looking and operating. As it moves across the tile grid, the entity or terrain under it changes — this is called *selecting*. Most actions apply to whatever is currently selected.
+
+Your **character** is your body. It has arms, so it must be physically close to something to interact with it — the default building range is about 10 tiles. The cursor, however, can be anywhere, including far off-screen. This separation between cursor and character is what makes precise building and remote interaction possible.
+
+An item held in your hand is held *at the cursor*, just like a mouse pointer. When you select something from a menu list, the cursor moves to that entity's location on the map.
+
+By default, the cursor stays just in front of your character as you walk, announcing the terrain or entity ahead of you. This is how you perceive the world while moving.
 
 ## Cursor Mode
 
-Cursor Mode allows you to move the cursor independently without moving your character. This is essential for:
+Pressing `I` decouples the cursor from your character. In **Cursor Mode**, `WASD` moves the cursor freely while your character stays still. Arrow keys still walk your character independently.
 
-- Exploring how buildings are positioned without walking between them
-- Precisely placing machines
-- Interacting with entities you cannot directly reach due to obstacles
-- Area scanning with enlarged cursors
+This is essential for:
 
-**Toggle Cursor Mode:** Press `I`
+- Placing buildings precisely without repositioning your character
+- Exploring how a section of your factory is laid out without walking through it
+- Reaching entities that are blocked by obstacles
+- Area scanning (see below)
 
-**Movement in Cursor Mode:**
+Press `I` again to exit Cursor Mode, or simply start walking your character. Press `J` at any time to snap the cursor back to your character's position without changing modes.
 
-- Use `W A S D` or `ARROW KEYS` to move the cursor
-- Cursor moves in single-tile steps across the grid (or n-tile steps for larger cursors of size n)
-- Character remains stationary
+The distinction between `I` and `J` matters: `I` toggles whether the cursor follows you as you walk, while `J` is a one-time snap that does not change the current mode. If you have moved the cursor far away and want to return it without exiting Cursor Mode, `J` is the right key.
 
-**Exit Cursor Mode:** Press `I` again or start moving your character
+## Coordinates and Navigation
 
-## Area Scanning with Large Cursors
+Press `K` to announce the cursor's current coordinates. In Cursor Mode, `K` also reports which part of a multi-tile entity the cursor is on — for example, "southwest corner." Press `ALT + K` for the cursor's position relative to your character. Press `SHIFT + C` to enter coordinates directly and jump the cursor there.
 
-In Cursor Mode, you can resize the cursor to scan larger areas at once. This is incredibly useful for surveying factory sections, counting resources, or analyzing layouts.
+The coordinate origin (0, 0) is where you first landed on the planet.
 
-**Increase cursor size:** `SHIFT + I`
-**Decrease cursor size:** `CONTROL + I`
-**Default size:** 1x1 tile
+### Cursor Skipping
 
-When the cursor is larger than 1x1, it performs an **area scan** that:
-- Counts all entities within the cursor area (based on their anchor points)
-- Lists entities sorted by count
-- Reports paved tiles and water tiles in the area
-- Can distinguish between charted and uncharted areas
+Moving one tile at a time across large distances is slow. The mod offers two forms of cursor skipping:
 
-**Charted vs Uncharted:** When scanning distant areas, charted areas report entities or "nothing," while uncharted areas give no information. This helps you know where you've explored.
+- **`SHIFT + WASD`** skips up to 100 tiles in the given direction, stopping at the first meaningful change: a transition from ground to water, the edge of an ore patch, a belt corner, or the boundary of a group of entities. This is the fast way to traverse open ground or scan along a belt run.
+- **`CTRL + WASD`** skips by the size of the item currently in your hand. If you are holding a 3×3 assembling machine, each press moves the cursor exactly 3 tiles, so you can place a perfect row without counting. This also works with blueprints.
 
-## Cursor and Entity Interaction
+When the cursor is larger than 1×1, the behavior of these keys changes — see Area Scanning below.
 
-When an entity is selected by the cursor, you have many interaction options:
+### Bookmarks and the Audio Ruler
 
-**Information:**
-- `RIGHT BRACKET` - Check entity status
-- `Y` - Read written description
-- `K` - Read coordinates
-- `K` (in Cursor Mode) - Read exact part under cursor (e.g., "southwest corner")
-- `SHIFT + K` - Check distance from character
+The **cursor bookmark** is a fast way to remember one position temporarily. Press `SHIFT + B` to set the bookmark at the cursor's current location, and `B` to move the cursor back to it. Useful when you need to step away to fetch items and return.
 
-**Direct Actions:**
-- `LEFT BRACKET` - Open entity menu
-- `TAB` / `SHIFT + TAB` - Switch between entity sectors
-- `R` - Rotate entity (preview or placed)
-- `X` (hold) - Mine or pick up entity
-- `CONTROL + LEFT BRACKET` - Collect all relevant items from entity
-- `C` - Shoot at entity (not recommended)
+The **audio ruler** places a cross of audio lines at a point you choose. Press `CTRL + ALT + B` to place the ruler at the cursor and `ALT + SHIFT + B` to clear it. Whenever your cursor or character crosses a ruler line, a tone plays. This lets you align buildings or navigate to a reference line without counting tiles. Cursor skipping also triggers the tone when it crosses a ruler line.
 
-**Building Adjustments:**
-- `CONTROL + SHIFT + W/A/S/D` - Nudge entity one tile in that direction
+## Area Scanning
 
-## Items in Hand and Cursor Preview
+Press `SHIFT + I` to enlarge the cursor beyond its default 1×1 size. The enlarged cursor is an odd-dimensioned box — 3×3, 5×5, and so on — centered on the cursor tile. As it moves, it announces a summary of everything inside the box: entity counts sorted by type, paved tiles, water tiles, and whether the area has been charted by a radar.
 
-When you have a deployable item in hand, the cursor shows a **preview** of where the entity would be placed. The cursor announces preview information including:
-- Entity name and size
-- Whether placement is valid
-- Rotation direction
+This is the primary way to survey a factory section without walking through it, estimate the size of a resource patch, or get a broad picture of an unfamiliar area.
 
-**Preview Corner Behavior:**
-- In Cursor Mode: Always held from northwest corner
-- While walking:
-  - Facing south/east: Northwest corner
-  - Facing west: Northeast corner (extends west)
-  - Facing north: Southwest corner (extends north)
+When the cursor is larger than 1×1, movement behavior changes:
 
-**Rotation:** Press `R` to rotate the preview by 90 degrees
+- `WASD` moves by the cursor's full size, so adjacent scans cover new ground without overlap
+- `CTRL + WASD` moves by 1 tile for fine adjustment
+- `CTRL + I` reduces the cursor back toward 1×1
 
-## Build Lock Mode
+**Charted vs. uncharted:** Scanning an uncharted area gives no information. This tells you where your radars and exploration have not yet reached.
 
-Build Lock Mode automatically places entities as you move, perfect for building repetitive structures like belts, pipes, or rails.
+## Building with the Cursor
 
-**Toggle Build Lock:** `CONTROL + B` (with deployable item in hand)
+When a buildable item is in your hand, the cursor shows a **preview** of where it would be placed. The preview is always anchored to the **northwest corner** of the entity's footprint. This differs from vanilla Factorio, which centers on the mouse pointer — when discussing placement with sighted players, be aware of this difference.
 
-**Special Behaviors:**
-- **Rails:** Constantly tries to append rails around you
-- **Belts (walking mode):** Automatically changes direction to follow you (you must add corners manually)
-- **Small/Big Electric Poles:** Places at maximum connection distance
-- **Medium Poles/Substations:** Places with continuous coverage
+Press `LEFT BRACKET` to place the entity at the preview location. Press `R` to rotate clockwise, `SHIFT + R` to rotate counterclockwise. `H` and `V` flip the preview horizontally or vertically.
 
-**Auto-disable:** Switching to/from Cursor Mode or emptying your hand disables Build Lock
+To place a **ghost** — a marker for where a building should go, which can be placed at any range — press `SHIFT + LEFT BRACKET`. Ghosts are how you work with construction robots, and how Kruise Kontrol can build structures autonomously on your behalf.
 
-## Cursor Shortcuts
+### Build Lock
 
-### Quickbar (Shortcut 1)
+`CTRL + B` with an item in hand enables **Build Lock**, which places entities automatically as you move the cursor or walk. The most common use is laying a long run of belts: teleport to the start, put a belt in hand, enable Build Lock, and walk in a straight line.
 
-Quickly access frequently used items without opening inventory.
+The cursor and your character each have independent build locks. Using both at once creates two lines simultaneously, so best practice is to use only one at a time.
 
-**Set quickbar slot:** `CONTROL + [1-9]` while item selected in inventory
-**Use quickbar slot:** Press the number key to put item in hand
-**Put away:** Press same number again
+Build Lock has special behavior for some items:
 
-**Common Quickbar Setup:**
-1. Coal
-2. Electric mining drill
-3. Stone furnace
-4. Assembling machine
-5. Inserter
-6. Long handed inserter
-7. Small electric pole
-8. Transport belt
-9. Underground belt
-0. Splitter
+- **Belts** follow your walking direction and form corners automatically
+- **Electric poles** are placed at maximum connection spacing
 
-### Fast Item Pickups (Shortcut 2)
+Build Lock disables automatically when you empty your hand or toggle Cursor Mode.
 
-With empty hand and cursor over an entity:
+## Interacting with Entities
 
-- `CONTROL + LEFT BRACKET` - Pick up all output items that fit in inventory
-- `CONTROL + RIGHT BRACKET` - Pick up half of output items
+When the cursor selects an entity, a range of actions are available. A few key ones:
 
-Works with output slots of furnaces, all slots of chests, etc.
+- `LEFT BRACKET` — Open the entity's menu or perform the primary interaction
+- `RIGHT BRACKET` — Read the entity's current status
+- `X` (hold) — Mine or remove the entity
+- `CTRL + LEFT BRACKET` — Fast transfer: inserts full stacks from your hand into the entity, or collects all available output into your inventory if your hand is empty
+- `CTRL + RIGHT BRACKET` — Same, but half stacks
+- `Z` — Insert one item from hand into the entity
+- `Q` — Pipette: with something in hand, empties the hand; with empty hand on an entity, grabs the matching item from your inventory if available; on terrain, grabs the contextually appropriate tool (ore gives a mining drill, water gives an offshore pump)
+- `SHIFT + F` — Cycle through all entities stacked on the same tile, announcing each one
 
-### Fast Item Loading (Shortcut 3)
+## Teleportation
 
-With item in hand and cursor over an entity with available slot:
+Press `SHIFT + T` to teleport your character to the cursor's current location. This works both for short-range alignment (centering yourself precisely on a tile) and long-range jumps across the map. If enemies are present at the destination, use `CTRL + SHIFT + T` instead.
 
-- `Z` - Insert single item
-- `SHIFT + LEFT BRACKET` - Insert full stack
-- `SHIFT + RIGHT BRACKET` - Insert half stack
-- `CONTROL + LEFT BRACKET` - Insert all that can fit
+Teleportation is particularly useful after selecting an entry from the scanner list or a travel point — the cursor is already positioned there, so one keypress brings your character to it.
 
-### Smart Pipette/Picker Tool (Shortcut 4)
+## Further Reading
 
-- `Q` - If cursor is over a machine and you have more in inventory, grabs the stack
-- Special shortcuts exist, e.g., selecting ore and pressing `Q` gets a mining drill
+For the complete key reference, see [FA Docs: basics.md](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md). To learn the cursor system hands-on, chapters 1–4 of the [[Tutorial Transcript]] walk through everything step by step.
 
-### Copy/Paste Entity Settings (Shortcut 5)
+Related wiki pages:
 
-With empty hand and cursor over entity:
-
-- `SHIFT + RIGHT BRACKET` - Copy entity settings
-- `SHIFT + LEFT BRACKET` - Paste settings onto another entity
-
-**Common Uses:**
-- Copying recipes between assembling machines
-- Copying filter settings between filter inserters
-- Sound cues play when copying and pasting
-
-## Cursor and Teleportation
-
-You can instantly teleport to the cursor's position:
-
-**Teleport to cursor:** `SHIFT + T`
-
-**Restrictions:**
-- Cannot teleport while in a vehicle
-- Cannot teleport when a menu is open
-- If target is invalid, teleports to nearest valid location
-
-This is especially useful for teleporting to scanner list entries or distant locations.
-
-## Related Features
-
-- **Scanner Tool:** Works with cursor to identify distant entities
-- **Travel Points:** Create named locations to teleport to
-- **Kruise Kontrol:** Activated by selecting target with cursor
-
-## Related Pages
-
-- [[Scanner Tool]] - Finding entities with the scanner
-- [[Travel Points]] - Fast travel system
-- [[Kruise Kontrol]] - Automated character actions
-
----
-
-*For v2.0 specific keybind references, see the [basics.md](../FactorioAccess/docs/features/basics.md) documentation in the main repository.*
+- [[Scanner Tool]] — Finding and navigating to distant entities
+- [[Travel Points]] — Saving named locations and fast-traveling to them
+- [[Kruise Kontrol]] — Automated walking, building, and combat triggered from the cursor
