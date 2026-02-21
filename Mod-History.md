@@ -1,50 +1,28 @@
 # Mod History
 
-Factorio Access has grown from a personal accessibility experiment into a community-driven project with a full development team. This page gives an overview of the project's journey.
-
----
-
-## Project Origins
-
-Factorio Access was created in the summer of 2022 by a developer known as Crimso. The motivation was straightforward: make Factorio playable without vision. The initial versions laid the groundwork for what the mod would become — a keyboard-driven cursor system, audio menus, and a custom launcher to replace the inaccessible graphical main menus. This phase of development is known as the **Alpha** period and was hosted in Crimso's repository.
-
----
+Factorio Access has grown from a personal accessibility experiment into a polished community-driven project over the years. 
 
 ## Major Milestones
 
 ### Alpha Phase (Crimso's Repository)
 
-Development during the alpha phase established the core architecture of the mod. Versions progressed from `0.0.2` through the early `0.x` series, introducing foundational features such as the mod cursor, building menus, and basic navigation tools.
+Development during the alpha phase began with Crimso and established the core architecture of the mod. Versions progressed from `0.0.2` through the early `0.x` series, introducing foundational features such as the mod cursor and the scanner tool. Several contributors assisted during the early weeks of rapid development, such as Eph assisting very substantially with the launcher.
 
 The original repository eventually went on pause, but the work done there became the foundation for everything that followed.
 
-### Beta Phase (SirFendi's Repository)
+### Beta Phase (SirFendi's Repository, organization repository)
 
-In the summer of 2023, a new repository managed by SirFendi was created to continue development under the **Beta** label. This phase saw substantial expansion of the mod's feature set across versions `0.4.x` through `0.15.x`, including improvements to trains, combat, logistics, circuit networks, Kruise Kontrol integration, and much more.
+In the summer of 2023, a new repository managed by SirFendi was created to continue development under the **Beta** label. This phase saw substantial expansion of the mod's feature set across versions `0.4.x` through `0.15.x`, including improvements to trains, combat, logistics, circuit networks, Kruise Kontrol integration, and much more. At one point the project was re-organized to belong to the Factorio Access organization on GitHub, which better reflected how the project was the work of several contributors.
 
-A landmark moment came in **January 2024**, when the first blind player successfully launched a rocket using the mod, doing so on version `0.6`. This was a significant milestone that demonstrated the mod had reached a level of completeness sufficient for the full base game experience.
+A landmark moment came in **January 2024**, when the first blind player successfully launched a rocket using the mod, doing so on version `0.6`. This was a significant milestone that demonstrated the mod had reached a level of partial completeness sufficient for the full base game experience.
 
 ### Factorio 2.0 Migration (camlorn (ahicks), v0.16+)
 
-When Factorio 2.0 was released in late 2024, it introduced breaking changes that required significant mod rework. Developer camlorn (ahicks) took on the lead role in the effort to bring Factorio Access up to compatibility, beginning work on version `0.16`. Beyond compatibility fixes, this phase included major code quality overhauls and experience improvements across the board.
+When Factorio 2.0 was released in late 2024, it introduced breaking changes that required significant mod rework. Developer and longtime player camlorn (ahicks) took on the lead role in the effort to bring Factorio Access up to compatibility, beginning work on version `0.16`. Beyond compatibility fixes, this phase included major code quality overhauls and experience improvements across the board.
 
 Development during this phase also became heavily assisted by Claude Code starting in late 2025, which accelerated work on both the mod and this wiki.
 
 The Factorio 2.0 compatible version of Factorio Access was officially released in **early 2026**.
-
----
-
-## Version History Overview
-
-| Phase | Versions | Period |
-|---|---|---|
-| Alpha | 0.0.2 – 0.3.x | Summer 2022 – 2023 |
-| Beta | 0.4.x – 0.15.x | Summer 2023 – Late 2024 |
-| 2.0 Era | 0.16.x+ | Late 2024 – Present |
-
-For the full list of changes by version, see the [Changelog](https://github.com/Factorio-Access/FactorioAccess/blob/main/CHANGES.md).
-
----
 
 ## Acknowledgments
 
