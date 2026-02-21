@@ -1,147 +1,103 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 # Scanner Tool
 
-## Overview
+The scanner is your primary tool for finding things across the map. If the cursor is how you operate on individual entities, the scanner is how you locate them in the first place. It surveys a large area around your character and organizes everything it finds into a navigable list, sorted by distance.
 
-The Scanner Tool is your long-range detection system for finding entities across the map. It creates a list of nearby entities sorted by distance, allowing you to locate specific buildings, resources, or enemies without having to walk everywhere. The scanner can filter by entity type and integrates seamlessly with the cursor system and teleportation.
+The scanner covers a radius of 2500 tiles — enough to span most of a typical factory — but it can only detect entities in areas that have already been charted. More on that below.
 
-## How Scanning Works
+## Table of Contents
 
-The scanner detects entities within a large radius around your character and compiles them into a list. Each entry represents an entity that existed at that position at the time of scanning. **Important:** Moving or destroyed entities will be listed incorrectly until you rescan.
+- [The Category, Entry, Instance Hierarchy](#the-category-entry-instance-hierarchy)
+- [Running a Scan](#running-a-scan)
+- [Navigating the Scanner List](#navigating-the-scanner-list)
+- [Categories](#categories)
+- [Charting and the Access Radar](#charting-and-the-access-radar)
+- [Aggregate Entries](#aggregate-entries)
+- [Scanner Latency Note](#scanner-latency-note)
+- [Further Reading](#further-reading)
 
-**Scanner radius:** Detects entities within a wide area (specific range depends on settings)
+## The Category, Entry, Instance Hierarchy
 
-**Charting integration:** The scanner can chart locations within 100 tiles without actively running a scan. Multiple players on the same team exchange charting information automatically.
+The scanner organizes its results into three levels:
 
-## Opening and Using the Scanner
+- **Category** — the broad type of thing you are looking for, such as Resources or Enemies
+- **Entry** — a specific kind of entity within that category, such as "iron ore"
+- **Instance** — an individual occurrence of that entry, such as a specific iron ore patch
 
-See [basics.md](../FactorioAccess/docs/features/basics.md) for scanner controls.
+This structure keeps the list manageable. Instead of one flat list of thousands of individual tiles and entities, you first choose what kind of thing you want, then find the closest example of it, then move between individual instances if there are several.
 
-The scanner interface presents a list of entities with the following information for each entry:
-- Entity name and type
-- Distance from your character
-- Direction (compass bearing)
-- Coordinates
+A concrete example: to find iron ore, switch to the Resources category, move through entries until you reach iron ore, then move through instances to find the closest patch.
+
+## Running a Scan
+
+**Run a scan:** `END`
+
+**Directional scan:** `SHIFT + END` — filters the scan to entities roughly in the direction your character is currently facing.
+
+The scanner does not update continuously. Each scan is a **snapshot** taken at that moment. Entities that move or are destroyed after the scan will still appear at their old positions until you rescan. For dynamic situations like combat or active construction, rescan frequently.
+
+The scanner runs computation in the background and may take a moment to populate after a fresh scan. After a mod update, scanner data may also reset and take a short time to rebuild — this is expected.
 
 ## Navigating the Scanner List
 
-Use directional keys to move through the scanner list. Each entry can be interacted with in several ways:
+- `CTRL + PAGEUP / PAGEDOWN` — move between **categories**
+- `PAGEUP / PAGEDOWN` — move between **entries** within the current category
+- `SHIFT + PAGEUP / PAGEDOWN` — move between **instances** of the current entry
+- `HOME` — move the cursor to the currently selected entry's location
 
-**Select entry:** Moves cursor to that entity's location
-**View details:** Get additional information about the selected entity
-**Teleport:** Combine with teleport command to jump directly to the entity
+When you move to a new entry or instance, the cursor automatically jumps to that location on the map. You can then use all normal cursor interactions — check status, open a menu, teleport — without walking there first.
 
-The scanner list persists until you rescan, allowing you to return to it multiple times.
+`HOME` also acts as a persistent reference: the scanner always remembers the last selected entry, so pressing `HOME` at any time returns the cursor to it even after you have moved the cursor elsewhere.
 
-## Scanner Filters
+## Categories
 
-The scanner can be filtered to show only specific categories of entities. This is essential when you're looking for particular things in a busy area.
+Categories are cycled with `CTRL + PAGEUP / PAGEDOWN`. The full list, in order:
 
-**Change filter category:** See [basics.md](../FactorioAccess/docs/features/basics.md) for filter controls.
+- **All** — everything
+- **Resources** — ore patches, forests, oil pools, water bodies
+- **Enemies** — biters, spitters, spawners, worms
+- **Remnants** — tree stumps, scorch marks, wreckage
+- **Production** — crafting machines, furnaces, miners, labs
+- **Logistics & Power** — belts, inserters, electric poles, pipes, roboports
+- **Containers** — chests, storage tanks
+- **Military** — turrets, walls, radar
+- **Vehicles** — cars, tanks
+- **Spidertrons**
+- **Trains** — locomotives and wagons
+- **Ghosts** — construction markers placed for robots or Kruise Kontrol
+- **Players** — other characters in multiplayer
+- **Corpses**
+- **Other**
+- **Terrain** — tile types such as water, grass, sand
 
-**Common Filter Categories:**
-- **All entities:** Shows everything
-- **Buildings:** Only player-built structures
-- **Resources:** Ore patches, trees, rocks
-- **Enemies:** Biters, spitters, spawners, worms
-- **Vehicles:** Cars, tanks, trains
-- **Power poles:** Electrical infrastructure
-- **And more:** Various other categories
+## Charting and the Access Radar
 
-Filtering is especially useful when searching for:
-- A specific machine in your factory
-- Nearest ore patches
-- Enemy bases in range
-- Your parked vehicles
+The scanner can only find entities in **charted** areas. An uncharted area is one your character has not yet explored and no radar has covered. If part of the map is uncharted, entities there simply do not appear in the scanner list, even if they would otherwise be within range.
 
-## Scanner and Charted Areas
+Walking through an area charts it as you go, but this is slow for large distances. The better solution is the **access radar**, a mod-specific building found in the crafting menu. Once powered, a single access radar will slowly chart a 1024×1024 tile area centered on itself — enough for the vast majority of playthroughs. If you need coverage beyond that, place additional radars at the edges.
 
-The scanner's effectiveness depends on whether areas are charted (explored):
+Do not confuse the access radar with the vanilla radar. The vanilla radar has a much smaller charting range. The access radar sacrifices the rapid nearby refresh of the vanilla radar in exchange for its large long-range charting capability.
 
-**Charted areas:** Full entity detection and listing
-**Uncharted areas:** No entity information until you explore them
+## Aggregate Entries
 
-**Charting methods:**
-- Walking through an area
-- Scanner auto-charts within 100 tiles
-- Radars continuously reveal and chart their surroundings
-- Team members share charting data
+The scanner does not list every tree or every water tile individually. Instead, it clusters nearby entities of the same type into aggregate entries:
 
-When using area scanning with large cursors, you can distinguish between charted and uncharted regions. Charted areas report entities or "nothing," while uncharted areas give no response.
+- **Forests** are groups of trees. Individual trees only appear as separate entries when you are within about 25 tiles of a forest.
+- **Water bodies** are clustered lake-by-lake.
+- **Ore patches** are grouped by patch. When you are within about 50 tiles of an infinite resource, individual resource tiles appear instead of the aggregate.
 
-## Common Scanner Workflows
+This keeps the list useful at all scales — you get a single "iron ore" entry pointing to the nearest patch, not thousands of individual ore tile entries.
 
-### Finding Resources
-1. Open scanner
-2. Filter to "Resources"
-3. Navigate list to find desired ore type
-4. Select entry to move cursor there
-5. Check distance with `SHIFT + K`
-6. Teleport if desired, or note coordinates
+## Scanner Latency Note
 
-### Locating a Lost Machine
-1. Open scanner
-2. Filter to "Buildings" or specific type
-3. Navigate list to find the machine
-4. Cursor automatically moves to it
-5. Check status with `RIGHT BRACKET`
+API limitations introduced in Factorio 2.0 affected scanner performance. This is a known issue being worked on. If the scanner feels slow or its data seems stale after a mod update, give it a minute to rebuild — this is expected behavior, not a bug.
 
-### Scouting Enemy Bases
-1. Open scanner
-2. Filter to "Enemies"
-3. Review distances to nearest threats
-4. Plan approach based on counts and locations
+## Further Reading
 
-### Finding Your Vehicle
-1. Open scanner
-2. Filter to "Vehicles"
-3. Select your vehicle from list
-4. Teleport or navigate to it
+- [[Mod Cursor Features]] — using the cursor to interact with scanner selections
+- [[Travel Points]] — saving locations for later without relying on the scanner
+- [[Radars and Charting]] — more detail on charting and radar coverage
+- [[Kruise Kontrol]] — automated navigation to scanner selections
 
-## Integration with Other Systems
-
-**Cursor System:** Scanner selections move the cursor, enabling all cursor interactions without walking to the location.
-
-**Teleportation:** After selecting a scanner entry, you can teleport directly there.
-
-**Travel Points:** Combine scanner with travel points to create permanent bookmarks for frequently visited scanner locations.
-
-**Kruise Kontrol:** Select a scanner entry, then activate Kruise Kontrol to have your character automatically walk/work there.
-
-## Scanner Limitations
-
-**Snapshot in time:** The scanner list doesn't update automatically. Moving entities (biters, vehicles) may have changed position since the scan.
-
-**Chart dependency:** Can only detect entities in charted areas.
-
-**Range limits:** Very distant entities may not appear depending on scanner range settings.
-
-**Performance consideration:** In very large factories, scanning may take a moment to compile the list.
-
-## Tips and Techniques
-
-**Regular rescanning:** Rescan frequently when tracking dynamic situations (combat, construction).
-
-**Combine with filters:** Use filters proactively to reduce list size in busy areas.
-
-**Mark important locations:** After finding something important with scanner, consider creating a travel point.
-
-**Factory organization:** Use scanner to audit your factory layout - filter to specific machine types to see their distribution.
-
-**Resource planning:** Periodically scan for resources to plan mining expansion before current patches deplete.
-
-## Related Pages
-
-- [[Mod Cursor Features]] - Cursor interactions with scanned entities
-- [[Travel Points]] - Creating permanent bookmarks
-- [[Radars-and-Charting]] - Extending scanner range
-- [[Kruise Kontrol]] - Automated navigation to scanned locations
-
----
-
-*For v2.0 specific scanner controls, see [basics.md](../FactorioAccess/docs/features/basics.md) in the main repository.*
+For the complete key reference, see [FA Docs: scanner.md](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/scanner.md).
