@@ -1,9 +1,3 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
-
 This page has an overview of the features of the Factorio Access Mod.
 
 [ToC]
