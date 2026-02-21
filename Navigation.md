@@ -68,11 +68,11 @@ The overview page gives a comprehensive summary while other pages get into detai
 
 - [[Travel Points]] - Fast travel system and bookmarks
 
-- [[Syntrax Language]] - Pattern recognition for belts, rails, and pipes
-
 - [[Kruise Kontrol]] - Automated character actions
 
 - [[Audio Features]] - Audio cues, alerts, and sound design
+
+- [[Syntrax Language]] - Pattern recognition for belts, rails, and pipes
 
 ---
 

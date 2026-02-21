@@ -64,11 +64,11 @@
 
 [[Travel Points]]
 
-[[Syntrax Language]]
-
 [[Kruise Kontrol]]
 
 [[Audio Features]]
+
+[[Syntrax Language]]
 
 ---
 
