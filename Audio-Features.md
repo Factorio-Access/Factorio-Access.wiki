@@ -1,157 +1,56 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 # Audio Features
 
-**TODO: This page needs to be filled with comprehensive v2.0 content.**
+Factorio Access adds several audio systems on top of Factorio's own sound design. These systems give you spatial awareness, navigation feedback, and situational alerts that substitute for information that sighted players get by looking at the screen. This page covers the mod-specific audio features. For the sonifier system and sound file details, see [[About Game Sounds]].
 
-## Overview
+## Navigation: Bump Sounds
 
-Factorio Access incorporates extensive audio design to convey spatial, mechanical, and gameplay information that is typically visual. These audio features range from spatial audio cues to specialized measurement tools, creating a rich soundscape that enables blind players to understand and navigate the game world effectively.
+When walking, three different sounds tell you how your character's movement has been affected by an obstacle:
 
-## Spatial Audio and Sound Design
+- **Slide** — plays when you are running in one direction but being deflected sideways, like sliding along a wall. Your alignment has shifted; you are no longer headed where you intended.
+- **Trip** — plays on a sharp collision, typically hitting a corner and bouncing off.
+- **Stuck** — plays when you are giving walking input but not moving at all. You are pressed against an obstacle with no room to deviate.
 
-**Content to add:**
-- How spatial audio conveys direction and distance
-- Entity-specific sounds and their meanings
-- Machine operation sounds
-- Combat audio cues
-- Environmental sounds (wind, water, terrain)
-- Volume and pitch variations for information
+The slide and trip sounds use the same cooldown so they will not overlap rapidly. The stuck alert has a slightly longer cooldown. Together, these three sounds let you navigate without counting tiles or checking coordinates constantly — you hear when your path changes.
 
-## Enemy Alert System
+## Navigation: Driving Proximity Alert
 
-The enemy alert system provides audio warnings about nearby threats:
+While driving a vehicle, the mod plays a beep when an obstacle is close ahead (or behind, when reversing). The beep is not a single threshold — it checks at multiple distances and plays more urgently the closer the nearest entity is, giving you time to steer or stop before a collision.
 
-**Alert levels:**
-- **Level 1 (100 tiles):** Low-rate marching insect sounds
-- **Higher levels (closer range):** More rapid/intense alerts
-- **Directional information:** Sound indicates enemy direction
+The alert only fires for entities the vehicle can actually collide with; infrastructure the vehicle passes through freely does not trigger it.
 
-**Content to add:**
-- Detailed alert level descriptions
-- How to interpret alert intensity
-- Combining alerts with scanner for threat assessment
-- Alert behavior in peaceful mode
-- Disabling/adjusting alert settings
+## Enemy Radar
 
-## Audio Rulers
+Nearby enemies are represented by directional spatial audio. The mod groups enemies into clusters and plays a sound at each cluster's position relative to you, panned to indicate direction. The pitch of the sound scales with the strength of the enemies in the cluster — heavier, tougher enemies produce a higher pitch. This system updates several times per second and gives you a continuous read of where threats are and roughly how dangerous they are.
 
-**Content to add:**
-- What audio rulers are and their purpose
-- How to place/activate audio rulers
-- Ruler measurement units and precision
-- Using rulers for distance estimation
-- Combining rulers with cursor for precise placement
-- Common ruler applications (belt spacing, rail distances)
-- Ruler visual indicators for mixed teams
+This is part of the broader sonifier system. See [[About Game Sounds]] for more on how sonifiers work and how to configure them.
 
-## Collision and Proximity Alerts
+## Battle Notice
 
-**Content to add:**
-- Collision warnings while walking
-- Vehicle collision alerts
-- Cliff edge warnings
-- Water boundary detection
-- Warning customization options
+When any of your structures are damaged or destroyed, a periodic alert sound plays. This is a catch-all warning that your base is under attack somewhere — it does not pinpoint the location, but it prompts you to investigate. The alert fires on a roughly five-second interval, so you will hear it shortly after combat starts even if you are elsewhere on the map.
 
-## Machine Status Sounds
+## Combat: Aim Lock Sound
 
-**Content to add:**
-- Working machine sounds
-- Idle/waiting machine sounds
-- No power/no fuel sounds
-- Blocked output sounds
-- No input materials sounds
-- How sounds vary by machine type
+When your weapon locks onto an enemy target automatically, a distinct sound plays to confirm the lock. This lets you fire with confidence without needing to verify alignment manually.
 
-## Transportation Audio
+## Train Audio
 
-**Content to add:**
-- Belt movement sounds
-- Train approach warnings
-- Vehicle engine sounds
-- Aircraft sounds (if applicable in v2.0)
-- Rail crossing alerts
+The mod includes several sounds for train situations:
 
-## Combat Audio Cues
+- A **clack** when crossing rail tiles on foot.
+- **Honking** in various situations while driving or near trains, including different honk lengths and pitches for different conditions.
+- **High and low train alerts** for proximity and signal situations.
 
-**Content to add:**
-- Weapon firing sounds
-- Bullet impact audio
-- Enemy attack sounds
-- Damage taken feedback
-- Shield recharge sounds
-- Explosion audio
+The Trains page covers which conditions trigger each of these.
 
-## Menu and Interface Audio
+## Background Feedback: Mining and Crafting
 
-**Content to add:**
-- Menu navigation sounds
-- Button press feedback
-- Warning notification sounds
-- Technology research complete
-- Achievement unlock sounds
-- Error/invalid action sounds
-
-## Construction and Building Audio
-
-**Content to add:**
-- Building placement success/failure sounds
-- Mining progress sounds
-- Construction complete sounds
-- Deconstruction sounds
-- Blueprint placement feedback
-- Rotation change sounds
-
-## Audio Customization
-
-**Content to add:**
-- Volume controls for different audio categories
-- Enabling/disabling specific audio features
-- Adjusting alert thresholds
-- Custom sound packs (if supported)
-- Balancing game audio with screen reader
-
-## Audio and Performance
-
-**Content to add:**
-- How factory size affects audio complexity
-- Managing audio in megabases
-- Audio priority system
-- Reducing audio load if needed
-- Audio settings for different playstyles
-
-## Using Audio Features Effectively
-
-**Content to add:**
-- Learning to interpret audio cues
-- Combining audio with other accessibility features
-- Audio-based troubleshooting techniques
-- Building audio awareness skills
-- Common audio patterns in factory setups
-
-## Accessibility Philosophy
-
-The audio features in Factorio Access demonstrate the principle of **information equivalence**: providing the same information through different sensory channels. Where sighted players get visual feedback, blind players receive carefully designed audio cues that convey the same essential information.
-
-This approach enables:
-- Spatial awareness through sound
-- Machine state monitoring by ear
-- Threat detection through alerts
-- Navigation using audio landmarks
-- Feedback for all player actions
+A sound plays periodically while your character is manually mining, and a separate sound plays while your crafting queue is active. These are subtle background cues that confirm ongoing activity without needing a status readout.
 
 ## Related Pages
 
-- [[About-Game-Sounds]] - Vanilla Factorio sound design
-- [[Mod Cursor Features]] - Audio feedback during cursor use
-- [[Scanner Tool]] - Audio descriptions of scanned entities
-- [[Enemies]] - Enemy alert system details
-
----
-
-*This page will be expanded with comprehensive audio feature descriptions, controls, and examples for v2.0. For current audio-related controls, see relevant sections in the main repository documentation.*
+- [[About Game Sounds]] — the sonifier system, sound file locations, and the inserter and crafting machine sonifiers
+- [[Mod Cursor Features]] — the audio ruler, which uses sound to help with alignment and positioning
+- [[Enemies]] — the enemy types you will encounter and their combat behavior
+- [[Trains]] — train-specific audio cues in context
