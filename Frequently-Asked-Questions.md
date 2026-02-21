@@ -2,6 +2,47 @@
 
 If you are new to Factorio Access, reading through the [[Home]] page first is recommended to get your bearings before diving into this page.
 
+## Table of Contents
+
+- [1. Factorio Basics](#1-factorio-basics)
+  - [1.1. What is Factorio?](#11-what-is-factorio)
+  - [1.2. How hard is it?](#12-how-hard-is-it)
+  - [1.3. Would I like it?](#13-would-i-like-it)
+  - [1.4. Do I need a powerful computer for it?](#14-do-i-need-a-powerful-computer-for-it)
+  - [1.5. Where can I buy it?](#15-where-can-i-buy-it)
+  - [1.6. When is the next Steam sale for it?](#16-when-is-the-next-steam-sale-for-it)
+  - [1.7. Is there a free demo?](#17-is-there-a-free-demo)
+  - [1.8. Which version do I need to buy?](#18-which-version-do-i-need-to-buy)
+  - [1.9. Where can I find more info about the game?](#19-where-can-i-find-more-info-about-the-game)
+- [2. Factorio Access Basics](#2-factorio-access-basics)
+  - [2.1. What is this mod?](#21-what-is-this-mod)
+  - [2.2. Is the mod free to download?](#22-is-the-mod-free-to-download)
+  - [2.3. Does the mod work on the free demo?](#23-does-the-mod-work-on-the-free-demo)
+  - [2.4. How much of the game is accessible?](#24-how-much-of-the-game-is-accessible)
+  - [2.5. How does the game feel different when you play with the mod?](#25-how-does-the-game-feel-different-when-you-play-with-the-mod)
+  - [2.6. What are the main challenges sightless players describe?](#26-what-are-the-main-challenges-sightless-players-describe)
+  - [2.7. Can I play multiplayer?](#27-can-i-play-multiplayer)
+  - [2.8. Can sighted players use the mod too?](#28-can-sighted-players-use-the-mod-too)
+  - [2.9. Can I combine this mod with other Factorio mods?](#29-can-i-combine-this-mod-with-other-factorio-mods)
+  - [2.10. Can I play the mod in different languages?](#210-can-i-play-the-mod-in-different-languages)
+- [3. Getting Set Up](#3-getting-set-up)
+  - [3.1. How do I install and launch the game and mod?](#31-how-do-i-install-and-launch-the-game-and-mod)
+  - [3.2. How should I choose a map?](#32-how-should-i-choose-a-map)
+  - [3.3. Should I play with enemies enabled?](#33-should-i-play-with-enemies-enabled)
+  - [3.4. What do I do first when I launch the map?](#34-what-do-i-do-first-when-i-launch-the-map)
+  - [3.5. How do I customize keybindings?](#35-how-do-i-customize-keybindings)
+- [4. Gameplay](#4-gameplay)
+  - [4.1. What do I do after the tutorial?](#41-what-do-i-do-after-the-tutorial)
+  - [4.2. How does the mod affect achievements?](#42-how-does-the-mod-affect-achievements)
+- [5. Getting Help & Contributing](#5-getting-help--contributing)
+  - [5.1. I found a bug. What should I do?](#51-i-found-a-bug-what-should-i-do)
+  - [5.2. The game crashed. What should I do?](#52-the-game-crashed-what-should-i-do)
+  - [5.3. Where can I get help?](#53-where-can-i-get-help)
+  - [5.4. How can I contribute to the project?](#54-how-can-i-contribute-to-the-project)
+  - [5.5. What is planned for future versions?](#55-what-is-planned-for-future-versions)
+
+---
+
 ## 1. Factorio Basics
 
 ### 1.1. What is Factorio?
