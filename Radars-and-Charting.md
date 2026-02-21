@@ -49,7 +49,7 @@ Radars are structures that reveal nearby terrain and continuously scan the surro
 
 - [[Scanner Tool]] (Mod Features) - How Scanner interacts with charted areas
 - [[Travel Points]] (Mod Features) - Navigation to charted locations
-- [[The Cursor System]] (Mod Features) - Cursor navigation benefits
+- [[Mod Cursor Features]] (Mod Features) - Cursor navigation benefits
 
 ---
 

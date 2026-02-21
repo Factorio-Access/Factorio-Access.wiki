@@ -58,7 +58,7 @@
 
 ## Mod Features
 
-[[The Cursor System]]
+[[Mod Cursor Features]]
 
 [[Scanner Tool]]
 

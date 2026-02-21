@@ -62,7 +62,7 @@ Docs (documentation) pages are main repo pages about game controls and accompany
 
 The overview page gives a comprehensive summary while other pages get into details of specific features.
 
-- [[The Cursor System]] - How the cursor works, modes, shortcuts, and building
+- [[Mod Cursor Features]] - How the cursor works, modes, shortcuts, and building
 
 - [[Scanner Tool]] - Finding entities, filters, and navigation
 

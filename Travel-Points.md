@@ -179,7 +179,7 @@ This feature, combined with the scanner and cursor systems, forms the core navig
 
 ## Related Pages
 
-- [[The Cursor System]] - Positioning cursor to create travel points
+- [[Mod Cursor Features]] - Positioning cursor to create travel points
 - [[Scanner Tool]] - Finding locations to bookmark
 - [[Kruise Kontrol]] - Automated navigation after teleporting
 

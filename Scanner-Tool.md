@@ -137,7 +137,7 @@ When using area scanning with large cursors, you can distinguish between charted
 
 ## Related Pages
 
-- [[The Cursor System]] - Cursor interactions with scanned entities
+- [[Mod Cursor Features]] - Cursor interactions with scanned entities
 - [[Travel Points]] - Creating permanent bookmarks
 - [[Radars-and-Charting]] - Extending scanner range
 - [[Kruise Kontrol]] - Automated navigation to scanned locations

@@ -148,7 +148,7 @@ This approach enables:
 ## Related Pages
 
 - [[About-Game-Sounds]] - Vanilla Factorio sound design
-- [[The Cursor System]] - Audio feedback during cursor use
+- [[Mod Cursor Features]] - Audio feedback during cursor use
 - [[Scanner Tool]] - Audio descriptions of scanned entities
 - [[Enemies]] - Enemy alert system details
 

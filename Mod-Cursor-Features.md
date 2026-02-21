@@ -4,7 +4,7 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 
 ---
 
-# The Cursor System
+# Mod Cursor Features
 
 ## Overview
 
