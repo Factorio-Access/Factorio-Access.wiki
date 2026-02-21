@@ -160,6 +160,7 @@ Using Kruise Kontrol Mode, simple bulk actions such as building over ghost marke
 
 
 # 4. Audio Menus
+
 The mod uses several audio menus as alternatives to the graphical menus. There are three broad types of audio menus: 
 
 1. Some audio menus directly correspond to specific graphical menus and can be easily mapped. Example: Menus of buildings.
@@ -175,6 +176,8 @@ In some cases, the corresponding graphical menu opens alongside an audio menu ju
 Most audio menus support searching for single keywords to find matching items or menu entries.
 
 # 5. Rails and trains
+
+NOTE: This section is partially outdated.
 
 ## Train menu
 The train menu of the mod gives information about the structure and contents and schedule of a train. In vanilla, this information can be obtained from visual observation and sidebar menus and the graphical train menu. Similarly, the train menu allows examining and editing train schedules like in the vanilla menu. 
@@ -211,6 +214,9 @@ The mod makes trains honk when you are manually driving towards a closed rail si
 The mod release packages now include the mod [Stop on Red by DaveMcW](https://mods.factorio.com/mod/stop-on-red). The mod makes manually driven trains brake when approaching closed rail signals. This serves as a safety feature, as an alternative to visual observation of signals.
 
 # 6. Roads and cars
+
+NOTE: This section is partially outdated.
+
 ## Car collision alerts
 The mod has a driving system where the object ahead of you beeps at a frequency that explains how close it is. You are able to press a key to read out its name and distance from you.
 
