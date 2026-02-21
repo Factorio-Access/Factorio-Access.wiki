@@ -4,12 +4,10 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 
 ---
 
-Note: This page is outdated.
-
-This page lists features of the Factorio Access Mod. They are unique in the sense that they do not match the vanilla gameplay. For the most part this happens because the mod is translating a visual-heavy experience into a fully-audio experience. 
+This page has an overview of the features of the Factorio Access Mod.
 
 # Core Philosophy
-The overall intent of Factorio Access is preserving the original experience as much as possible, while making changes and adding extra audio features where appropriate.
+The overall intent of Factorio Access is preserving the original experience as much as possible, while making changes and adding extra audio features where appropriate for the audio game experience without changing the game balance.
 
 Some features offer direct translation from visual info to audio info, such as audio menus that directly correlate with graphical menus. Example: Building inventory menus.
 
@@ -19,41 +17,43 @@ Some features are simply useful support features for improving the audio game ex
 
 Some features do alter the balance of the gameplay for the sake of improving the experience. Their balancing logic is discussed in the relevant sections.
 
-For a vanilla Factorio player, some of the mod features might be unfamiliar or even confusing unless you read about them. We try to add visualization to make audio features clearer in visual language.
+For a vanilla Factorio player, some of the mod features might be unfamiliar or even confusing when first encountered. We try to add visualization to make audio features clearer in visual language.
 
 # 1. General
+
 ## Custom Factorio launcher
-Factorio Access has its own Factorio launcher that uses a text-based multiple choice menu system. The launcher replaces all the graphical main menus of the game, taking on tasks such as save file management or map settings. It also interfaces the mod with custom sound effects and screen readers. Read more about the launcher in [its own page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
+Factorio Access has its own Factorio launcher that uses a text-based multiple choice menu system. The launcher replaces all the graphical main menus of the game, taking on tasks such as save file management or map settings. This is important because the original menus are not directly reachable and also use a lot of visual forms. The launcher is also the key component for relaying game data for custom sound engines and screen readers. Read more about the launcher on [its own page here](https://github.com/Factorio-Access/Factorio-Access/wiki/Launcher-Features).
 
 ## Game configuration differences
-Some of the game configuration settings need to be overwritten for the mod to work successfully. This mainly includes keybind changes and some logical settings. Additional changes include reduced graphics settings for improving mod and game performance.
+Some of the game configuration settings need to be overwritten for the mod to work successfully. This mainly includes keybind changes and some logical settings. Additional changes include optionally reducing graphics settings to improve the mod and game performance.
 
 ## Keybind changes
-Many keyboard shortcuts for opening graphical menus need to be disabled by the mod so that the keys can be used for mod features. However, the graphical menus opened by these shortcuts can still be opened using graphical buttons on the top right corner of the screen. The mod also uses the keyboard for game inputs that normally depend on the mouse, and so the mouse hardware can be ignored while playing.
+Several keybinds are changed to make room for mod features and to remove shortcuts for inaccessible graphical menus. Most significantly, character movement is done with arrow keys, while WASD are allocated to moving the mod cursor and the mouse hardware is unused. Note that for sighted players of the mod, graphical menus can still be opened from the graphical buttons on the top right corner of the screen, above the mini-map.
 
-## Mod tutorial
-The mod has its own tutorial system, which gradually introduces the game from the mod's context, explaining both mod features and vanilla features in coherence.
-
-## Extra item info
-The mod includes extended written descriptions for nearly all in-game items and structures. The feature is meant to provide the kind of information that is normally obtained through visual observation of the item and its behavior.
-
-## Object collisions
-The mod removes collisions between players and the following objects: small/medium electric poles, inserters, and pipes. Most of these structures have tiny collision boxes already but you use a lot of them and so being able to walk through them makes factory navigation much smoother. The most significant change here is for pipes, which form long continuous collision boxes. In vanilla, you have to keep maneuvering around them. This is a specific challenge that is not universally appreciated and some overhaul mods remove it. We chose to remove it too because it makes it much easier to reason with pipes.
-
-## Vanilla Mode
-This mode exists for sighted players who want to use the mod to play multiplayer with friends, but also want to keep more of the Vanilla Factorio experience. Several mod features are disabled, such as the narrator and the mod cursor.
-
-## Automated actions with Kruise Kontrol
-Kruise Kontrol is originally [a mod by Factorio developer Klonan](https://mods.factorio.com/mod/Kruise_Kontrol) that allows you to let the character do some basic actions autonomously, such as walking or driving to a specific location, or placing buildings into locations that were already marked via blueprints. Factorio Access has integrated a heavily customized version of KK as an optional feature. It offers meaningful convenience.
-
-# 2. Navigation
-## Map coordinate tracking
-The coordinate grid in Factorio is usually not explained to the player, and vanilla players typically use the map tool instead. Factorio Access uses the coordinates extensively, for giving the absolute or relative positions of objects. The origin point of the coordinate grid is the spot where you begin the game.
 
 ## The mod cursor
-The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews.
+The mod uses its own keyboard-based cursor, which can move to any tile including off-screen tiles. It substitutes every mouse-based action including entity selection in the world and creating building previews. It gets visualized with a small square that is drawn at ground level.
 
-The cursor represents the player's attention and so when you select a scanner list object or a travel list location, the cursor moves there too. Also, like the mouse pointer, the cursor holds what the player has in hand.
+The cursor represents the player's attention on the physical map. Accordingly, when you select an object from a menu list, the cursor moves over to it on the map. Similarly, an item held in hand is held at the cursor, just like with the graphical mouse pointer.
+
+In many cases the graphical mouse pointer on the screen gets bound to the mod cursor. This allows for graphics such as building previews are accurately depicted by the mod. If needed, you can middle click the mouse to unbind the mouse pointer. 
+
+## Mod tutorial
+The mod has its own in-game tutorial system, which gradually introduces the game from the mod's context, explaining both mod features and vanilla features in coherence. The tutorial is opened in game by pressing "CONTROL + T". It is a full learning resource of its own and its transcript can be found [here]().
+
+## Extra item info
+The mod includes extended written descriptions for nearly all in-game items and entities. The feature is meant to provide the kind of information that is normally obtained through visual observation of the item and its behavior. By default you can check this info by pressing "y".
+
+## Vanilla Mode
+This mode exists for sighted players who want to use the mod to play multiplayer with friends, but also want to keep more of the Vanilla Factorio experience. Several mod features are disabled, such as the narrator and the mod cursor. Accordingly, you can use the mouse easily.
+
+## Automated actions with Kruise Kontrol
+Kruise Kontrol is originally [a mod by Factorio developer Klonan](https://mods.factorio.com/mod/Kruise_Kontrol) that allows you to let the character do some basic tasks autonomously, such as walking or driving to a specific location, or placing buildings into locations that were already marked via blueprints. Factorio Access has integrated a heavily customized version of KK as an optional feature. It offers meaningful convenience across the board.
+
+# 2. Navigation
+
+## Map coordinate tracking
+The coordinate grid in Factorio is usually not explained to the player, and vanilla players typically use the map tool instead. Factorio Access uses the coordinate system extensively, for purposes like giving the absolute or relative positions of objects. The origin point of the coordinate grid is the spot where you first land on the planet.
 
 ## The scanner tool
 The scanner tool is a unique device that scans entities around the player and keeps entries of them in a navigable audio list. The scanner list can be sorted by entity category and it normally lists entities according to their distance from the player character. 
@@ -65,6 +65,9 @@ Scanning distant chunks with the scanner requires them to be charted. This can b
 
 ## Player bump and stuck alerts
 The mod gives sound cues when a running player is laterally shifted due to bumping into a small object. This lets you know that your alignment has changed. A separate sound cue plays if the character is trying to run into the side of a large object but is not moving forward.
+
+## Object collisions
+The mod removes collisions between players and the following objects: small/medium electric poles, inserters, and pipes. Most of these structures have tiny collision boxes already but you use a lot of them and so being able to walk through them makes factory navigation much smoother. The most significant change here is for pipes, which form long continuous collision boxes. In vanilla, you have to keep maneuvering around them. This is a specific challenge that is not universally appreciated and some overhaul mods remove it. We chose to remove it too because it makes it much easier to reason with pipes.
 
 ## Universal belt immunity
 This feature make players not get moved by transport belts by default, instead of achieving this using special in game equipment. This change is needed because the mod relies on the player location being constant for some of its features. Also, this feature prevents the unnecessary confusion related to being moved by a belt that you did not notice.
