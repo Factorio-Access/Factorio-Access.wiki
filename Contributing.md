@@ -11,7 +11,7 @@ You can contribute to Factorio Access in the following ways:
 3. **Helping other players:** Experienced players helping newcomers with questions on Discord is a meaningful contribution to the community.
 4. **Wiki contributions:** Wiki pages can be edited by any GitHub user who is logged in. If you spot something outdated or missing, feel free to improve it. For larger contributions, please review the wiki's philosophy on the [[Home]] page and get in touch.
 5. **Compatible mod assessment:** Reviewing and testing other Factorio mods for compatibility with Factorio Access and reporting your findings helps grow the [[Compatible Other Mods]] list for all to enjoy. See the section below for more about this.
-6. **Code contributions:**
+6. **Code contributions:** See the section below for currently sought work and important notes for all code contributors.
 7. **Translation support:** We are interested in getting help with translations but we need contributors who will be committed to it for the long term. This is further discussed in the section below about Translations.
 
 ## Reviewing Other Mods for Compatibility
@@ -50,7 +50,7 @@ The following are areas where contributions are actively sought. This list refle
 - **Mod compatibility.** Every mod is its own case, but more mods can be made more compatible. If a mod has custom logic, it may need custom accessibility logic. What is needed where becomes clearer as more people test more mods.
 - **Visualization features.** Visualization is valuable for partially sighted players and for sighted audiences watching blind players stream. However, visualization code must be non-invasive and self-contained (or at least easy to disable) because maintainers are not always sighted and cannot be relied upon to catch regressions in visual features.
 
-If any of these align with your interests and skills, we would like to hear from you. If you would like to help with other items on our GitHub Issues list or if you have other ideas, please get in touch BEFORE you start coding. All code contributors should consider the important notes below.
+If any of these align with your interests and skills, we would like to hear from you. If you would like to help with other items on our GitHub Issues list or if you have other ideas, please get in touch ***before*** you start coding. All code contributors should consider the important notes below.
 
 ### Important Notes
 
@@ -66,4 +66,4 @@ The full contributing guidelines, including setup instructions, code standards, 
 
 ## Translations
 
-Factorio itself supports many languages and we are interested in the mod supporting languages other than English. In its earlier iterations, the mod had many hardcoded strings rather than localizable ones but meaningful progress has been made to make the mod localizable. However, this mod has a LOT of custom text in its locale files, in the tutorial, and elsewhere. With so much text to maintain, we are subject to a critical mass problem: We can only maintain a language if speakers of that language are perpetually willing to contribute and stay in sync with mod development AND support. This would be feasible for very few languages. With the above concern in mind, we still welcome contributions to the locale files because any critical mass needs to start somewhere. If you are willing to contribute to translation efforts while weighing these considerations, please get in touch.
+Factorio itself supports many languages and we are interested in the mod supporting languages other than English. In its earlier iterations, the mod had many hardcoded strings rather than localizable ones but meaningful progress has been made to make the mod localizable. However, this mod has a ***lot*** of custom text in its locale files, in the tutorial, and elsewhere. With so much text to maintain, we are subject to a critical mass problem: We can only maintain a language if speakers of that language are perpetually willing to contribute and stay in sync with mod development ***and*** support. This would be feasible for very few languages. With the above concern in mind, we still welcome contributions to the locale files because any critical mass needs to start somewhere. If you are willing to contribute to translation efforts while weighing these considerations, please get in touch.
