@@ -16,6 +16,8 @@ NOTE: For other mods to be compatible with Factorio Access, they first need to b
   - [Pacifist](#pacifist)
   - [Void Chest Plus](#void-chest-plus)
   - [Whistle Stop Factories](#whistle-stop-factories)
+- [Outdated Compatible Mods](#outdated-compatible-mods)
+- [Incompatible Mods](#incompatible-mods)
 - [Other Mods](#other-mods)
 - [How to install a compatible mod](#how-to-install-a-compatible-mod)
 - [How to disable or remove a mod](#how-to-disable-or-remove-a-mod)
@@ -68,6 +70,12 @@ These mods used to be compatible with Factorio Access but are currently not beca
 ### Basic Seablock
 [Basic Sea Block](https://mods.factorio.com/mod/BasicSeaBlock-new). By kuhave.
 Seablock is a scenario where you start on a tiny island in the middle of the sea and you build everything out of seawater, except for a handful of machines on hand to get you started. In this basic version, landfill is relatively cheap and with seawater you can grow algae to provide wood or filter out basic ores for smelting. Apart from these changes the vanilla gameplay is the same. While this mod is standalone and is fully compatible with Factorio Access, the most popular version of the Seablock is the [Official Sea Block Pack](https://mods.factorio.com/mod/SeaBlockMetaPack) by Trainwreck. This popular version uses a large combination of mods by Bob and Angel, and it has not been tested for full compatibility.
+
+## Incompatible Mods
+
+These mods were tested and found to not be compatible because a significant amount of extra work is needed for it.
+
+(The list is empty right now)
 
 ## Other Mods
 Interested about another mod? You can download and install it from the mod portal to test it. Please then let us know about it on our [Discord server](https://discord.gg/5EbxnhN5Zp). If the mod is compatible or can be made compatible, we can work on it and add it to this list.
