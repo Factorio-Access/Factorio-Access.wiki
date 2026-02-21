@@ -1,16 +1,13 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
-
 # Launcher Features
 
 Factorio Access uses its own launcher for managing the game and individual save files. This is because the official graphical game menus have limited OCR access because many parts rely on graphical features such as sliders or icons. The launcher is being improved alongside mod development and has a number of features itself. These are explained on this page in detail. The launcher repository is [linked here](https://github.com/Factorio-Access/Factorio-Access-Launcher).
 
+**NOTE:** This page is partially outdated and may be missing information about newer launcher features.
+
 ## Table of Contents
 
 - [Game configuration](#game-configuration)
+- [Full list of configuration changes](#full-list-of-configuration-changes)
 - [Creating a new game](#creating-a-new-game)
 - [Continuing a singleplayer game](#continuing-a-singleplayer-game)
 - [Multiplayer game setup](#multiplayer-game-setup)
@@ -27,10 +24,13 @@ You can also edit the config file yourself line by line using a text editor such
 
 If you want to change keybinds, you can find the appropriate line in the config file. A valid keybind may include only one key, with the exception of also including modifier keys such as `CONTROL` or `SHIFT` or `ALT`. The list of keys can be found on [this official wiki page](https://wiki.factorio.com/Prototype/CustomInput#Mandatory_properties) by expanding the table that begins with the line "These names are available for the normal keys".
 
-### Full list of configuration changes, as of update 0.10.1
+## Full list of configuration changes
+
+**NOTE:** This list is for update 0.10.1 and is partially outdated.
+
 Note: This section is formatted to match the config ini file of the game. The words inside square brackets are settings category names. Lines with semicolons are comments about the settings changes being made or suggested. The lines with equals signs are the settings being overwritten with the recommended values. Some of these changes are optional, and so you can decide for each case separately.
 
-#### [other]
+### [other]
 
 <details>
 <summary>Show settings</summary>
@@ -50,7 +50,7 @@ enable-new-mods=true
 
 Note: With the recent addition of the ability to toggle mods on or off from the launcher, this setting be set to false in future updates, making things easier for players with lots of mods installed.
 
-#### [interface]
+### [interface]
 
 <details>
 <summary>Show settings</summary>
@@ -74,7 +74,7 @@ enable-recipe-notifications=false
 
 </details>
 
-#### [controls]
+### [controls]
 
 <details>
 <summary>Show settings</summary>
@@ -152,7 +152,7 @@ build-ghost-alternative=SHIFT + LEFTBRACKET
 
 </details>
 
-#### [sound]
+### [sound]
 
 <details>
 <summary>Show settings</summary>
@@ -171,7 +171,7 @@ zoom-volume-coefficient=0.0000
 
 </details>
 
-#### [graphics]
+### [graphics]
 
 <details>
 <summary>Show settings</summary>
