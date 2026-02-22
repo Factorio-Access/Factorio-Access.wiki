@@ -1,5 +1,3 @@
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
 # Furnaces
 
 Furnaces process raw ores into usable metal plates and other refined materials. You place an ore and a fuel into a furnace and it produces plates after a few seconds. This is one of the first production steps you set up, and it stays central to your factory throughout the game.
@@ -16,7 +14,7 @@ All burner machines share the same fuel rules:
 
 ## Stone furnace
 
-The stone furnace is the first furnace you have access to. It is a 2 by 2 building that takes a fuel item and a smeltable ore and outputs a plate. It holds up to one stack of each. You can use inserters to feed in fuel and ore automatically, and a separate inserter on the output side to pull out the finished plates. Inserters cannot remove fuel or unprocessed ore from a furnace.
+The stone furnace is the first furnace you have access to. It is a 2 by 2 building that takes a fuel item and a smeltable ore and outputs a plate. It holds up to one stack of each. You can use inserters to feed in fuel and ore automatically, and a separate inserter to pull out the finished plates. Inserters cannot remove fuel or unprocessed ore from a furnace.
 
 Stone furnaces also appear as an ingredient in several early crafting recipes, so it is worth keeping a supply of them handy.
 
@@ -26,8 +24,8 @@ The steel furnace is the same size and works the same way as the stone furnace, 
 
 ## Electric furnace
 
-The electric furnace runs on electricity rather than solid fuel, which means no fuel inserter and no fuel belt. This simplifies your smelting layout considerably. It is a 3 by 3 building and also runs at twice the speed of a stone furnace.
+The electric furnace runs on electricity rather than solid fuel, which means no fuel inserter and no fuel belt needed. This simplifies your smelting layout considerably. It is a 3 by 3 building and also runs at twice the speed of a stone furnace.
 
 Its more significant advantage is compatibility with modules and beacons, which become available with advanced research. These allow you to push furnace speed and efficiency well beyond what burner furnaces can achieve. For large-scale late-game smelting, the electric furnace is the standard choice.
 
-[[Home]] | See also: [[Mining]] | [[Natural Resources]] | [[Chests]]
+[[Home]] | See also: [[Mining]] | [[Natural Resources]] | [[Chests]] | [[Modules]]
