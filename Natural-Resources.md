@@ -1,12 +1,14 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 # Natural Resources
 
-Resources that you can collect on Nauvis include wood from trees, water from lakes, stone and coal and various metal ores from appropriate ore patches, and oil from pools. Also, sunlight can be used to generate power.
+Resources that you can collect on Nauvis include wood from trees, water from rivers and coasts, stone and coal from rocks or ore patches, metal ores like iron and copper from concentrated patches, and oil from exposed wells. Dirt from the ground has no significant use because it has low concentrations of minerals.
+
+Cutting trees can be done with a hand axe manually, or by mobile robots. Mining ores and rocks can also be done manually, although dedicated mobile robots or drilling machines are far more efficient. See the page for [[Mining]] for more on this.
+
+Collecting significant amounts of water is only feasible with offshore pumps placed at coasts. Collecting oil is only feasible by building dedicated pumpjacks. Water and oil pumps never completely run out, although oil pump yield eventually reduces to trickles.
+
+The resources of Nauvis present various means for generating electric power. Sunlight is the most straightforward option but requires manufacturing fairly complex components. Steam power is the simplest; water boilers can be fueled with wood, coal, or oil products. Uranium patches suggest a possible pathway for nuclear power.
 
 ---
 
@@ -60,4 +62,4 @@ Trees can be found alone or in groups of varying sizes. They absorb the pollutio
 
 ---
 
-[Return to Home](Home) | See also: [[Planet Nauvis]] | [[Mining]] | [[Smelting]]
+[[Home]] | See also: [[Planet Nauvis]] | [[Mining]] | [[Smelting]]

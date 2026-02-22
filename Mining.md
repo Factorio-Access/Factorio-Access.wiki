@@ -33,4 +33,4 @@ The purpose of this tool is to speed up the manual deconstruction of a large fac
 
 ---
 
-[Return to Home](Home) | See also: [[Natural Resources]] | [[Smelting]]
+[[Home]] | See also: [[Natural Resources]] | [[Smelting]]

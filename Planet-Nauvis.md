@@ -1,9 +1,3 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
-
 # Planet Nauvis
 
 Nauvis is where you crash land at the start of the game. It is vaguely similar to Earth in its gravity and its geography. It has no significantly large moons and it is part of a solar system with a handful of other planets and a high concentration of asteroids everywhere, which would help explain your crash landing.
@@ -34,14 +28,4 @@ You can fill in water bodies one tile at a time with landfill, although this req
 
 Cliffs can be found around the world. They usually span across multiple tiles. They can form small walls, long ridges, and even pits or plateaus. Cliffs cannot be crossed unless you are flying, and this makes them natural barriers that can be annoying or useful depending on your strategy. You cannot mine cliffs but they can be collapsed into gentle slopes by using specialized explosives.
 
-## Collecting Resources
-
-Resources that you can collect include wood from trees, and water from rivers and coasts. Dirt from the ground has no significant use because it has low concentrations of minerals. Workable stone and usable coal can instead be found in huge rocks or in patches of deposits. Similarly, metal ores like iron and copper ore can be found in meaningful quantities only in concentrated patches. Resource patches can be mined, and oil can be drawn from the exposed wells.
-
-Cutting trees can be done with a hand axe manually, while also it seems like something that can be done by mobile robots too. Mining ores and rocks can also be done manually, although once again, dedicated mobile robots or drilling machines would be far more efficient at it. See the page for [[Mining]] for more info on this.
-
-Collecting significant amounts of water is only feasible with offshore pumps that need to be placed at coasts. Similarly, collecting oil is only feasible by building dedicated pumpjacks. Water and oil pumps seemingly never run out of resources to collect, although oil pump yield eventually reduces to trickles.
-
-The resources on Nauvis present various means for generating electric power. The sunlight is the most straightforward option to collect but it requires manufacturing fairly complex components. Meanwhile, steam power is the simplest option; water boilers can be fueled with wood or coal or oil products. Notably, there also are uranium patches, suggesting a possible pathway for setting up nuclear power.
-
-[Return to Home](Home) | See also: [[Mining]]
+[[Home]] | See also: [[Natural Resources]] | [[Mining]]
