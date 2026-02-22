@@ -1,6 +1,10 @@
 # Transport Belt Basics
 
-Transport belts are single-tile conveyor machines that require no energy. They run in one direction when placed and face four directions. Units placed end-to-end form seamless segments of any length, and segments can turn corners and loop back on themselves. Every belt has two independent lanes, allowing two different items to travel side by side without interacting.
+Transport belts are machines for automating the transport the items across the land. Each belt is made up of single-tile-sized belt units. A belt unit can face any of the four cardinal directions and it moves items on it towards the direction it faces, with items stopping at the end of the belt if they have nowhere to go. Multiple belt units can get placed end-to-end to create longer belts that can snake around the factory as you please. Weaving multiple long belts around the factory can create messy belt networks affectionately known by the Factorio community as belt spaghetti. 
+
+Belts require no power source and they work with constant speed and predictable rules, making them satisfying to work with. If you stick to having only one type of item per belt, then things are pretty simple: The item goes where the belt goes, no questions asked.
+
+Things get more complex when thinking about carrying multiple item types on the same belt, which makes it important to think about the lanes. Even tough a belt unit is a single tile wide, it has two lanes on it, with one on the left side and the other on the right with respect to the direction of travel. 
 
 ## Belt tiers
 
