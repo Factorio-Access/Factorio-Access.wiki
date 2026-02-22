@@ -1,19 +1,43 @@
-# Under Construction
+# Inserters
 
-This page is being updated for Factorio Access v2.0 and may be incomplete.
+Inserters are single-tile robotic arms that move items automatically. They swing back and forth, taking from the tile in front and placing on the tile behind. They face four directions and can interact with machines, chests, and transport belts, making them essential for nearly all automated production.
 
----
+## Basics
 
-Inserters are single-tile machines that can take and place items automatically. They are essentially robotic arms with grippers and they operate by swinging back and forth. They can face four directions. Every inserter takes from only the tile in front of it and places only on the tile behind it. The only exception to this is the long-handed inserter, which takes from exactly 2 tiles ahead and places on the tile exactly 2 behind it. Inserters can take from or place into any machine, as well as transport belts and chests, which makes them essential for nearly all automated systems.  Most inserters can hold only one item at a time but with technology upgrades the base capacity can reach three items. All inserters work using electricity, with the important exception of burner inserters.
+All inserters except burner inserters run on electricity. Most hold one item at a time, though technology upgrades can raise the base hand capacity to three items.
 
-Inserters are particularly useful for moving items between machines and chests. In addition, they are great for moving items on and off of transport belts. When an inserter takes from a transport belt, it prefers the closer lane but it can take from both. When an inserter places onto a transport belt, it can only place onto the further lane, even if the nearby line is empty. 
+When taking from a transport belt, an inserter prefers the closer lane but can draw from both. When placing onto a belt, it can only place onto the further lane, even if the near lane is empty. Slower inserters may fail to catch items on fast-moving belts or around corners. As a rule: burner inserters are too slow for fast belts, regular inserters handle most situations, and fast inserters can keep up with any belt speed.
 
-Note that slower inserters are sometimes not fast enough to catch items that are moving on faster transport belts, or items going around corners. Generally, burner inserters are too slow for faster belts, regular inserters are good in most cases, and fast inserters can catch up with any belts.
+## Inserter logic
 
-# Inserter logic
-Usually an inserter automatically picks up only the items that are relevant to its destination machine. For example, an inserter feeding a lab will only pick up science packs. Furthermore, inserters deliberately stop after placing only a handful of items into their destination machines so that the other items can remain at the source tile (like on a belt or in a chest) so that these items can be used elsewhere. This restriction does not apply to filling and/or emptying chests and/or belts to each other, so that you can do things like emptying a chest completely onto a belt. If there are multiple inserters taking from the same source tile, they will usually take turns in picking up items so that the source is equally shared.
+Inserters automatically filter to items relevant to their destination machine. An inserter feeding a lab will only pick up science packs, for example. They also stop after placing a small number of items, leaving the remainder available for other machines drawing from the same source. When multiple inserters share a source, they take turns so the source is distributed evenly.
 
-# Burner inserter
-Burner inserters (grey) use burner fuels to move and they can automatically refuel themselves if they pick up a burner fuel from a belt or a chest while their fuel level is low. Note that they cannot take fuel out of other burner devices to refuel themselves. To quantify their fuel consumption rate, one piece of coal provides enough energy for fifty seven inserter operations. When newly placed, burner inserters begin operating with a tiny amount of free energy inside them. Meanwhile, the problem of having to constantly refuel burner inserters makes it difficult to use them at large scales unless they are moving burner fuels. An ideal place to use them is when feeding coal to boilers or refueling burner mining drills that produce coal. They are the slowest of all inserters and they are not fuel efficient when compared to electrical inserters.
+This handful limit does not apply when transferring between chests or between a chest and a belt, so you can fully empty a chest onto a belt without restriction.
 
+## Filtering
 
+Any inserter can be configured with item filters. In whitelist mode, you define up to five filter slots and the inserter will only pick up those items. In blacklist mode, it picks up everything except the filtered items.
+
+## Burner inserter
+
+Burner inserters are the earliest available inserter and run on solid fuel. They can refuel themselves by picking up fuel from a belt or chest when their fuel level is low, but they cannot draw fuel from other burner machines. One piece of coal provides enough energy for 57 inserter operations. When first placed, they start with a small free energy charge.
+
+Their constant fuel demand makes them impractical at scale unless they are already moving fuel. Their ideal uses are feeding coal to boilers and refueling coal-producing burner mining drills. They are the slowest inserter type and the least energy-efficient compared to electric alternatives.
+
+## Regular inserter
+
+The regular inserter is the standard electric inserter and the most widely used. It is faster than the burner inserter and far more energy-efficient. It is also an ingredient in the crafting recipe for every other electric inserter. Regular inserters are fast enough for most early-game assembler recipes and can keep up with fast transport belts.
+
+## Long-handed inserter
+
+The long-handed inserter operates at regular speed but with extended reach. Instead of taking from the tile directly in front, it takes from the second tile ahead and places on the second tile behind, skipping the nearest tiles entirely. This makes it useful for feeding machines surrounded by multiple ingredient belts without interference. It benefits from hand capacity upgrades but has no special variants.
+
+## Fast inserter
+
+Fast inserters are unlocked with automation science and handle any belt speed. They resupply machines quickly enough for most mid-game demands. As an alternative to fast inserters, two regular inserters placed side by side can approximate the same throughput at lower research cost.
+
+## Bulk inserter
+
+Bulk inserters are unlocked with logistics science and are both fast and high-capacity. They start with a hand capacity of two items, which can be increased to twelve through subsequent research. They are the right choice for high-throughput applications such as loading and unloading trains.
+
+[[Home]] | See also: [[Transport Belts]] | [[Chests]] | [[Furnaces]]
