@@ -4,7 +4,7 @@ Transport belts are machines for automating the transport the items across the l
 
 Belts require no power source and they work with constant speed and predictable rules, making them satisfying to work with. If you stick to having only one type of item per belt, then things are pretty simple: The item goes where the belt goes, no questions asked.
 
-Things get more complex when thinking about carrying multiple item types on the same belt, which makes it important to think about the lanes. Even tough a belt unit is a single tile wide, it has two lanes on it, with one on the left side and the other on the right with respect to the direction of travel. 
+Things get more complex when thinking about carrying multiple item types on the same belt, which makes it important to think about the lanes. Even though a belt unit is a single tile wide, it has two lanes on it, with one on the left side and the other on the right with respect to the direction of travel.
 
 ## Belt tiers
 
@@ -48,6 +48,6 @@ For corners and sideloading junctions, cursor mode gives you more precise contro
 
 ## Beyond the basics
 
-Belts on their own handle one-to-one and many-to-one transport well — moving ore from drills to furnaces, feeding an assembler from a chest, routing items across your factory. As your production grows, you will unlock underground belts and splitters, which open up more complex belt systems: crossing belts without mixing them, splitting one supply line into several, balancing flow across parallel lines, and sorting mixed belts by item type. These are covered on the [[Transport Belt Systems]] page. If your factory ever ends up with belts going all over the place without any particular alignment, the popular term for that is "belt spaghetti".
+Belts on their own handle one-to-one and many-to-one transport well — moving ore from drills to furnaces, feeding an assembler from a chest, routing items across your factory. As your production grows, you will unlock underground belts and splitters, which open up more complex belt systems: crossing belts without mixing them, splitting one supply line into several, balancing flow across parallel lines, and sorting mixed belts by item type. These are covered on the [[Transport Belt Systems]] page.
 
 [[Home]] | See also: [[Transport Belt Systems]] | [[Inserters]]
