@@ -24,9 +24,9 @@ Belt corners are worth noting here: when a belt turns, both lanes travel around 
 
 ## Sideloading
 
-When a belt segment ends at the side of another belt's middle section rather than its end, it sideloads onto it. Both lanes of the pouring belt empty onto the single nearer lane of the receiving belt, mixing their contents. This also halves the effective throughput of the receiving belt because two lanes are being forced into one.
+When a belt segment ends at the side of another belt's middle section rather than its end, it sideloads onto it. Both lanes of the pouring belt empty onto the single nearer lane of the receiving belt, mixing the contents of two lanes into one. This also halves the effective throughput of the receiving belt because two lanes are being forced into one.
 
-The exception is a safe merge junction: if a belt unit is being sideloaded from both sides simultaneously and has no belt feeding it from behind, each pouring belt hits a different lane. The lanes do not mix.
+If you are going to merge two belts, sideloading one belt onto the other is generally not advantageous because of the mixing problems described above. The recommended solution is to create a safe merge junction and a third belt: If both belts sideload onto the same tile from opposite sides, onto a belt unit that is perpendicular to both, then you get a safe merge junction, which is when the opposing belts load onto the opposing lanes and the contents of the two lanes do not mix.
 
 ## Item type strategy
 
