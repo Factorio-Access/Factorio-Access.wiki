@@ -4,7 +4,15 @@
 
 Furnaces process raw ores into usable metal plates and other refined materials. You place an ore and a fuel into a furnace and it produces plates after a few seconds. This is one of the first production steps you set up, and it stays central to your factory throughout the game.
 
-The stone and steel furnaces are burner machines, meaning they run on solid fuel. All burner machines share the same fuel rules: they accept wood, coal, and various processed fuels such as solid fuel, with higher-quality fuels lasting proportionally longer. A burner machine pauses burning when it has nothing to do, so fuel is never wasted while it sits idle — the exception being if you pick up the machine while it still has a partially consumed fuel item inside.
+## Furnaces as burner machines
+
+The stone and steel furnaces are burner machines, meaning they run on solid fuel types. The group of burner machines also includes boilers, burner inserters, cars, and locomotives. 
+
+All burner machines share the same fuel rules: 
+
+- They accept wood, coal, and various processed fuels such as solid fuel, with higher-quality fuels lasting proportionally longer.
+- A burner machine pauses burning when it has nothing to do, so fuel is never wasted while it sits idle. 
+- Half burned fuels are lost if you pick up the machine.
 
 ## Stone furnace
 
