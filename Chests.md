@@ -6,7 +6,7 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 
 # Chests
 
-Chests are 1 by 1 crate-like entities that have no specific rotation. They provide the option to store items at a fixed location. Wooden chests have 16 storage slots, iron chests have 32 storage slots, and steel chests and their upgraded versions all have 48 storage slots. Like with the engineer's inventory, each slot in a chest can hold a partial or full stack of any item. Items can be added or removed from a chest either manually, or using any type of inserter that is next to the chest. In addition, mining drills can directly drop ores into chests located in front of their output chutes.
+Chests are 1 by 1 cubic boxes that have no specific rotation. They let you store items at a fixed location. Wooden chests have 16 storage slots, iron chests have 32 storage slots, and steel chests and their upgraded versions all have 48 storage slots. Like with the engineer's inventory, each slot in a chest can hold a partial or full stack of any item. Items can be added or removed from a chest either manually, or using any type of inserter that is next to the chest. In addition, mining drills can directly drop ores into chests located in front of their output chutes.
 
 Chests cannot be moved until they are picked up and they can only be picked up when empty. If you attempt to pick up a chest with items, the items in it will be transferred to you inventory first, but if your inventory fills you'll be unable to pick it up. If a chest is destroyed, all the items inside are lost.
 
