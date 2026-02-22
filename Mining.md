@@ -1,5 +1,3 @@
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
 # Mining
 
 Mining is how you collect resources and clear the landscape. It ranges from tapping a single ore by hand to running fields of automated drills. This page covers all four approaches.
