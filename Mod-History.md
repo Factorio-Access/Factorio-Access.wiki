@@ -4,7 +4,7 @@ Factorio Access has grown from a personal accessibility experiment into a polish
 
 ## Alpha Phase (Crimso's Repository)
 
-Development during the alpha phase began with Crimso and established the core architecture of the mod. Versions progressed from `0.0.2` through the early `0.x` series, introducing foundational features such as the mod cursor and the scanner tool. Several contributors assisted during the early weeks of rapid development, such as Eph assisting very substantially with the launcher.
+Development during the alpha phase began with Crimso who established the core architecture of the mod in the summer of 2022. Versions progressed from `0.0.2` through the early `0.x` series, introducing foundational features such as the mod cursor and the scanner tool. Several contributors assisted during the early weeks of rapid development, such as Eph assisting very substantially with the launcher.
 
 The original repository eventually went on pause, but the work done there became the foundation for everything that followed.
 
@@ -16,7 +16,7 @@ A landmark moment came in **January 2024**, when dzsoker023 became the first bli
 
 ## Factorio 2.0 Migration (camlorn (ahicks) and v0.16)
 
-When Factorio 2.0 was released in late 2024, it introduced breaking changes that required significant mod rework. Developer and longtime player camlorn (ahicks) took on the lead role in the effort to bring Factorio Access up to compatibility, beginning work on version `0.16`. Beyond compatibility fixes, this phase included major code quality overhauls and experience improvements across the board. Development during this phase also became heavily assisted by Claude Code starting in late 2025.
+When Factorio 2.0 was released in late 2024, it introduced breaking changes that required significant mod rework. Developer and longtime player camlorn (ahicks) took on the lead role in the effort to bring Factorio Access up to compatibility, beginning work on version `0.16`. Beyond compatibility fixes, this phase included major code quality overhauls and experience improvements across the board. Development during this phase also became heavily assisted by Claude Code starting in the summer of 2025.
 
 The Factorio 2.0 compatible version of Factorio Access was officially released in **early 2026**.
 
