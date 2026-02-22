@@ -1,5 +1,3 @@
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
 # Natural Resources
 
 Resources that you can collect on Nauvis include wood from trees, water from rivers and coasts, stone and coal from rocks or ore patches, metal ores like iron and copper from concentrated patches, and oil from exposed wells. Dirt from the ground has no significant use because it has low concentrations of minerals.
