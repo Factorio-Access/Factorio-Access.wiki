@@ -23,13 +23,13 @@ The natural resources on Nauvis also present various means for generating electr
 These resources are found on Nauvis in vanilla Factorio's base game:
 
 - **Water** - The source of life, steam power, and chemical goodness.
-- **Wood** - A material made by trees. It is fairly durable, and can be used as a fuel.
+- **Wood** - A basic fuel and crafting material, obtained by cutting trees.
 - **Coal** - The product of plant material being naturally compacted and decayed over thousands of years. Useful as fuel source of a chemical agent.
 - **Oil** - A mixture of organic materials being naturally compacted and decayed over thousands of years. It can be separated into various chemicals and fuels.
 - **Stone** - A durable natural building material and insulator.
 - **Iron** - A versatile metal that can be further refined into steel. Both are great for making durable machines.
 - **Copper** - A soft metal that is a good electrical conductor.
-- **Uranium** - A heavy radioactive metal that is not too dangerous unless enriched, which makes it capable of rapid decay, releasing lots of energy.
+- **Uranium** - A heavy radioactive metal that requires special extraction and processing techniques. It is not too dangerous on its own but it yields immense amounts of energy and formidable weapons.
 
 ### Space Age Resources
 
