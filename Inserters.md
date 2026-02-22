@@ -43,7 +43,7 @@ Long handed inserters are useful in complex assembly lines. For example, if you 
 
 ## Fast inserter
 
-Fast inserters are unlocked with automation science technology. They are identical to regular inserters except for working much faster. This makes them preferred for operations that require transferring a lot of items fast, such as when loading trains or crafting lots of copper wire very quickly. Fast inserters can keep up with even the fastet belts.
+Fast inserters are unlocked with automation science technology. They are identical to regular inserters except for working much faster. This makes them preferred for operations that require transferring a lot of items fast, such as when loading trains or crafting lots of copper wire very quickly. Fast inserters can keep up with even the fastest belts.
 
 Not every task requires a fast inserter, and if there is instead space to place multiple regular inserters, this might be a more efficient alternative.
 
