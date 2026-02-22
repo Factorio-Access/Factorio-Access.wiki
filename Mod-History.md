@@ -26,6 +26,8 @@ Thanks to Crimso and the early contributors for starting the project and proving
 
 Beyond the core team, many thanks go to the Discord community, both new and returning members who have been helpful and friendly throughout. Valuable contributions have come from playtesters, help and support regulars, feedback providers, and generally enthusiastic members who motivated us in our work.
 
+Thanks to SightlessKombat on YouTube who reviewed and presented the mod in its early days, helping greatly to kindle the community.
+
 Thanks to our contributors over the years as listed in our [main repo insights](https://github.com/Factorio-Access/FactorioAccess/graphs/contributors) and [launcher repo insights](https://github.com/Factorio-Access/Factorio-Access-Launcher/graphs/contributors), including ParadoxiKat, dzsoker023, alex19EP, MyNameisTrez, BlindGuyNW, ctoth, danielw97, ip3rfra, and mzanm.
 
 Thanks to Factorio developers Bilka and co. who not only accommodated our API requests but have actively asked how they can further assist. And of course, thanks to Wube Software for building Factorio with its extensive modding API in mind, which made all of this possible.
