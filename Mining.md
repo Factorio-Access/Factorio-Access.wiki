@@ -23,7 +23,7 @@ The two planner tools are:
 
 Kruise Kontrol integrates with both tools. Point the cursor at a deconstruction-marked object and activate KK, and your character will run around and manually mine all marked objects in the area. Point it at a ghost and activate KK, and your character will run around placing buildings from your inventory onto every ghost it can fill — useful before you have construction robots to do this automatically. See the [[Kruise Kontrol]] page for details.
 
-To instantly clear all ghost entities within 100 tiles, press `CTRL + SHIFT + X`. This is specifically for blueprint ghosts and is covered further on the [[Blueprints]] page.
+To instantly clear all ghost entities within 100 tiles, press `CTRL + SHIFT + X`. This is specifically for blueprint ghosts and is covered further on the [[Blueprints and Planners]] page.
 
 ## Mining drills
 
