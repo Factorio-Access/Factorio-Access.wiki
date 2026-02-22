@@ -6,23 +6,31 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 
 # Planet Nauvis
 
+Nauvis is where you crash land at the start of the game. It is vaguely similar to Earth in its gravity and its geography. It has no significantly large moons and it is part of a solar system with a handful of other planets and a high concentration of asteroids everywhere, which would help explain your crash landing.
+
 ## Geography of Nauvis
 
-Nauvis is a planet vaguely similar to Earth, but with more land than sea. Days on Nauvis are 7 minutes long, with about 4 minutes of strong sunshine at mid day and around 1 minute of complete darkness at mid night. There are sparse clouds in the sky but it never rains heavily. There are large lakes across the land and some elevation changes involving cliffs, but no mountains or rivers. The land is covered in cliffs, rocks, trees, open areas of all sizes, and some areas with exposed ores or oil pools.
+While Nauvis has significant water bodies like Earth does, it has more land than sea. Days on Nauvis are 7 minutes long, with about 4 minutes of strong sunshine at mid day and around 1 minute of complete darkness at mid night. There are sparse clouds in the sky but it never rains heavily. There are various rivers, lakes, and small seas that are pretty calm. The landscape ranges between dry deserts and wet grasslands, with plain dirt in between. There are hills and valleys that consist of gentle slopes you can even build on or sharp cliffs you can't even walk on (and nothing in between). The landscape is pretty smooth for the most part, but you can run into large rocks often, and more interestingly, you can find patches of concentrated metal deposits and oil wells spread out across the surface.
 
-There are desert regions and grassy forest regions as well as dirt areas in between them. The plant life includes grass and various kinds of shrubs and trees. Animals include fish swimming in the lakes, and also enemy creatures, which resemble giant insects and worms. The creatures build groups of circular hives across the land. They busy around their hives and sometimes they remove trees to build more hives, but they usually keep to themselves unless you disturb them. If the planet happens to be peaceful, the creatures will not harm you at all unless you attack them first.
+The flora of Nauvis includes various kinds of grasses, shrubs, and trees. Trees form groups from small clumps to dense forests, and they are found predominantly in the wetter areas.
 
-You are able to significantly modify the landscape across the planet by mining the ores, cutting the trees, and removing or covering the other features when you have the tools and resources to do so. Be aware that the creatures may not particularly appreciate this.
+The fauna of Nauvis includes striped green fish that slowly wander in the water bodies, and various tiny creatures that do not attract much attention. However, one can also find hives of large insects, often in groups, spread out in several colonies across the world. These insects are often hostile, depending on the rules of the land. Some of them can spit acid. Some larger worm-like ones can borrow into the ground but do not move much. Most of them have large pincers that can wear down even rocks with persistent biting. This trait has lead many to refer to the large insect groups as "the biters".
+
+As you spend time on Nauvis, you are able to significantly modify the landscape by mining the rocks and ores, cutting the trees, fighting the biters, and paving over the ground with stone and concrete. The machines you build often pollute the landscape but how intensely this happens can shape the world. Heavy pollution can cause the trees to wither and die, the water to turn murky, and the biters to get rather cross with you.
 
 ## Terrain tiles
 
-Individual terrain tiles might be areas of grass, areas of sand/desert, or areas of dirt. Grass and sand are almost never adjacent to each other, and they instead have gradients of various dirt types in between. The most sandy dirt is Dirt 1 and the most grassy dirt is Dirt 7 and values in between are in between. Meanwhile, the most sparse grass is Grass 4 and the most lush grass is Grass 1. This knowledge can help with navigation. For example, if you know you have mostly sand to the east and mostly grass to the west, the current dirt or grass number under you can give you a sense of where you are in between the two regions.
+The terrain can be described using individual square tiles that are about a meter in size. This helps with navigation and also standardization in building placement. 
 
-You can also pave over the terrain with tiles of stone bricks or various kinds of concrete. Check [[Paved Paths]] for more about this.
+Individual tiles might be areas of grass, areas of sand/desert, or areas of dirt. Grass and sand are almost never adjacent to each other, and they instead have gradients of various dirt types in between. The most sandy dirt is Dirt 1 and the most grassy dirt is Dirt 7 and values in between are mixed accordingly. Meanwhile, the most sparse grass is Grass 4 and the most lush grass is Grass 1. This knowledge can help with navigation. For example, if you know you have mostly sand to the east and mostly grass to the west, the current dirt or grass number under you can give you a sense of where you are in between the two regions.
+
+You can also pave over the terrain with tiles of stone bricks or various kinds of concrete. Read the page on [[Paved Paths]] for more about this.
 
 ## Resources on Nauvis
 
-Resources that you can collect include wood from trees, water from lakes, stone and coal and various metal ores from appropriate ore patches, and oil from pools. Also, sunlight can be used to generate power.
+Resources that you can collect include wood from trees, and water from rivers and coasts. Dirt from the ground has no significant use and workable stone can only be found in huge rocks or rocky deposits. Patches of coal and various metal ores can be mined, and oil can be drawn from the exposed wells.
+
+The resources present various means for generating electric power. The sunlight is the most straightforward option to collect while steam power is the simplest option to set up. Water boilers can be fueled with wood or coal or various oil products. There also are uranium patches, suggesting a possible pathway for setting up nuclear power.
 
 See [[Natural Resources]] and [[Mining]] for detailed information about each resource type.
 
