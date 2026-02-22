@@ -12,9 +12,9 @@ The original repository eventually went on pause, but the work done there became
 
 In the summer of 2023, a new repository managed by SirFendi was created to continue development under the **Beta** label. This phase saw substantial expansion of the mod's feature set across versions `0.4.x` through `0.15.x`, including improvements to trains, combat, logistics, circuit networks, Kruise Kontrol integration, and much more. At one point the project was re-organized to belong to the Factorio Access organization on GitHub, which better reflected how the project was the work of several contributors.
 
-A landmark moment came in **January 2024**, when the first blind player successfully launched a rocket using the mod, doing so on version `0.6`. This was a significant milestone that demonstrated the mod had reached a level of partial completeness sufficient for the full base game experience.
+A landmark moment came in **January 2024**, when dzsoker023 became the first blind player to launch a rocket using the mod, doing so on version `0.6`. This was a significant milestone that demonstrated the mod had reached a level of partial completeness sufficient for the full base game experience.
 
-## Factorio 2.0 Migration (camlorn (ahicks), v0.16+)
+## Factorio 2.0 Migration (camlorn (ahicks) and v0.16)
 
 When Factorio 2.0 was released in late 2024, it introduced breaking changes that required significant mod rework. Developer and longtime player camlorn (ahicks) took on the lead role in the effort to bring Factorio Access up to compatibility, beginning work on version `0.16`. Beyond compatibility fixes, this phase included major code quality overhauls and experience improvements across the board. Development during this phase also became heavily assisted by Claude Code starting in late 2025.
 
