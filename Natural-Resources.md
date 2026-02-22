@@ -39,4 +39,4 @@ This list will be added when Space Age support for Factorio Access is completed.
 
 It is popular for Factorio mods to add new resources and recipes that involve them. This is done to make the game more realistic or simply more complex. Every mod or mod family tends to have its own approach for how custom new resources change the balance and experience of the game. For mods that can be played right now, visit the wiki page for [[Compatible Other Mods]].
 
-[[Home]] | See also: [[Planet Nauvis]] | [[Mining]] | [[Smelting]]
+[[Home]] | See also: [[Planet Nauvis]] | [[Mining]] | [[Furnaces]]

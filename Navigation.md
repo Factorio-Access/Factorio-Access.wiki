@@ -85,7 +85,7 @@ These pages present aspects and mechanics of Factorio. They are grouped by the t
 - [[Planet Nauvis]]
 - [[Natural Resources]]
 - [[Mining]]
-- [[Smelting]]
+- [[Furnaces]]
 - [[Chests]]
 - [[Inserters]]
 - [[Transport Belt Basics]]
@@ -159,7 +159,7 @@ Extracting, processing, and manufacturing resources and products.
 - [[Planet Nauvis]] (Pre-Science)
 - [[Natural Resources]] (Pre-Science)
 - [[Mining]] (Pre-Science)
-- [[Smelting]] (Pre-Science)
+- [[Furnaces]] (Pre-Science)
 - [[Chests]] (Pre-Science)
 - [[Assembling Machines]] (Automation Science)
 - [[Oil Logistics and Basic Processing]] (Logistics Science)

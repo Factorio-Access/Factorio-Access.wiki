@@ -36,6 +36,6 @@ All mining drills have an output chute on one side where mined ore drops out. Th
 
 Some ores cannot be mined by hand at all and instead require electric mining drills with specific fluids supplied to them. In the base game, uranium ore requires sulphuric acid. Mods can introduce ores that require other fluids. An electric mining drill automatically exposes pipe interfaces on its three sides without output chutes when placed over a resource that requires using a fluid.
 
-For setting up a full automated mining and smelting line, see the [[Smelting]] page.
+For setting up a full automated mining and smelting line, see the [[Furnaces]] page.
 
-[[Home]] | See also: [[Natural Resources]] | [[Smelting]] | [Basics reference](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md)
+[[Home]] | See also: [[Natural Resources]] | [[Furnaces]] | [Basics reference](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md)

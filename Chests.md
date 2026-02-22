@@ -32,4 +32,4 @@ The best use case for locked slots is the output chest of an assembling machine.
 
 ---
 
-[Return to Home](Home) | See also: [[Smelting]] | [[Inserters]]
+[Return to Home](Home) | See also: [[Furnaces]] | [[Inserters]]

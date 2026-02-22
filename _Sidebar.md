@@ -80,7 +80,7 @@
 - [[Planet Nauvis]]
 - [[Natural Resources]]
 - [[Mining]]
-- [[Smelting]]
+- [[Furnaces]]
 - [[Chests]]
 - [[Inserters]]
 - [[Transport Belt Basics]]
