@@ -29,8 +29,8 @@ There is also a shortcut for removing blueprint ghosts specifically: To instantl
 
 Mining drills automate ore collection so you don't have to stand on a patch and hold `X` all day. There are two types:
 
-- **Burner mining drills** — they run on solid fuel placed directly into it. Slower, smaller, and dirtier, but available early before you have electricity.
-- **Electric mining drills** — they run on electricity. Faster and larger, and the standard choice for any serious mining operation.
+- **Burner mining drills** — 2 by 2. They run on solid fuel placed inside. Slower, smaller, and dirtier, but available early before you have electricity.
+- **Electric mining drills** — 3 by 3. They run on electricity. Faster and larger, and the standard choice for any serious mining operation.
 
 All mining drills have an output chute on one side where mined ore drops out. The direction the chute faces is set when you place the drill. Ore drops onto a belt, into a chest, or in front of an inserter if one is positioned to catch it. It can even be dropped directly into a furnace.
 
