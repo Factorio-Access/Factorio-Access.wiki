@@ -22,10 +22,14 @@ The Factorio 2.0 compatible version of Factorio Access was officially released i
 
 ## Acknowledgments
 
-Thanks to Crimso and the early contributors for starting the project and proving it was possible. Thanks to SirFendi for shepherding the beta through years of development up to broad feature completeness. Thanks to camlorn (ahicks) for carrying the project over the hill to reach 2.0 support, and also for polishing the experience into its modern form. Thanks to Eph for contributing in a myriad of ways, and to ohylli for assisting with community support consistently throughout the years — both have been around ever since the early days of the project, even during the quieter months.
+Thanks to Crimso and the early contributors for starting the project and proving it was possible. Thanks to SirFendi for shepherding the beta through years of development up to broad feature completeness. Thanks to camlorn (ahicks) for carrying the project over the hill to reach 2.0 support, and also for polishing the experience into its fully complete modern form. Thanks to Eph for contributing in a myriad of ways, and to ohylli for assisting with community support consistently throughout the years — both have been around ever since the early days of the project, even during the quieter months.
 
-Beyond the core team, many thanks go to the Discord community, both new and returning members who have been helpful and friendly throughout. Valuable contributions have come from playtesters, pull request contributors, help and support regulars, feedback providers, and also Factorio developers who not only accommodated API requests but have actively asked how they can further assist.
+Beyond the core team, many thanks go to the Discord community, both new and returning members who have been helpful and friendly throughout. Valuable contributions have come from playtesters, help and support regulars, feedback providers, and generally enthusiastic members who motivated us in our work.
 
-The mod also builds on work by other modders and creators. Kruise Kontrol was originally created by Factorio developer Klonan. Stop on Red was created by DaveMcW. Vehicle Snap was created by Zaflis. Pavement Driving Assist Continued was created by azaghal. The mod uses freely licensed audio from Zapsplat.
+Thanks to our contributors over the years as listed in our [main repo insights](https://github.com/Factorio-Access/FactorioAccess/graphs/contributors) and [launcher repo insights](https://github.com/Factorio-Access/Factorio-Access-Launcher/graphs/contributors), including ParadoxiKat, dzsoker023, alex19EP, MyNameisTrez, BlindGuyNW, ctoth, danielw97, ip3rfra, and mzanm.
 
-Thanks to Wube Software for building Factorio and its extensive modding API, which made all of this possible.
+Thanks to Factorio developers Bilka and co. who not only accommodated our API requests but have actively asked how they can further assist. And of course, thanks to Wube Software for building Factorio with its extensive modding API in mind, which made all of this possible.
+
+This mod also builds on work by other modders and creators whom we want to thank. Kruise Kontrol was originally created by Factorio developer Klonan. Stop on Red was created by DaveMcW. Vehicle Snap was created by Zaflis. Pavement Driving Assist Continued was created by azaghal. The mod uses freely licensed audio from Zapsplat.
+
+Thanks also to Claude AI for being a meaningful multiplier in our later efforts.
