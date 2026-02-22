@@ -24,7 +24,7 @@ The Factorio 2.0 compatible version of Factorio Access was officially released i
 
 Thanks to Crimso and the early contributors for starting the project and proving it was possible. Thanks to SirFendi for shepherding the beta through years of development up to broad feature completeness. Thanks to camlorn (ahicks) for carrying the project over the hill to reach 2.0 support, and also for polishing the experience into its fully complete modern form. Thanks to Eph for contributing in a myriad of ways, and to ohylli for assisting with community support consistently throughout the years — both have been around ever since the early days of the project, even during the quieter months.
 
-Beyond the core team, many thanks go to the Discord community, both new and returning members who have been helpful and friendly throughout. Valuable contributions have come from playtesters, help and support regulars, feedback providers, and generally enthusiastic members who motivated us in our work.
+Beyond the core team, many thanks go to the Discord community, both new and returning members who have been helpful and friendly throughout. Valuable contributions have come from playtesters, help and support regulars, feedback providers, and generally enthusiastic members who motivated us in our work. Special thanks to the earliest playtesters who stuck with the mod when it was barely functional.
 
 Thanks to SightlessKombat on YouTube who reviewed and presented the mod in its early days, helping greatly to kindle the community.
 
