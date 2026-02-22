@@ -24,24 +24,37 @@ Any inserter can be configured to use custom item filters. You can set up to 5 f
 
 ## Burner inserter
 
-Burner inserters are the earliest available inserter and run on burner fuels such as wood or coal. They can refuel themselves by picking up fuel from a belt or chest when their fuel level is low, but they cannot draw fuel from other burner machines. One piece of coal provides enough energy for 57 inserter operations. When first placed, they start with a small free energy charge.
+Burner inserters are the simplest inserters to craft and they are available from the start. However, they are much slower than any of the electric inserters and they require burner fuels to function, such as wood or coal. They have enough energy for a few swings when first placed down, and they can refuel themselves when they need to if they happen to pick up a fuel, but otherwise they have be refueled constantly by either the engineer or by other inserters. These refueling requirements make burner inserters hard to work with unless they are used to move fuel items.
 
-Their constant fuel demand makes them impractical at scale unless they are already moving fuel. Their ideal uses are feeding coal to boilers and refueling coal-producing burner mining drills. They are the slowest inserter type and the least energy-efficient compared to electric alternatives.
+Unlike most other burner devices, these inserters do not generate pollution. Their fuel consumption efficiency is also pretty low: It is more fuel efficient to burn a piece of coal in a boiler to create steam power and then run some electric inserters rather than to use the same piece of coal to run a burner inserter.
+
 
 ## Regular inserter
 
-The regular inserter is the standard electric inserter and the most widely used. It is faster than the burner inserter and far more energy-efficient. It is also an ingredient in the crafting recipe for every other electric inserter. Regular inserters are fast enough for most early-game assembler recipes and can keep up with fast transport belts.
+The regular inserter is the standard electric inserter and it is the most widely used variant. It transfers items fast enough for most assembling machine operations in the early game and it also works fast enough to be usable with regular transport belts and fast transport belts. 
+
+Notably, crafting any other electric inserter requires a regular inserter as an ingredient, which means it is safe to mass produce this variant without concern. 
 
 ## Long-handed inserter
 
-The long-handed inserter operates at regular speed but with extended reach. Instead of taking from the tile directly in front, it takes from the second tile ahead and places on the second tile behind, skipping the nearest tiles entirely. This makes it useful for feeding machines surrounded by multiple ingredient belts without interference. It benefits from hand capacity upgrades but has no special variants.
+The long-handed inserter operates at the same throughput speed as regular inserter but it has a longer reach and it swings faster to compensate. Instead of taking from the tile directly in front and placing on the tile directly behind, it takes from the second tile ahead and places on the second tile behind. It ignores all tiles directly next to it, even if there are electric poles or other obstacles in the way. 
+
+Long handed inserters are useful in complex assembly lines. For example, if you want to feed a row of furnaces with a belt of coal and a belt of ore, you can run the two belts right next to the row, and then use regular inserters to take from the closer belt and long handed inserters to take from the farther belt.
 
 ## Fast inserter
 
-Fast inserters are unlocked with automation science and handle any belt speed. They resupply machines quickly enough for most mid-game demands. As an alternative to fast inserters, two regular inserters placed side by side can approximate the same throughput at lower research cost.
+Fast inserters are unlocked with automation science technology. They are identical to regular inserters except for working much faster. This makes them preferred for operations that require transferring a lot of items fast, such as when loading trains or crafting lots of copper wire very quickly. Fast inserters can keep up with even the fastet belts.
+
+Not every task requires a fast inserter, and if there is instead space to place multiple regular inserters, this might be a more efficient alternative.
 
 ## Bulk inserter
 
-Bulk inserters are unlocked with logistics science and are both fast and high-capacity. They start with a hand capacity of two items, which can be increased to twelve through subsequent research. They are the right choice for high-throughput applications such as loading and unloading trains.
+Bulk inserters are upgraded fast inserters that are unlocked with logistics science technology. Their upgrade is that they can hold more items in hand, making them have even greater throughput for the tasks that can benefit from it, like loading trains. When loading a large handful of items onto a transport belt, a bulk inserter lays them down one at a time.
+
+## Stack inserter
+
+Stack inserters are special fast inserters in Factorio Space Age. They are unlocked using advanced technology. They allow placing stacks of items onto transport belts instead of individual items. Unlike other inserters that can lay only one item at a time per belt slot, stack inserters can lay up to 4 items stacked on top of each other per belt slot, making the belt have several times more capacity.
+
+Note that collecting from stacks of items on belts can be done by any inserter.
 
 [[Home]] | See also: [[Transport Belts]] | [[Chests]] | [[Furnaces]]
