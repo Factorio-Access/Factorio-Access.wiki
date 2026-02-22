@@ -2,6 +2,8 @@
 
 Furnaces process raw ores into usable metal plates and other refined materials. You place an ore and a fuel into a furnace and it produces plates after a few seconds. This is one of the first production steps you set up, and it stays central to your factory throughout the game.
 
+Furnaces are square buildings that have no rotations. Items can be added or removed manually or using inserters. Additionally, mining drills can directly drop their outputs into adjacent furnaces.
+
 ## Furnaces as burner machines
 
 The stone and steel furnaces are burner machines, meaning they run on solid fuel types. The group of burner machines also includes boilers, burner inserters, cars, and locomotives. 
