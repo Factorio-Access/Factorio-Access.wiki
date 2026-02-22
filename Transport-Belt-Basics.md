@@ -30,11 +30,11 @@ If you are going to merge two belts, sideloading one belt onto the other is gene
 
 ## Item type strategy
 
-The simplest approach is one item type per belt. You never have to think about lanes and any inserter drawing from the belt is guaranteed to get the right item. The cost is needing more belts and more space.
+The simplest approach is one item type per belt. In this case you can ignore lanes and any inserter drawing from the belt is guaranteed to get the right item. The cost of this strategy is needing more belts overall and more space.
 
-A more efficient approach is one item type per lane, effectively doubling a belt's carrying capacity. This works well as long as you avoid sideloading onto that belt and are careful about where inserters deposit onto it, since either can cause lane mixing.
+A more space-efficient approach is aiming for one item type per lane, which lets you fit two item types on the belt in total. This space-efficiency matters in crowded spaces, like when feeding assembling machines that require three or more types of ingredients. The one-type-per-lane requires you to be careful about where to sideload and where to have inserters deposit onto the belt. Nevertheless, the independent item streams work robustly.
 
-Putting more than two item types on a belt risks blocking it. If inserters remove some items but leave others, the unused items accumulate and eventually fill the lanes, stopping everything. The extreme deliberate version of this — putting a little of everything on one belt and carefully managing it — is known as a sushi belt.
+Putting more than two item types on a belt can be pretty unreliable because it risks blocking the item flow. If inserters remove some items but leave others, the unused items can accumulate and eventually fill up the lanes, stopping everything. Nevertheless, being extra meticulous about belt design is possible, such that you can reliably pass an arbitrary number of different item types along the belt, creating what the community calls a sushi belt.
 
 ## Transport line analyzer
 
