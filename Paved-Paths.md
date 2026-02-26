@@ -4,29 +4,22 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 
 ---
 
-# What is landscaping?
-Landscaping involves removing geographic obstacles so that you can create flat spaces for building. In addition, you can cover the land with paving tiles such as stone bricks or concrete variants. Landscaping technologies are unlocked in the early game and mid game, but support for these features have been added to the mod with version 0.4.
+# Paved Paths
 
+## Why pave paths?
 
-# Removing trees and rocks
-These resources can be individually mined by hand in order to remove them. They can also be bulldozed away using cars or tanks, although cars take damage from this, and rocks take a lot of time to bulldoze. There is no way to restore trees or rocks in vanilla Factorio.
+Paved paths serve two practical purposes. First, players and vehicles move faster on paved surfaces — stone bricks make a slight difference, and refined concrete makes the biggest. Building dedicated paths through your factory and between outposts can meaningfully reduce travel time. Second, paving is a useful way to mark out factory areas visually and give your base a clear sense of layout and organisation spatially.
 
+## Paving tiles
 
-# Paving bricks or concrete tiles over terrain
-When you obtain stone bricks or some kind of concrete, you can pave the land with it in order to build paths or mark out factory areas. Players and vehicles move slightly faster than usual on paved surfaces, with stone bricks making a slight difference and refined concrete making the biggest difference. Stone bricks are available immediately from the start of the game by smelting stone, while concrete and refined concrete are unlocked later, with logistics science.
+Stone bricks are available from the start by smelting stone. Concrete and refined concrete are unlocked later with logistics science.
 
-To place a paving tile, grab the relevant tile item in hand and press LEFT BRACKET. For every press, the default placement is to cover a 3 by 3 area with you in the center. This will take 9 tiles from your inventory. If any of the tiles around you are already the same type, it will not cost any items to repave them. If the tiles previously had another paving over them, the other paving items are collected without penalty.
+To place a paving tile, hold the tile item in hand and press `LEFT BRACKET`. Each press covers a 3×3 area centred on you, consuming 9 tiles. Tiles already of the same type are not recharged. If another paving type was there before, it is collected without penalty.
 
+To remove paving, hold any paving item in hand and press `X` to mine a 2×2 area in front of you. The tiles are returned and the original terrain is restored.
 
+## Landfill
 
-# Removing a paving
-When you grab any paving in hand, you can press X to mine away a 2 by 2 area in front of you. The paving items are collected without penalty and the original terrain tile beneath it comes back.
+Landfill fills water tiles using the same 3×3 placement as paving. Placing landfill is irreversible.
 
-
-# Placing landfill over water
-Landfill can be used to fill up water tiles just as concrete can pave over land, with the same default 3 by 3 placement. However, placing landfill is not reversible, as a fundamental rule of the game.
-
-
-# Removing cliffs
-When you have researched cliff explosives, you can craft them as items. If you take some cliff explosives in hand and walk up to a cliff, you can remove the cliff by using the explosives with LEFT BRACKET. The explosives do not damage anything other than the cliff. After the cliff is destroyed, the terrain automatically levels out such that it is essentially flat.
-
+[[Home]] | See also: [[Planet Nauvis]] | [[Mining]]

@@ -19,4 +19,4 @@ When the chest inventory is open, press "PAGE UP" or "PAGE DOWN" to increase or 
 
 ---
 
-[Return to Home](Home) | See also: [[Furnaces]] | [[Inserters]]
+[[Home]] | See also: [[Furnaces]] | [[Inserters]]

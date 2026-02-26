@@ -4,45 +4,42 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 
 ---
 
-# About planning tools
-## Planning tool basics
-Planning tools in Factorio are used to manage multiple buildings at the same time. They include the blueprint planner, deconstruction planner, upgrade planner, copy-paste tool, and possibly more. They work by selecting a rectangular area such that all the buildings inside can be selected and have an operation applied, such as copying or upgrading or deconstructing. These tools are available as soon as you crash land, but they have limited usefulness until you unlock construction robots. The blueprint tool is a special planner tool that has extra functions.
+# Blueprints and Planners
 
-## Controls for using a planning tool
-Using a planning tool requires you to take it into hand using a keyboard shortcut. "ALT + D" gives the deconstruction planner. "ALT + U" gives the upgrade planner. "ALT + B" gives you the blueprint planner. The game also includes the copy-paste tool, which is like the blueprint planner without saving, and the cut-paste tool, which has been repurposed by the mod as the instant mining tool. When you remove a planner tool from your hand, sometimes it enters your inventory and sometimes times it does not so that clutter is prevented.
+## Planning tools
 
-When a planner is in hand, you can press "LEFT BRACKET" on an empty tile to begin selection. This will mark one corner of the new rectangular area being selected. Moving the cursor during selection will update the rectangle and play a sound to indicate that the selection is ongoing. You can finish the selection and apply the effect by pressing "LEFT BRACKET" again, at the point where you want the other corner of the rectangle. Everything between the X and Y values of the two corners will fall inside this rectangle and will be selected for the relevant planner operation if applicable. 
+Planning tools operate on rectangular areas of the map, applying an operation to all selected buildings at once. They include the blueprint, deconstruction, upgrade, copy-paste, and cut-paste tools. All planning tools are available from the start of the game, but they become most useful once construction robots are unlocked.
 
-You can cancel an ongoing selection by changing the item in hand, such as by pressing "Q" to empty the hand. You can also undo a selection right after you finish it, if you press "CONTROL + Z". For deconstruction and upgrade orders, you can also cancel a previously ordered operation on a building if you select it again and finish the selection with "RIGHT BRACKET" instead of "LEFT BRACKET".
+To use a planning tool, take it in hand using its shortcut. `ALT + B` gives the blueprint planner, `ALT + D` the deconstruction planner, `ALT + U` the upgrade planner. Press `LEFT BRACKET` on an empty tile to mark the first corner of a selection, move the cursor to update the rectangle, then press `LEFT BRACKET` again to confirm and apply. Press `RIGHT BRACKET` instead to cancel a deconstruction or upgrade order on already-marked buildings. Press `Q` or change the item in hand to cancel an ongoing selection. `CTRL + Z` undoes the last completed selection.
 
 ## Deconstruction planner
-Entities selected by the deconstruction planner get marked for deconstruction, which means that construction robots are ordered to pick them up and put them away, as well as items that were stored inside them. This way, the tool provides an easy way to clear a large area. Successful deconstruction operations require for the robots to have somewhere to take the picked up items, such as a logistic storage chest in a logistic network, or empty player inventory slots for a personal roboport.
 
-Machines marked for deconstruction stop working. Entities that can be selected for deconstruction include player-built structures but also natural entities such as trees and rocks and cliffs. For robots to successfully remove a cliff, they need to acquire cliff explosives.
+Buildings selected by the deconstruction planner are marked for deconstruction. Construction robots then pick them up and store them in the logistic network, along with any items inside. Marked machines stop working immediately. Natural entities such as trees, rocks, and cliffs can also be selected — robots need cliff explosives to remove cliffs.
 
-If you press "CONTROL + Z" to undo a deconstruction order, the deconstruction marks will be erased from buildings, and already-deconstructed buildings will be restored as ghosts so that robots can rebuild them as they were.
+Undoing a deconstruction order with `CTRL + Z` removes the marks from standing buildings and restores already-deconstructed ones as ghosts so robots can rebuild them.
 
 ## Upgrade planner
-Entities selected by the upgrade planner get marked for upgrading, if applicable, which means that construction robots are ordered to find their higher tier versions and replace them with them and put the originals in storage. This way, the tool provides an easy way to upgrade a large area. The upgraded versions of buildings need to have the same footprint size and need to be unambiguously the higher tier versions of the buildings. For example, the upgrade planner works for inserters, transport belts, splitters, assembling machines, and stone furnaces.
 
-# Blueprints
-## About blueprints
-Blueprints are planning tools that allow you to save and copy the layouts of factory areas. You can then keep these layouts as blueprint items in your inventory. You are able to add labels and descriptions to them as well. You can work with blueprints straight away after crash landing, for uses such as manual building with blueprints, but their usefulness increases when you have construction robots.
+Buildings selected by the upgrade planner are marked for upgrading. Construction robots find the next tier of each building and swap them out, putting the originals into storage. This works for inserters, transport belts, splitters, assembling machines, and stone furnaces, among others. Upgraded buildings must have the same footprint and an unambiguous higher tier version.
 
-When you take an empty blueprint in hand, you can use area selection over a factory area to fill the blueprint with it. When you have a full blueprint in hand, the cursor starts previewing the placement of the blueprint area onto the world, holding it from the top left corner as with a regular building preview. When you place down a blueprint, this places ghosts of the entities instead of the actual ones, but the ghosts have the rotations and other settings that the original machines had. Construction robots can fill the ghosts using building items they find in logistic storage, or your personal construction robots can do the same using items from your inventory. You can also use the ghosts as manual building guidance for yourself, especially when you use the smart pipette tool (press "Q").
+## Blueprints
 
-A cool feature about blueprints is that they can be shared outside of the game. This is done by exporting them into text strings that someone can copy and then you can paste a string into the game to turn it back into a blueprint. You can use this technique to transfer your own blueprints into text files and then use them across multiple savegames.
+Blueprints save and reproduce factory layouts. Take an empty blueprint in hand and use area selection to fill it with a factory area. The blueprint stores the positions, rotations, and settings of all buildings inside.
 
-Extensive support for blueprints is a major feature for mod version 0.8.
+When a filled blueprint is in hand, the cursor previews its placement. Placing it down creates ghosts — outlines of the buildings with their original settings. Construction robots fill ghosts using items from logistic storage, or personal construction robots use items from your inventory. You can also use ghosts as manual building guidance, especially combined with the smart pipette tool (`Q`), which automatically puts the right building item in hand when the cursor is on a ghost.
 
-## Planning out areas with blueprints
-You can put down a blueprint in a new area to see if it would fit there. Or you can reserve areas for specific future constructions by putting down the relevant blueprints there.
+Blueprints can be exported as text strings and imported back, making it possible to share layouts or transfer them between saves.
 
-## Manually building quickly with blueprints
-Consider a situation where you are building a repeating design such as a row of furnaces and their inserters. You can create and copy-paste a blueprint of a repeating part so that you lay out the whole row quickly. After checking your ghosts, you can enter cursor mode and quickly start building the blueprint using buildings from your inventory. You can either go down the row from ghost to ghost or you can use the scanner tool to quickly jump between copies of the same ghost, especially via the "HOME" key. Every time the cursor finds a ghost, you can press "Q" to use the pipette tool and get the relevant item into hand and then place it down over the ghost.
+## Manually building with blueprints
 
-# Copy-paste tool
-The copy-paste tool is a version of the blueprint planner that creates a temporary blueprint in hand. This temporary blueprint cannot be saved as an item unless you give it a name or a description. The copy-paste tool is activated by pressing `CONTROL + C`. You are also able to recall the last copied temporary blueprint using `CONTROL + V`. Furthermore, the game allows using the mouse wheel to across between other recently copied blueprints. The mod is unable to offer much information about them apart from what is already available in the blueprint menu.
+Blueprints speed up repetitive building. For a row of furnaces, create a blueprint of one repeating section and paste it along the row as ghosts. Then use the scanner (`HOME` key to jump between matching ghosts) to move through them quickly, pressing `Q` at each ghost to get the right item in hand and place it down.
 
-# Blueprint Books
-Blueprint books are like portable folder items for storing multiple blueprints. Factorio Access supports importing blueprint books and copying blueprints into your hand from them. However, there is no support yet for creating or editing blueprint books.
+## Copy-paste and cut-paste tools
+
+The copy-paste tool (`CTRL + C`) creates a temporary blueprint in hand without saving it as an item. The last copied blueprint can be recalled with `CTRL + V`. The cut-paste tool works similarly but also marks the original buildings for deconstruction. Both are vanilla tools.
+
+## Blueprint books
+
+Blueprint books store multiple blueprints in a single portable item. Factorio Access supports importing blueprint books and copying blueprints out of them into hand. Creating or editing blueprint books is not yet supported.
+
+[[Home]] | See also: [[Kruise Kontrol]] | [[Worker Robots Basics]] | [[Logistic Network Systems]]
