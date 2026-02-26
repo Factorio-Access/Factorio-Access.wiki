@@ -86,6 +86,7 @@
 - [[Transport Belt Basics]]
 - [[Fluid Handling Basics]]
 - [[Steam Power and Electric Grids]]
+- [[Electric Poles and Grids]]
 - [[Early Game Combat]]
 - [[Pollution]]
 - [[Enemies]]
@@ -125,6 +126,8 @@
 ---
 
 ## Strategy & Quick Ref
+
+[[Tech Tree Guide]]
 
 [[Machine Status Signals]]
 
