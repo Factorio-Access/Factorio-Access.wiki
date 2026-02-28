@@ -4,36 +4,36 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 
 ---
 
-# Burner vehicles in general
-In Factorio you can build and ride a variety of vehicles including cars and trains. They are powered by burner fuels, like coal, which are consumed while the vehicles are accelerating, but not when idle. More processed fuels offer bonuses to the acceleration and top speed of burner vehicles.
+# Cars and Tanks
 
-Vehicles can carry items in their cargo slots and their fuel slots. Trying to pick up a vehicle will empty out its slots first, and then the vehicle itself, but any partially burned fuel item will be lost.
+## Burner vehicles
 
-Most vehicles are managed and driven using the following controls: 
-* Place down the vehicle with "LEFT BRACKET" and insert fuel into it, using the cursor shortcut of taking the fuel item stack into your hand and inserting it into the selected vehicle with "CONTROL + LEFT BRACKET". 
-* Enter or exit the vehicle using the "ENTER" key. 
-* When driving, accelerate forward or brake in reverse using the "W" key, and accelerate in reverse or brake when going forward using the "S" key. 
-* When driving, steer to the left and right using the "A" and "D" keys.
-* Check the vehicle's current heading, speed, and co-ordinates by pressing "K".
-* Check extra info about the vehicle using "Y". 
-* Check the health and fuel status of the vehicle by pressing "RIGHT BRACKET".
- 
-# Cars
-A car is a burner vehicle can be driven on walkable surfaces. It can go much faster than the engineer can run, but it can be difficult to steer and is very easy to crash because of all the obstacles across the world. It is driven with "W" and "S" for forward and backward acceleration and braking. "A" and "D" are used to steer.
+Cars and tanks are burner vehicles that consume fuel while accelerating. More processed fuels (solid fuel, rocket fuel) improve acceleration and top speed. Vehicles can carry items in their cargo slots as well as fuel slots. Picking up a vehicle empties its cargo first, then removes the vehicle itself — any partially burned fuel item is lost.
 
-The car has a machine gun on its roof that fires faster and farther compared to a handheld submachine gun. You can add ammo to the car the same way you add fuel. The car's trunk has 80 inventory slots of storage and inserters can interact with a car as with a chest. The car can also be moved around on top of transport belts.
- 
-Colliding with objects is a common concern when driving cars, whether accidental or intentional. Both the car and the object it collided with may take damage. The damage is dependent on the speed of the car and the health of the target; small biters and trees can be safely rammed but colliding with big biters can easily destroy the vehicle and its contents. If the car is destroyed, its inventory is destroyed with it, but the player gets ejected without harm.
+To use a vehicle:
 
-# Pavement driving assistant and cruise control
-These driving features are unique to cars and tanks. Press "L" to toggle the driving assitant and press "O" to toggle cruise control.
+- Place it with `LEFT BRACKET` and insert fuel using `CTRL + LEFT BRACKET` with fuel in hand.
+- Enter or exit with `ENTER`.
+- Drive by holding an arrow key in the direction you want to go. The car turns toward that direction and accelerates. Holding the opposite direction brakes; if already stopped, it reverses.
+- Press `K` for heading, speed, and coordinates.
+- Press `RIGHT BRACKET` for health and fuel status.
 
-The pavement driving assistant makes the vehicle turn by itself to follow along a paved road made out of bricks or concrete. The road needs a minimum thickness of about 5 tiles, and it needs to have short diagonal segments to soften 90 any degree turns. When the car goes off a road, it stops and plays three alert beeps.
+For long-distance travel, Kruise Kontrol (`CTRL + ALT + RIGHT BRACKET`) handles driving automatically with pathfinding. It is less precise than manual driving but much easier for getting across the map. See [[Kruise Kontrol]].
 
-Cruise control makes the car accelerate and brake by itself to maintain a specific speed. It makes driving significantly more predictable. A minimum speed of about 22 is needed for driving assistance to work and this is recommended for when you are getting used to driving. You can specify a new speed by pressing "CONTROL + O".
+When driving toward an object, the game produces regular alert beeps that get faster as you approach. Press `J` to identify the last object that triggered a beep.
 
-# Object ahead alerts
-When driving a car or tank, moving towards an object creates regular alert beeps. If the beeps are faster it means that the object is closer. You can press "J" to determine which object beeped last, if you are still facing it or reversing towards it.
+## Car
 
-This feature exists for trains as well and it only beeps for objects on top of rails that do not belong to the same train. If there is an object straight ahead on top of rail that is disconnected with your own rail, there may still be beeping despite no collision risk.
+The car is a fast vehicle for traversing large distances. It handles quickly but is easy to crash — obstacles are everywhere and collisions damage both the car and whatever it hits. Small biters and trees can be rammed safely, but hitting larger enemies at speed can destroy the car and its contents. If the car is destroyed the engineer ejects safely, but the inventory does not survive.
 
+The car has a machine gun mounted on its roof that fires faster and farther than a handheld submachine gun. Ammunition is inserted the same way as fuel. The car has 80 cargo slots and inserters can interact with it like a chest.
+
+## Tank
+
+The tank is a heavier and more durable vehicle than the car. It moves more slowly but can absorb far more damage, making it suited for fighting into enemy bases. The tank has three weapons: a machine gun, a cannon that fires tank shells for high single-target damage, and a flamethrower. Cycle between weapons using `SHIFT + E`. The tank also has an equipment grid, so you can install equipment modules into it just as you would into armor.
+
+The tank has 80 cargo slots and accepts inserter interaction like a chest.
+
+---
+
+[[Home]] | See also: [[Kruise Kontrol]] | [[Early Game Combat]] | [[Armor Equipment and Guns]]

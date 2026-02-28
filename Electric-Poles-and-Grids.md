@@ -16,8 +16,18 @@ The small electric pole is a 1×1 pole available from the start. Its supply rang
 
 Build lock mode (`CTRL + B`) for small poles is set up to support maximum wire reach spacing, useful for running power across long distances with minimal poles.
 
-## Larger electric poles
+## Medium electric pole
 
-Medium and large electric poles are unlocked through research and cover greater supply areas and wire reaches, making them better suited for powering large factory sections with fewer poles. Build lock mode for medium electric poles supports area coverage spacing rather than maximum wire reach.
+The medium electric pole is a 1×1 pole with a 7×7 supply area, reaching up to 3 tiles in every direction including diagonals. Its wire reach is 9 tiles. Two assembling machines can fit side-by-side between two medium electric poles and both receive power, making medium poles well suited for compact factory rows.
+
+Build lock mode for medium electric poles spaces them for full area coverage rather than maximum wire reach.
+
+## Big electric pole
+
+The big electric pole is a 2×2 pole with a 4×4 supply area — it can only power machines directly adjacent to it. However, its wire reach is 30 tiles, making it the best option for carrying power over long distances. Build lock mode spaces big poles at maximum wire reach. When connecting to other pole types, the big pole must be placed within the smaller pole's wire reach.
+
+## Substation
+
+The substation is a 2×2 pole with an 18×18 supply area — the widest of any pole. Its wire reach is also 18 tiles. Two substations can connect to each other without their supply areas overlapping if they are spaced exactly 18 tiles apart. Substations are most useful for covering large open production areas with minimal pole count.
 
 [[Home]] | See also: [[Steam Power and Electric Grids]] | [[Solar Power and Accumulators]]
