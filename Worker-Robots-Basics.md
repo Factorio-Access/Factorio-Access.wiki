@@ -30,7 +30,7 @@ The personal roboport make 2 is an upgraded version of this equipment that can b
 # Repairing and placing or replacing buildings with construction robots
 If a roboport has a construction robot and a repair pack inside its inventory, then it can dispatch this robot to go and repair damaged buildings within construction range. This consumes some power and some of the repair pack.
 
-If a damaged building is completely destroyed it leaves a holographic ghost behind. The same holographic ghosts can also be placed onto the world when you paste down a blueprint (not yet supported). If a logistic network has an extra item version of the destroyed building available in any of its logistic storage chests, then a construction robot can be dispatched to pick it up and deploy it at the ghost location.
+If a damaged building is completely destroyed it leaves a holographic ghost behind. The same holographic ghosts can also be placed onto the world when you paste down a blueprint. If a logistic network has an extra item version of the destroyed building available in any of its logistic storage chests, then a construction robot can be dispatched to pick it up and deploy it at the ghost location.
 
 # Introduction to personal logistics and trash
 Personal logistic requests are a system for programming your logistic network. For each item you create a request for, you declare a minimum count and a maximum count that you want the system to maintain as long as you are within reach. Logistic robots take and remove items from your inventory and from the logistic storage chests in order for this system to work. If you have less than the requested minimum amount for an item, logistics robots will look at logistics storage chests and try to bring more of the item to you from them. If you have more than the requested maximum amount for an item, your excess will be held at your logistics trash inventory, and logistics robots will come when available to empty your trash inventory into the nearest logistics storage chest.
@@ -46,3 +46,7 @@ The following features and controls exist. For these controls, the selected item
 * Increase the minimum requested quantity for the selected item by pressing "SHIFT + L", and decrease it by pressing "CONTROL + L".
 * Increase the maximum requested quantity for the selected item by pressing "SHIFT + ALT + L", and decrease it by pressing "CONTROL + ALT + L".
 * Pause or resume your entire set of logistic requests, by pressing "CONTROL + SHIFT + L".
+
+---
+
+[[Home]] | See also: [[Logistic Network Systems]] | [[Blueprints and Planners]] | [[Armor Equipment and Guns]] | [[Combat Robots]]

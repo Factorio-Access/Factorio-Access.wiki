@@ -1,62 +1,15 @@
-# Under Construction
+Combat robots are deployable fighting units that automatically attack nearby enemies after you throw their capsule. They are used like grenades — see [[Armor Equipment and Guns]] for capsule controls.
 
-This page is being updated for Factorio Access v2.0 and may be incomplete.
+There are three types:
 
----
+- **Defenders** — orbit the engineer and shoot enemies that come close. Good for defensive situations.
+- **Distractors** — stay in place and shoot lasers at enemies. Good for covering your retreat.
+- **Destroyers** — orbit the engineer like defenders but shoot electricity at greater range. Enemies have no resistance to electric damage, making destroyers the most effective combat robot for sustained fighting.
 
-# Combat Robots
+Each capsule deploys a small group of robots. Robots have a limited lifespan and disappear after a set time or when killed. Deploying more capsules adds to your active group. All three types are researched through the military tech tree.
 
-**TODO: This page needs to be filled with v2.0 content.**
-
-## Overview
-
-Combat robots come in two main forms: capsule-based follower robots (defenders, distractors, destroyers) and personal laser defense equipment. These provide automated combat support for both offensive and defensive situations.
-
-**Content to add:**
-- Follower robot types and usage
-- Capsule deployment mechanics
-- Robot lifespan and behavior
-- Personal laser defense equipment
-- Accessibility considerations for robot combat
-- Audio cues for deployed robots
-- Managing multiple robot types
-
-## Topics to Cover
-
-### Follower Robots (Capsules)
-- **Defender capsules**: Basic flying combat robots
-- **Distractor capsules**: Fast combat robots
-- **Destroyer capsules**: Heavy combat robots
-- Deployment controls and limitations
-- Robot count and lifespan
-- Effectiveness against different enemy types
-
-### Personal Laser Defense
-- Equipment grid installation
-- Power requirements
-- Automatic targeting behavior
-- Range and effectiveness
-- Integration with other equipment
-
-### Combat Strategies
-- Using robots offensively
-- Defensive robot placement
-- Combining robots with other tactics
-- Resource efficiency considerations
-
-## Related Technologies
-
-- **Defender**: Unlocked with military science
-- **Distractor**: Advanced military technology
-- **Destroyer**: Advanced military technology
-- **Personal Laser Defense**: Advanced military and utility science
-
-## Related Pages
-
-- [[Armor-Equipment-and-Guns]] - Personal combat equipment
-- [[Worker-Robots-Basics]] - Construction and logistic robots
-- [[Enemies]] - Enemy types and combat
+For full details on robot stats and behavior, see the [official Factorio wiki page on combat robots](https://wiki.factorio.com/Combat_robot_(disambiguation)).
 
 ---
 
-*This stub page will be expanded with detailed accessibility-focused content for v2.0.*
+[[Home]] | See also: [[Armor Equipment and Guns]] | [[Worker Robots Basics]] | [[Cars and Tanks]]

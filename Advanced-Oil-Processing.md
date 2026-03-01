@@ -32,11 +32,11 @@ If you are worried or troubled with all the pipes involved, an easy way to do ad
 
 In this design, for heavy oil, you need a lubricant plant next to the refinery, and then you can have a solid fuel plant down the pipe for absorbing the excess heavy oil. For petroleum gas, you can have just one solid fuel plant right next to the oil refinery. Finally, for light oil you can have a long pipe heading along the middle line, away from the oil refinery. Along this pipe you can have two rocket fuel plants on either side. We want four of these plants in total because the rocket fuel recipe is much slower than the others. The first pair of plants can take in the solid fuel produced nearby from the other fluids. To feed the other two rocket fuel plants, and to take care of excess light oil, you should also have one solid fuel plant on either side of the light oil pipe. Finally, if you connect up all these buildings with inserters and belts, you end up with a fairly simple and decent supply of lubricant and rocket fuel and optionally solid fuel without having to worry about cracking or excess fluid buildup.
 
-Note that you can find and explore a copy of this design in Demo Map 3.
 
 
 # Coal liquification
 A third recipe that oil refineries offer is coal liquification, which is unlocked with production science in the late game. It requires regular solid coal, a bit of heavy oil, and some steam as inputs, and it produces mostly heavy oil, some light oil, and a bit of petroleum gas. The piping for coal liquification is messy, like with advanced oil processing, but it allows you to substitute oil with coal in case of an oil shortage and it also allows extracting more chemical energy per unit from the coal that gets processed.
 
+---
 
-
+[[Home]] | See also: [[Oil Logistics and Basic Processing]] | [[Fluid Handling Systems]] | [[Rocket Construction and Space Science]]
