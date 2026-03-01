@@ -11,7 +11,7 @@ Nuclear power is a relatively complex but highly effective way to generate large
 
 All these processing steps are worth the effort because a single nuclear reactor produces enough heat to produce 40 megawatts of electricity by itself. In addition, putting multiple reactors side by side multiplies their effectiveness via a neighbor bonus. For example, 2 reactors side by side will produce 160 megawatts instead of 80 megawatts. 
 
-Nuclear material in vanilla Factorio does not damage players. Nuclear power is doable in Factorio Access but more work needs to be done to bring access to information such as temperatures.
+Nuclear material in vanilla Factorio does not damage players.
 
 
 # Mining uranium
@@ -44,6 +44,8 @@ These constraints lead to the principle that heat exchangers in a nuclear power 
 # Heat exchanger
 A heat exchanger is like a super boiler. It is shaped like a boiler except that it has a heat pipe connection at its middle back side. It takes heat from a heat pipe or directly from a nuclear reactor heat connection, and produces high temperature steam. The exchanger must have a water supply and a temperature over 500 degrees centigrade in order to work and the steam it produces is always at 500 degrees. The heat exchanger consumes 10MW of heat at a time. This would mean that four heat exchangers are needed in order to match a single nuclear reactor.
 
+In Factorio 2.0, heat exchangers use only 10% as much water as before. A single offshore pump can supply water for virtually any nuclear setup, and pipe flow is no longer a concern.
+
 # Steam turbine
 A steam turbine is a super steam engine. It has the same size and pipe layout, but it can consume steam twice as fast, and also it can consume high temperature steam efficiently. A regular steam engine can also consume high temperature steam but it will do so while wasting energy. Meanwhile, steam at any temperature can be mixed together. This averages out the temperature but makes the steam less useful inside a turbine. The steam turbine at maximum speed produces 5.82MW of electricity.  
 
@@ -55,13 +57,16 @@ A steam turbine is a super steam engine. It has the same size and pipe layout, b
 * A connected pair of nuclear reactors gives 100 percent bonus to both reactors, and produces 160MW instead of 80MW.
 * A connected square of 4 reactors gives 200% bonus for each, and produces 480MW instead of 160MW.
 * One heat exchanger produces steam fast enough to supply 1.72 steam turbines.
+* In Factorio 2.0, one offshore pump supplies enough water for virtually any nuclear setup.
 
 # Ratios for nuclear power systems
+In Factorio 2.0, one offshore pump supplies enough water for any of these setups.
+
 * 1 nuclear reactor by itself produces 40 megawatts. It needs 4 heat exchangers and 7 steam turbines, although it is simpler to just connect 2 turbines to each exchanger, and thus use 8 turbines in total.
-* 2 nuclear reactors placed wall to wall will activate the neighbor bonus to give 80 megawatts each, and so 160 megawatts in total. This requires 2 offshore pumps, 16 heat exchangers, and 28 steam turbines, although again it is simpler to just connect 2 turbines to each exchanger, and thus use 32 turbines in total.
-* 3 nuclear reactors in a row will produce 280 megawatts in total, requiring 3 offshore pumps, 28 heat exchangers, and 49 steam turbines, or 56 steam turbines using the simple design.
-* 4 nuclear reactors in a row will produce 400 megawatts in total, requiring 4 offshore pumps, 40 heat exchangers, and 69 steam turbines, or 80 steam turbines using the simple design.
-* 4 nuclear reactors in a 2 by 2 square will share more walls and maximize the neighbor bonus to yield 480 megawatts in total, requiring 4 offshore pumps, 48 heat exchangers, and 83 steam turbines, or 96 steam turbines using the simple design.
+* 2 nuclear reactors placed wall to wall will activate the neighbor bonus to give 80 megawatts each, and so 160 megawatts in total. This requires 16 heat exchangers and 28 steam turbines, although again it is simpler to just connect 2 turbines to each exchanger, and thus use 32 turbines in total.
+* 3 nuclear reactors in a row will produce 280 megawatts in total, requiring 28 heat exchangers and 49 steam turbines, or 56 steam turbines using the simple design.
+* 4 nuclear reactors in a row will produce 400 megawatts in total, requiring 40 heat exchangers and 69 steam turbines, or 80 steam turbines using the simple design.
+* 4 nuclear reactors in a 2 by 2 square will share more walls and maximize the neighbor bonus to yield 480 megawatts in total, requiring 48 heat exchangers and 83 steam turbines, or 96 steam turbines using the simple design.
 
 # Technique: Easy nuclear power plant layout: Rows
 A very easy way to design a nuclear plant is to make a separate row for each type of machine. For example, let's demonstrate with a single reactor system that has 1 reactor, 4 heat exchangers, and 8 steam turbines, producing 40 megawatts. On the first row you have the reactor, which you can feed and empty with inserters and chests. On the second row you have a heat pipe that runs along the side of the reactor and is about 15 tiles long. On the third row you have 4 heat exchangers placed side by side, but it is good to have a gap of 1 tile between each pair of them so that you can fit electric poles in these gaps. As the fourth row, you can place a steam turbine at the output of each heat exchanger. For the fith row, place a second steam turbine after each first turbine. Finally, add electric poles within the 4th and 5th rows, to reach every steam turbine. When you add a water supply to the heat exchanger row, your power plant will be ready to run! Optionally, you can add a 6th row, made of storage tanks, with one for each steam turbine output, so that you can store steam to partially prevent the reactor from overheating and wasting fuel.
@@ -100,6 +105,10 @@ This setup uses looping belts to feed the centrifuge output back into it. Splitt
 9. The system will begin to run when there are 40 units Uranium 235 in the centrifuge. It takes the system about 1.5 hours to become self-sufficient after that, but you can put speed modules in the centrifuge or supply more Uranium-235 at the start to make it self-sufficient faster.
 
 # More resources about nuclear power
-* [Tutotial page on the official wiki](https://wiki.factorio.com/Tutorial:Nuclear_power) - A guide page from the official wiki.
+* [Tutorial page on the official wiki](https://wiki.factorio.com/Tutorial:Nuclear_power) - A guide page from the official wiki.
 * [Nuclear Energy and You](https://alt-f4.blog/ALTF4-57/) - A guide from the Alt-F4 community fan blog.
 * [Factorio Nuclear Power Plant Calculator](https://factorio-nuclear-power-plant.netlify.app/) - A web calculator that has a cell grid on the left side, where you click on a cell to add or remove a nuclear reactor. On the right side it outputs the numerical results for the power output and the numbers of machines needed to build the power plant.
+
+---
+
+[[Home]] | See also: [[Steam Power and Electric Grids]] | [[Solar Power and Accumulators]] | [[Electric Poles and Grids]] | [[Advanced Oil Processing]]

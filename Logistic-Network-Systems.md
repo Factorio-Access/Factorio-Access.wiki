@@ -12,7 +12,7 @@ You can partially set up a logistic network as soon as you unlock logistic robot
 # Comparing logistic robots with transport belts
 Transport belts do not require any power or other infrastructure to set up and they can carry large amounts of items without any interruption. Regular transport belts are also quite cheap. On the other hand, transport belts take up floor space, even when most of them can be moved underground, and making them move around each other or around buildings can have limitations. As a major disadvantage, managing more than one type of item on a transport belt requires being careful about lanes, and more than two item types requires serious planning using filtering and other means of belt analysis.
 
-In comparison, logistic robots move through the air without bumping into each other. This allows you to completely ignore everything on the ground as long as you are within 50 tiles of a roboport. One robot can carry only one item, or up to four items with upgrades, and this is slow compared to belts unless you use hundreds of robots, which consumes a lot of electric power for recharging them. Logistic robots fly quite slowly until they are upgraded a few times, and even then the way they distribute themselves might cause them to take a while to fulfill a particular logistic request (although fun fact, the Factorio 2.0 update will make robots considerably smarter and the community is going wild about it). As a major disadvantage, logistic robots and their infrastructure in total is quite expensive, but after enough investment it is completely the feasible to use hundreds or even thousands of them at once, possibly even abandoning transport belts altogether.
+In comparison, logistic robots move through the air without bumping into each other. This allows you to completely ignore everything on the ground as long as you are within 50 tiles of a roboport. One robot can carry only one item, or up to four items with upgrades, and this is slow compared to belts unless you use hundreds of robots, which consumes a lot of electric power for recharging them. Logistic robots fly quite slowly until they are upgraded a few times, and even then the way they distribute themselves might cause them to take a while to fulfill a particular logistic request. Factorio 2.0 improved robot pathfinding and distribution significantly. As a major disadvantage, logistic robots and their infrastructure in total is quite expensive, but after enough investment it is completely the feasible to use hundreds or even thousands of them at once, possibly even abandoning transport belts altogether.
 
 Ultimately when comparing belts and bots, you should consider which advantages and disadvantages matter more for each use case and use both of them accordingly.
 
@@ -45,14 +45,14 @@ Unlocked later, with "logistic system".
 
 Requester chests are quite simple: They can make logistic requests, and the logistic robots will try to fulfill the requests. Any item that is dropped into these chests is no longer visible to the logistic network, and robots cannot take items out of these chests. 
 
-Normally, requester chests can only request for items out of storage chests or provider chests. However, there is a setting that allows their requests to take from bugger chests as well. This can be toggled by pressing "CONTROL + ALT + L".
+Normally, requester chests can only request for items out of storage chests or provider chests. However, there is a setting that allows their requests to take from buffer chests as well. This can be toggled by pressing `CONTROL + ALT + L`.
 
 ## Buffer chests (green)
 Unlocked later, with "logistic system".
 
-Buffer chests are like a hybrid of requester chests and storage chests. They offer some benefits but you do not need them in order to have a functional logistic network. They can make their own requests, but other machines or the player can make requests from them.
+Buffer chests are a hybrid of requester and storage chests. They actively request items from the network to keep themselves stocked, but unlike requester chests, the items inside them remain visible to the network — meaning other requester chests and personal logistics can draw from them.
 
-This section is still being written.
+The main use case is pre-positioning items near where they will be needed. For example, keeping repair packs in buffer chests near your defenses, or keeping construction materials near an active building site. This reduces the travel distance for robots when those items are actually requested, speeding up fulfillment.
 
 # Setting up a logistic network
 Consider the following:
@@ -65,6 +65,6 @@ Consider the following:
 * To make the network reach every chest that it uses, all chests must be within 25 tiles of a roboport and all roboports must be within 50 tiles of each other.
 
 
-# How requests and robots get distributed during scarcity
-This section is still being written.
-Sometimes robots may oversupply the chests if they happen to be carrying more of an item than was requested. For example, if 1 unit is requested and the robot can carry 4 units, it will try to grab from the supplying chest as many units as it can instead of 1, and deliver all of them.
+---
+
+[[Home]] | See also: [[Worker Robots Basics]] | [[Transport Belt Basics]] | [[Circuit Networks]]
