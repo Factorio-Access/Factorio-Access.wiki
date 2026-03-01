@@ -10,7 +10,7 @@ These pages offer info when exploring the wider context of the mod.
 
 ### Wiki Pages
 
-Wiki pages are more dynamic than docs pages and are open to editing by all GitHub users.
+Wiki pages are more detailed than docs pages and are open to editing by all GitHub users.
 
 - [[Frequently Asked Questions]] - Common questions and answers
 
@@ -42,7 +42,7 @@ The main repo has some essential GitHub pages such as the README and the changel
 
 ### Docs Pages
 
-Docs (documentation) pages are main repo pages about game controls and accompanying explanations. They are tightly version controlled to keep them in sync with the code.
+Docs (documentation) pages are main repo pages about game controls and accompanying explanations. They are written by developers and tightly version controlled to keep them in sync with the code.
 
 - [Docs: Basics](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md) - Movement, cursor, scanner, teleportation, and core controls
 
