@@ -70,4 +70,4 @@ Warnings are generated for:
 
 ---
 
-[Return to Home](Home) | See also: [[Factory Building Guidance]]
+[[Home]] | See also: [[Factory Building Guidance]] | [[Early Game Milestones]]

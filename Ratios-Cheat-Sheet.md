@@ -105,7 +105,6 @@ Some items have long names, so they have been shortened for the lists on this pa
 * 4 nuclear reactors in a row will produce 400 megawatts in total, 40 heat exchangers, and 69 steam turbines when using pipes for steam.
 * 4 nuclear reactors in a 2 by 2 square will share more walls and maximize the neighbor bonus to yield 480 megawatts in total, requiring 48 heat exchangers, and 84 steam turbines when using pipes for steam.
 
-# More sections coming later.
+---
 
-
-# [Return to Homepage](https://github.com/Factorio-Access/Factorio-Access/wiki)
+[[Home]] | See also: [[Factory Building Guidance]] | [[Early Game Milestones]] | [[Labs and Technologies]]
