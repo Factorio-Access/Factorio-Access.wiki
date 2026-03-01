@@ -69,7 +69,7 @@ Meanwhile, there is still room to cover further:
 
 - Some features of the Factorio Space Age expansion are not covered and we do not officially support it... yet...
 
-- Some side features such as Steam achievements are only partially covered.
+- Some side features such as achievements are only partially covered. 
 
 - Several other Factorio mods that have custom mechanics that would require accessibility features of their own are not covered.
 
