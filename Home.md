@@ -101,13 +101,13 @@ For comprehensive information about game mechanics, see the [official Factorio w
 
 Wiki pages are grouped into four categories:
 
-1. **General Reference** - This includes handy pages like the FAQ, Ratios Cheat Sheet, Launcher Features, Compatible Mods List, Mod history, and Contributing guides.
+1. **General Reference** - This includes handy pages like the FAQ, Launcher Features, Compatible Mods List, Mod history, and Contributing guides.
 
 2. **Mod Features** - These pages cover the mod's specific features in depth.
 
 3. **Game Features** - These pages introduce core features of Factorio in an accessibility-focused way. Each page then links to the relevant official Factorio Wiki pages.
 
-4. **Strategy** - These pages offer recommended strategies from players for progressing in the game as opposed to explaining content in a neutral way.
+4. **Strategy** - These pages offer recommended strategies from players for progressing in the game as opposed to explaining content in a neutral way. For example, [[Factory Building Guidance]] covers several design conventions.
 
 These pages are directly accessible from the Wiki Sidebar. They are meant to supplement other information sources about Factorio Access, in ways that are described next.
 
