@@ -4,56 +4,26 @@ This page is being updated for Factorio Access v2.0 and may be incomplete.
 
 ---
 
-# Beacons
+Beacons are 3×3 structures that broadcast the effects of their installed modules to nearby machines. They accept speed and efficiency modules only — productivity modules cannot be used in beacons. Each beacon has 2 module slots, and its effects reach machines within a 9-tile radius of the beacon's edge. However, transmitted effects are only 50% as strong as the same module installed directly in a machine.
 
-**TODO: This page needs to be filled with v2.0 content.**
+The tradeoff is coverage: one beacon can simultaneously affect many machines around it, and a machine can receive bonuses from multiple beacons at once. This makes beacons useful for boosting a dense row of assembling machines or chemical plants far beyond what direct module installation alone could achieve.
 
-## Overview
+Beacons consume a large amount of power regardless of whether their affected machines are running.
 
-Beacons are large structures that transmit module effects to nearby machines within a 9-tile radius. They only accept speed and efficiency modules (not productivity modules), and allow players to share module bonuses across multiple machines efficiently, though with reduced effectiveness.
+## When to use beacons
 
-**Content to add:**
-- Beacon mechanics and range
-- Module transmission and effectiveness reduction
-- Power consumption
-- Optimal beacon placement patterns
-- Accessibility considerations for beacon placement
-- Scanner and cursor usage with beacons
-- When beacons are worth the investment
-- Beacon-to-machine ratios
+Beacons become worthwhile in the late game when you need to dramatically increase the throughput of a production line without physically expanding it. A common pattern is to surround a row of assembling machines with speed module beacons, then install productivity modules directly in the machines themselves. The speed modules counteract the slowdown from productivity modules while the productivity bonus stacks up over time.
 
-## Topics to Cover
+Efficiency module beacons are less common but can be used to reduce the power draw of a machine cluster.
 
-### Beacon Mechanics
-- 9-tile effect radius (coverage area)
-- 50% effectiveness reduction for transmitted modules
-- Module slot count (2 slots per beacon)
-- Power consumption (high)
-- Effect stacking from multiple beacons
+## Placement
 
-### Strategic Uses
-- Endgame production optimization
-- Speed beacons for megabase designs
-- Efficiency beacons for power management
-- Balancing beacon count vs direct modules
-- Space efficiency in large factories
+Because a machine can receive effects from multiple overlapping beacons, optimal beacon layouts try to maximize the number of beacons in range of each machine. For a row of assembling machines, placing beacons on both sides of the row ensures each machine is covered from two directions. Denser arrangements are possible but require more planning.
 
-### Accessibility Considerations
-- Placing beacons without visual range indicators
-- Calculating beacon coverage using Scanner
-- Cursor techniques for beacon grids
-- Audio feedback for beacon effect ranges
+The Scanner tool can help you verify coverage: place a beacon, then scan the surrounding area to confirm which machines fall within range.
 
-## Related Technologies
-
-- **Effect Transmission**: Unlocked with production and utility science
-
-## Related Pages
-
-- [[Modules]] - Module types and effects
-- [[Assembling-Machines]] - Machines affected by beacons
-- [[Rocket-Construction-and-Space-Science]] - Late game optimization
+For full stats and placement patterns, see the [official Factorio wiki page on beacons](https://wiki.factorio.com/Beacon).
 
 ---
 
-*This stub page will be expanded with detailed accessibility-focused content for v2.0.*
+[[Home]] | See also: [[Modules]] | [[Assembling Machines]] | [[Labs and Technologies]]

@@ -17,7 +17,7 @@ Once crafted, you can place the rocket silo down and connect power. To begin ass
 
 When the rocket is fully assembled, the silo will play its sirens as its doors open and the rocket rises outward, ready for launch. The rocket has a single inventory slot for cargo. The cargo could be anything but usually satellites are placed there when unlocked.
 
-When you are ready to launch the rocket, be sure to save the game beforehand. You can launch the rocket by facing the silo and pressing SPACE.
+When you are ready to launch the rocket, be sure to save the game beforehand. You can launch the rocket from the silo's menu.
 
 
 # Late game: What can you do after launching a rocket?
@@ -29,7 +29,16 @@ The main idea of the late game is to explore how much further you can scale up a
 
 Scaling up comes with new inherent challenges. Mega factories usually take dozens or hundreds of hours to plan and build so that they run without getting stuck. This means you need to get lots of items around efficiently. Meanwhile, individual ore patches run out and so you need to travel further out to reach new ones. The size of the map is practically infinite, so how far you can go is determined by your design abilities. Many people like to aim for 100 SPM or 1000 SPM to see if they can do it, but it is not easy.
 
-When you aim to go larger than a couple thousand SPM, as some mad lads do, your new limiting factor becomes the performance of your actual computer, because the game starts to slow down while trying to run thousands of machines at once. At this scale, the new term to talk about is UPS, or "Updates Per Second", referring to the running speed of the game, which is 60 by default and it ticks down as you scale up. 
+When you aim to go larger than a couple thousand SPM, as some mad lads do, your new limiting factor becomes the performance of your actual computer, because the game starts to slow down while trying to run thousands of machines at once. At this scale, the new term to talk about is UPS, or "Updates Per Second", referring to the running speed of the game, which is 60 by default and it ticks down as you scale up.
 
-Megabase building strategies may require features such as automatic multi-train systems or flying robots. Some of these features are currently not supported by Factorio Access, but megabasing with existing tools would be possible.
+# Infinite researches
+
+Late game research consists almost entirely of infinite researches — technologies that can be repeated indefinitely, with each level costing more science packs than the last. Categories include mining productivity, weapon damage upgrades, robot speed and cargo size, and artillery range. Mining productivity is generally the most impactful over time, as each level compounds to yield significantly more ore from the same patches.
+
+There is no endpoint to infinite research. Most players pick a target (such as a certain SPM or mining productivity level) and build toward it.
+
+---
+
+[[Home]] | See also: [[Advanced Oil Processing]] | [[Nuclear Power]] | [[Labs and Technologies]] | [[Spidertrons]]
+
 
