@@ -1,9 +1,5 @@
 # Fluid Handling Basics
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
-
-
 Factorio has various fluids including water, steam, crude oil, and sulfuric acid. Each fluid has a precise temperature that does not change on its own over time. Fluids are transported primarily through pipes, and later in the game through storage tanks, steel barrels, and fluid wagons on trains.
 
 A network of connected pipes and fluid-handling buildings forms a fluid system. Without pumps, fluid spreads passively through the system until it is equally distributed across all connected pipes by percentage fullness. Fluids cannot mix, and any action that would cause two different fluids to meet is automatically blocked with a warning sound. This means pipe networks carrying different fluids must be kept physically separated.
