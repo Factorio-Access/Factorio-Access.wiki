@@ -1,9 +1,5 @@
 # Cars and Tanks
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
-
-
 ## Burner vehicles
 
 Cars and tanks are burner vehicles that consume fuel while accelerating. More processed fuels (solid fuel, rocket fuel) improve acceleration and top speed. Vehicles can carry items in their cargo slots as well as fuel slots. Picking up a vehicle empties its cargo first, then removes the vehicle itself — any partially burned fuel item is lost.
