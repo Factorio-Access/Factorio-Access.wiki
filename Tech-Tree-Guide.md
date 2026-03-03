@@ -40,4 +40,8 @@ The main path requires **Advanced Oil Processing**, **Advanced Material Processi
 
 Other optional technologies in this phase cover uranium processing and laser weapons.
 
+## Later in the Game
+
+The game stops being linear at this point. One can pursue production science or utility science and head towards rocket construction, advanced combat, and so on.
+
 [[Home]] | See also: [[Labs and Technologies]] | [[Early Game Milestones]]
