@@ -1,8 +1,6 @@
-# Under Construction
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+# Circuit Networks
 
 Circuit networks are created by connecting machines using red or green circuit wires. The wires carry virtual signals between machines instantly. Every machine in a network can read every signal, and some machines can publish signals to the network. Machines can also be given enabled conditions, which make them run only when a particular signal meets a particular threshold.
 

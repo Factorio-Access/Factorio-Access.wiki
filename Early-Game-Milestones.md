@@ -1,8 +1,4 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 # Early Game Milestones
 

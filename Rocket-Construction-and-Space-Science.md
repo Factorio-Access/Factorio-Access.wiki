@@ -1,8 +1,4 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 # Entering the Late Game
 For the sake of this wiki, the late game in Factorio can be considered to begin when you finish researching the rocket silo. Since this research requires 1000 units each of the five main science packs, it puts your production capabilities to the test.
@@ -50,5 +46,3 @@ There is no endpoint to infinite research. Most players pick a target (such as a
 
 **External links:**
 - [Official Factorio Wiki: Rocket silo](https://wiki.factorio.com/Rocket_silo)
-
-

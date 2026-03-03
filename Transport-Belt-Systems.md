@@ -1,8 +1,6 @@
-# Under Construction
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Prerequisite:** This page covers advanced belt techniques. For belt fundamentals, read [[Transport Belt Basics]] first.
 
 # Transport Belt Systems
 

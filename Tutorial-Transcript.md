@@ -1,8 +1,4 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 # About this page
 This page is a transcript for the in-game tutorial steps. Note that the first step for each chapter is the chapter title, so numbering begins at 2.
@@ -1565,4 +1561,3 @@ You can instruct to repeat the last spoken phrase by pressing "CONTROL + TAB". T
 ### 26: More info at the wiki
 
 While the basics are covered here, there are several more features and tricks and shortcuts that you can find on the Factorio Access Wiki. Here is the link: https://github.com/Crimso777/Factorio-Access/wiki
-

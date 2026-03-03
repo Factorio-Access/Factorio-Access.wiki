@@ -1,8 +1,4 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 # Introduction to enemies
 Enemies on the planet of Nauvis are collectively known as the biters, which is also the name of a specific enemy type. The enemies in general are giant bugs that live in hives and they are spread across the world. The four overall types of enemies are biters, spitters, worms, and spawners. You can use the enemy alert system to determine how close you are to the nearest enemy. The alert sounds like marching insects in a way. Level 1 alerts have the lowest rate and they indicate an enemy is within 100 tiles. More rapid alerts mean that you are closer and you should be careful about being attacked, unless you are in peaceful mode.
@@ -74,4 +70,3 @@ For large enemies, even a single one is deadly unless you have strong armor and 
 
 **External links:**
 - [Official Factorio Wiki: Biter](https://wiki.factorio.com/Biter)
-

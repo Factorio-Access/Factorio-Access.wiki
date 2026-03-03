@@ -1,8 +1,6 @@
-# Under Construction
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Prerequisite:** This page covers logistic networks. For worker robot fundamentals, read [[Worker Robots Basics]] first.
 
 # Introduction to logistic networks
 Logistic networks can be summarized by the premise of logistic robots moving items between special logistic chests that are within range of roboports. Depending on how you set up your chests, this idea can be very powerful. Logistic chests and robots become an alternative to using transport belts, although both systems have key advantages and disadvantages.

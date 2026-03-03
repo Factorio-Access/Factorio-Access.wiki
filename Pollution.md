@@ -1,8 +1,4 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
+> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 # Pollution
 Pollution in Factorio comes mainly in the form of air pollution. It is a byproduct of your machines and its production is inevitable, but it can be reduced greatly if you follow certain strategies. Pollution is measured on a per-chunk basis, with a chunk being a 32 by 32 tile square. Pollution accumulates in the chunks with working machines and spreads outward. Usually this spread results in a big pollution cloud surrounding your factory area, with decreasing levels of intensity towards the outer edges.
@@ -78,4 +74,3 @@ By themselves, productivity modules make a machine pollute a lot more. On the ot
 
 **External links:**
 - [Official Factorio Wiki: Pollution](https://wiki.factorio.com/Pollution)
-
