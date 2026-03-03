@@ -1,9 +1,5 @@
 # Solar Power and Accumulators
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
-
-
 ## Solar panels
 
 A solar panel is a 3×3 building that generates electricity from daylight. Output scales linearly with sunlight — up to a peak of 60 kW during full daylight, dropping to zero at night. Because days on Nauvis are considerably longer than nights, each solar panel averages 42 kW of power output over a full day-night cycle.
