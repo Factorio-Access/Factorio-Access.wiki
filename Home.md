@@ -1,7 +1,5 @@
 # Welcome to the Factorio Access Wiki!
 
-**WARNING: This wiki is being updated for Factorio 2.0 and Factorio Access v0.16+ but several pages are still WORK IN PROGRESS.**
-
 This wiki provides supplementary information for playing Factorio with the Factorio Access mod. It is written and maintained by the mod's developers and community.
 
 ---
