@@ -1,9 +1,5 @@
 # Assembling Machines
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
-
-
 The assembling machine is the key component for automating production. It is a 3×3 square machine that runs on electricity and automates crafting recipes for you. Inserters can access it from any tile around its perimeter, and long-handed inserters can reach it from one tile further away.
 
 An assembling machine is configured with one recipe at a time. Once set, it crafts that recipe continuously as long as it has power, ingredients, and output space. It accepts one batch of ingredients at a time with no crafting queue, and unlike hand crafting it cannot perform intermediate crafting steps — it must be given the exact ingredients its recipe requires. Each ingredient and product slot holds up to one stack, though during normal operation inserters keep the slots moving so that items flow through rather than accumulate.
