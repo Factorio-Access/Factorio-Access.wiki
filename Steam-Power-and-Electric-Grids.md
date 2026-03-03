@@ -1,9 +1,5 @@
 # Steam Power and Electric Grids
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
-
-
 Nearly every machine that is not a burner machine requires electricity to operate. This includes labs, so generating electricity is one of the first milestones in the game. The first available power source is steam power, built from offshore pumps, boilers, and steam engines. Later technologies unlock solar panels, accumulators, and nuclear power.
 
 Electricity is distributed through electric pole networks. All machines within the supply range of a connected pole automatically receive power. Supply and demand are matched instantly across the whole network — if demand exceeds supply, all machines slow down proportionally rather than some stopping while others run. An oversupplied network charges any available accumulators and then throttles generators back to match demand.
