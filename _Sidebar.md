@@ -48,7 +48,7 @@
 
 [Circuit Network](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/circuit-network.md)
 
-### Other Websites (External)
+### Other Websites (external)
 
 [Official Factorio Wiki](https://wiki.factorio.com/)
 
