@@ -1,8 +1,5 @@
 # Entering the Late Game
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
-
 For the sake of this wiki, the late game in Factorio can be considered to begin when you finish researching the rocket silo. Since this research requires 1000 units each of the five main science packs, it puts your production capabilities to the test.
 
 Afterwards, you need to craft the rocket silo, which is fairly expensive, and then assemble the rocket, which is quite expensive. When the rocket is built, you can launch it, either empty or with cargo, and this will count as winning the game. The victory music will play. However, there is more to do if you choose to keep going. This is when you begin the actual late game. 
