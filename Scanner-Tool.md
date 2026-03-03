@@ -1,6 +1,8 @@
+# Scanner Tool
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Scanner Tool
+
 
 The scanner is your primary tool for finding things across the map. If the cursor is how you operate on individual entities, the scanner is how you locate them in the first place. It surveys a large area around your character and organizes everything it finds into a navigable list, sorted by distance.
 

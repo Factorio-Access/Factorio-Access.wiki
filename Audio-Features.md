@@ -1,6 +1,8 @@
+# Audio Features
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Audio Features
+
 
 Factorio Access adds several audio systems on top of Factorio's own sound design. These systems give you spatial awareness, navigation feedback, and situational alerts that substitute for information that sighted players get by looking at the screen. This page covers the mod-specific audio features. For the sonifier system and sound file details, see [[About Game Sounds]].
 

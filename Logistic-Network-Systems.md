@@ -1,8 +1,10 @@
+# Introduction to logistic networks
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 > **Prerequisite:** This page covers logistic networks. For worker robot fundamentals, read [[Worker Robots Basics]] first.
 
-# Introduction to logistic networks
+
 Logistic networks can be summarized by the premise of logistic robots moving items between special logistic chests that are within range of roboports. Depending on how you set up your chests, this idea can be very powerful. Logistic chests and robots become an alternative to using transport belts, although both systems have key advantages and disadvantages.
 
 You can partially set up a logistic network as soon as you unlock logistic robots, which unlocks storage chests and passive provider chests. This also allows you to run personal logistics, which is great for inventory management. Meanwhile, using the full potential of the logistic network requires you to research the technology of "logistic system" with utility science packs. This allows you to unlock chests that can make logistic requests.

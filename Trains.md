@@ -1,6 +1,8 @@
+# Trains
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Trains
+
 
 ## What trains are for
 

@@ -1,6 +1,8 @@
+# Spidertrons
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Spidertrons
+
 
 The Spidertron is a late-game vehicle that walks on articulated legs, letting it traverse terrain that cars and tanks cannot cross. It is unlocked with space science and is one of the most expensive items in the game to craft. It has a large equipment grid, a sizeable cargo inventory, and fires rockets automatically at nearby enemies using the same aim assist system as the player on foot.
 

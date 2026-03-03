@@ -1,6 +1,8 @@
+# Armor Equipment and Guns
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Armor Equipment and Guns
+
 
 For full keybind references and advanced details, see the [FA docs page on combat](../blob/master/docs/features/combat.md).
 

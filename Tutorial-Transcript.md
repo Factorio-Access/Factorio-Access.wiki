@@ -1,6 +1,8 @@
+# About this page
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# About this page
+
 This page is a transcript for the in-game tutorial steps. Note that the first step for each chapter is the chapter title, so numbering begins at 2.
 
 # Tutorial Transcript for Mod Version 0.12.0

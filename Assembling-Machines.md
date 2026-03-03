@@ -1,6 +1,8 @@
+# Assembling Machines
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Assembling Machines
+
 
 The assembling machine is the key component for automating production. It is a 3×3 square machine that runs on electricity and automates crafting recipes for you. Inserters can access it from any tile around its perimeter, and long-handed inserters can reach it from one tile further away.
 

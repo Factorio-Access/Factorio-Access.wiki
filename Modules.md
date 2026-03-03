@@ -1,6 +1,8 @@
+# Modules
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Modules
+
 
 Modules are devices placed inside electric-powered machines to modify their behavior. Using modules is optional, but producing some of them is required for progression since they are ingredients in advanced recipes. A module's effects apply as percentages and are the same in any machine that accepts it. When multiple modules are installed in the same machine, their effects add up linearly.
 

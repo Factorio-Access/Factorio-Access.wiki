@@ -1,6 +1,8 @@
+# Kruise Kontrol
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Kruise Kontrol
+
 
 Kruise Kontrol (spelled with two Ks) is a mod originally by Factorio developer Klonan, forked and integrated into Factorio Access as a dependency. It lets your character act autonomously — walking somewhere, collecting resources, building from ghosts, fighting enemies — based on what the cursor is targeting when you activate it.
 

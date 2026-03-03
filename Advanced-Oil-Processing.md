@@ -1,8 +1,10 @@
+# Advanced oil processing
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 > **Prerequisite:** This page covers advanced oil processing. For basic oil logistics, read [[Oil Logistics and Basic Processing]] first.
 
-# Advanced oil processing
+
 Advanced oil processing requires both water and crude oil as inputs from specific input pipes that cannot be switched. The recipe produces heavy oil, light oil, and petroleum gas from specific output pipes that cannot be switched. With five different fluids involved, advanced oil processing tends to cause pipe spaghetti unless one carefully plans their pipe layouts. Despite the increased complexity, advanced oil processing is worthwhile because it produces more petroleum gas from the same amount of crude oil and produces the other two fluids on top of that. Furthermore, the heavy oil and light oil are required for late game recipes.
 
 # Advanced oil products

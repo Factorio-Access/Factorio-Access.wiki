@@ -1,6 +1,8 @@
+# Nuclear Power Intro
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Nuclear Power Intro
+
 
 Nuclear power is a relatively complex but highly effective way to generate large quantities of electricity. It is unlocked during the midgame with chemical science. In a nutshell, nuclear power requires you to mine and process uranium to create fuel cells, which are consumed by nuclear reactors. The reactors put out heat, which is transferred to heat exchanger units via special solid heat pipes. The heat exchangers, similar to boilers, take heat and water to create steam, but at high temperature. The high temperature steam is consumed to generate power at steam turbines, which are essentially high temperature steam engines.
 

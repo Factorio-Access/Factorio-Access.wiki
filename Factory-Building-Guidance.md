@@ -1,6 +1,8 @@
+# Note on this chapter
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Note on this chapter
+
 This chapter is a little different from the others, because the focus is not features of the game but popular tips and ideas developed by the community. We recommend that you explore game features your own way, but the tips would save you some time and headaches, and the techniques may be interesting to try out.
 
 Some entries on this page are tagged as concepts, techniques, or full tutorials. The concept tag is for a general idea of how to approach something. The technique tag is for a design idea with some specifications on how to do something, but it can be modified or combined with other ideas easily. A full tutorial is a walk-through of how to build someone’s specific design that meets a given goal.  

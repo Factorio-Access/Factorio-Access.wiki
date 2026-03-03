@@ -1,6 +1,8 @@
+# Combat Robots
+
 > **Prerequisite:** Combat robot capsules are thrown like grenades. Read [[Armor Equipment and Guns]] for capsule controls first.
 
-# Combat Robots
+
 
 Combat robots are deployable fighting units that automatically attack nearby enemies after you throw their capsule. They are used like grenades — see [[Armor Equipment and Guns]] for capsule controls.
 

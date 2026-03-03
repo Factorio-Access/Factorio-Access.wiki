@@ -1,6 +1,8 @@
+# Beacons
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Beacons
+
 
 Beacons are 3×3 structures that broadcast the effects of their installed modules to nearby machines. They accept speed and efficiency modules only — productivity modules cannot be used in beacons. Each beacon has 2 module slots, and its effects reach machines within a 9-tile radius of the beacon's edge. However, transmitted effects are only 50% as strong as the same module installed directly in a machine.
 

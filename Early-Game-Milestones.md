@@ -1,6 +1,8 @@
+# Early Game Milestones
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Early Game Milestones
+
 
 Since there is a lot you can do at the start of the game, one can often wonder what they should do. Before the mod had the tutorials built in, we offered some high-level guidance using these milestones. They can be considered as unofficial achievements. Each is connected to wiki chapters.
 

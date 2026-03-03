@@ -1,6 +1,8 @@
+# Mod Cursor Features
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Mod Cursor Features
+
 
 The mod replaces the mouse with a keyboard-controlled cursor. This cursor can move anywhere on the tile grid — including off-screen tiles — and handles everything the mouse would in vanilla Factorio: selecting entities, creating building previews, and performing actions in the world.
 

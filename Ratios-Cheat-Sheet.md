@@ -1,6 +1,8 @@
+# About this page 
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# About this page 
+
 This page summarizes common ratios to use while factory building in version 2.0. It is inspired by the [Factorio Cheat Sheet](https://factoriocheatsheet.com/), which is a community-made webpage that is concise but heavily visual. 
 
 # Common crafting ratios

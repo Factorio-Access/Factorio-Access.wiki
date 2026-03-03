@@ -1,6 +1,8 @@
+# Machine Status Signals
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Machine Status Signals
+
 
 This page explains how to read the status of machines and understand what signals they're sending about their operation. Understanding machine statuses is essential for troubleshooting production problems and maintaining an efficient factory.
 

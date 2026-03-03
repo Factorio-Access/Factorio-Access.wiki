@@ -1,6 +1,8 @@
+# Fluid Handling Basics
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
-# Fluid Handling Basics
+
 
 Factorio has various fluids including water, steam, crude oil, and sulfuric acid. Each fluid has a precise temperature that does not change on its own over time. Fluids are transported primarily through pipes, and later in the game through storage tanks, steel barrels, and fluid wagons on trains.
 

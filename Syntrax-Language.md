@@ -1,8 +1,10 @@
+# Syntrax Language
+
 > **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 > **Prerequisite:** Syntrax builds directly on the virtual train builder. If you have not yet unlocked trains and worked through the [[Trains]] page, start there first — Syntrax will not make sense without that foundation.
 
-# Syntrax Language
+
 
 Syntrax is a text language for building rail layouts. It lets you write down what you would otherwise do step by step in the virtual train builder, and adds constructs for repetition and branching that would be tedious to do by hand. It is designed so that knowing the virtual train is enough to reason about a Syntrax program, but it is nonetheless a programming language.
 
