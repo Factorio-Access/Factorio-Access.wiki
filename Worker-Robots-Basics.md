@@ -1,8 +1,5 @@
 # Introduction to worker robots
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
-
 Worker robots are flying robots that assist you with managing items and construction work. They are not necessary for completing the game but you can do handy things with them. Logistic robots assist with tasks like personal inventory management, simplified assembling machine setups, item transport across the factory, and mall building. Construction robots assist with tasks like automated repairing, rebuilding ghosts of destroyed buildings, and using blueprints to copy and paste building arrangements.
 
 All worker robots require flying robot frames in order to craft them. Crafting this intermediate part requires lubricant, which is a product obtained from advanced oil processing. Most worker robot features can be unlocked with chemical science research, and their carrying capacity and flying speed can be significantly improved via research. Only the advanced logistic chests require utility science to unlock, but they are very useful.
