@@ -2,8 +2,6 @@
 
 This wiki provides supplementary information for playing Factorio with the Factorio Access mod. It is written and maintained by the mod's developers and community.
 
----
-
 ## Getting Started
 
 If you are new here, reading through the rest of this home page first is recommended as the introduction.
