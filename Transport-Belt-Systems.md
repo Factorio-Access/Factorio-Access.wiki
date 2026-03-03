@@ -1,10 +1,6 @@
 # Transport Belt Systems
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
 > **Prerequisite:** This page covers advanced belt techniques. For belt fundamentals, read [[Transport Belt Basics]] first.
-
-
 
 This page covers splitters and advanced belt techniques. For belt and underground belt fundamentals, see [[Transport Belt Basics]].
 
