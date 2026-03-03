@@ -26,7 +26,7 @@
 
 [[Contributing]]
 
-### Main Repo
+### Main Repo (external)
 
 [README](https://github.com/Factorio-Access/FactorioAccess)
 
@@ -34,7 +34,7 @@
 
 [Tutorial Transcript](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/tutorial-transcript.md)
 
-### Docs (Controls)
+### Docs and Controls (external)
 
 [Basics](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md)
 
@@ -48,7 +48,7 @@
 
 [Circuit Network](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/circuit-network.md)
 
-### External
+### Other Websites (External)
 
 [Official Factorio Wiki](https://wiki.factorio.com/)
 
