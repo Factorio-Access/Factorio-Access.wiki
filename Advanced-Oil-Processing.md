@@ -1,7 +1,5 @@
 # Advanced oil processing
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
 > **Prerequisite:** This page covers advanced oil processing. For basic oil logistics, read [[Oil Logistics and Basic Processing]] first.
 
 
