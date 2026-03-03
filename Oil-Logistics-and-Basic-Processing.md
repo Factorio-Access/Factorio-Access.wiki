@@ -1,6 +1,6 @@
 # Oil Logistics and Basic Processing
 
-Oil is a resource required for several intermediate and advanced equipment.
+Oil is a resource required for intermediate and advanced equipment.
 
 ## Obtaining and transporting oil
 
