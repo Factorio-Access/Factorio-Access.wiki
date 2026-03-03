@@ -2,8 +2,6 @@
 
 This page follows up on the [[Wiki Home Page|Home]]. Other pages are listed here in multiple ways to make them more discoverable.
 
----
-
 ## General Reference
 
 These pages offer info when exploring the wider context of the mod. 
