@@ -1,6 +1,6 @@
 # Compass Valley
 
-**NOTE:** This page is a stub for Compass Valley 2 for Factorio Access v2.0. You can assist by adding more information
+> **NOTE:** This page is a stub for Compass Valley 2 for Factorio Access v2.0. You can assist by adding more information
 
 ---
 
