@@ -180,7 +180,7 @@ Most audio menus support searching for single keywords to find matching items or
 
 # 5. Rails and trains
 
-NOTE: This section is partially outdated.
+> **Note:** This section may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 ## Train menu
 The train menu of the mod gives information about the structure and contents and schedule of a train. In vanilla, this information can be obtained from visual observation and sidebar menus and the graphical train menu. Similarly, the train menu allows examining and editing train schedules like in the vanilla menu. 
@@ -218,7 +218,7 @@ The mod release packages now include the mod [Stop on Red by DaveMcW](https://mo
 
 # 6. Roads and cars
 
-NOTE: This section is partially outdated.
+> **Note:** This section may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 ## Car collision alerts
 The mod has a driving system where the object ahead of you beeps at a frequency that explains how close it is. You are able to press a key to read out its name and distance from you.
@@ -237,7 +237,7 @@ This feature has been added for cars and tanks for an enhanced audio experience.
 
 # 7. Combat
 
-NOTE: This section is partially outdated.
+> **Note:** This section may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
 
 ## Enemy proximity alerts
 Depending on how close a player is to the nearest enemy, an alert sound plays. This is an alternative to visually tracking enemies.
