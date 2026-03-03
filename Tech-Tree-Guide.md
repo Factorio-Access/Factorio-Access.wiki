@@ -1,9 +1,3 @@
-# Under Construction
-
-This page is being updated for Factorio Access v2.0 and may be incomplete.
-
----
-
 # Tech Tree Guide
 
 This page offers guidance on navigating the technology tree across the main phases of a Freeplay game. For descriptions of individual science packs and how labs work, see [[Labs and Technologies]].
