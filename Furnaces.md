@@ -30,4 +30,16 @@ The electric furnace runs on electricity rather than solid fuel, which means no 
 
 Its more significant advantage is compatibility with modules and beacons, which become available with advanced research. These allow you to push furnace speed and efficiency well beyond what burner furnaces can achieve. For large-scale late-game smelting, the electric furnace is the standard choice.
 
-[[Home]] | See also: [[Mining]] | [[Natural Resources]] | [[Chests]] | [[Modules]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Mining]]
+- [[Natural Resources]]
+- [[Chests]]
+- [[Modules]]
+
+**External links:**
+- [Official Factorio Wiki: Furnace](https://wiki.factorio.com/Furnace)

@@ -55,4 +55,14 @@ A single belt works as a great point-to-point transport solution. A group of bel
 
 Splitters and advanced belt topics are covered on the [[Transport Belt Systems]] page.
 
-[[Home]] | See also: [[Transport Belt Systems]] | [[Inserters]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Transport Belt Systems]]
+- [[Inserters]]
+
+**External links:**
+- [Official Factorio Wiki: Transport belt](https://wiki.factorio.com/Transport_belt)

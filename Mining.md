@@ -38,4 +38,15 @@ Some ores cannot be mined by hand at all and instead require electric mining dri
 
 For setting up a full automated mining and smelting line, see the [[Furnaces]] page.
 
-[[Home]] | See also: [[Natural Resources]] | [[Furnaces]] | [Basics reference](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md)
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Natural Resources]]
+- [[Furnaces]]
+
+**External links:**
+- [Official Factorio Wiki: Mining](https://wiki.factorio.com/Mining)
+- [FA Docs: basics](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md)

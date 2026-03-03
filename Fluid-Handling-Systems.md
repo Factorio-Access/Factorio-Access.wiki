@@ -36,4 +36,15 @@ A barrel holds exactly 50 units of any fluid and can be moved like a regular ite
 
 Barrels are useful for transporting fluids in situations where pipes are impractical, such as shipping crude oil by train before fluid wagons are unlocked. The downsides are the overhead of managing empty barrels and the generally lower throughput compared to piped systems.
 
-[[Home]] | See also: [[Fluid Handling Basics]] | [[Steam Power and Electric Grids]] | [[Oil Logistics and Basic Processing]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Fluid Handling Basics]]
+- [[Steam Power and Electric Grids]]
+- [[Oil Logistics and Basic Processing]]
+
+**External links:**
+- [Official Factorio Wiki: Pipe](https://wiki.factorio.com/Pipe)

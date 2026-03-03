@@ -12,4 +12,13 @@ For full details on robot stats and behavior, see the [official Factorio wiki pa
 
 ---
 
-[[Home]] | See also: [[Armor Equipment and Guns]] | [[Worker Robots Basics]] | [[Cars and Tanks]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Armor Equipment and Guns]]
+- [[Worker Robots Basics]]
+- [[Cars and Tanks]]
+
+**External links:**
+- [Official Factorio Wiki: Combat robot](https://wiki.factorio.com/Combat_robot)

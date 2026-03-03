@@ -40,12 +40,18 @@ Gun turrets are automated defensive structures that shoot at enemies within rang
 - **Turrets**: Unlocked with automation science (red)
 - **Military Science Pack**: Required for advanced turret upgrades
 
-## Related Pages
-
-- [[Enemies]] - Enemy types and behavior
-- [[Pollution]] - How pollution attracts enemies
-- [[Armor-Equipment-and-Guns]] - Personal combat equipment
+*This stub page will be expanded with detailed accessibility-focused content for v2.0.*
 
 ---
 
-*This stub page will be expanded with detailed accessibility-focused content for v2.0.*
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Early Game Combat]]
+- [[Enemies]]
+- [[Pollution]]
+- [[Radars and Charting]]
+
+**External links:**
+- [Official Factorio Wiki: Wall](https://wiki.factorio.com/Wall)

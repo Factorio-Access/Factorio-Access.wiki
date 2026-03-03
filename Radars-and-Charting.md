@@ -45,12 +45,16 @@ Radars are structures that reveal nearby terrain and continuously scan the surro
 
 - Unlocked with logistics science (green)
 
-## Related Pages
-
-- [[Scanner Tool]] (Mod Features) - How Scanner interacts with charted areas
-- [[Travel Points]] (Mod Features) - Navigation to charted locations
-- [[Mod Cursor Features]] (Mod Features) - Cursor navigation benefits
+*This stub page will be expanded with detailed accessibility-focused content for v2.0.*
 
 ---
 
-*This stub page will be expanded with detailed accessibility-focused content for v2.0.*
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Enemies]]
+- [[Scanner Tool]]
+
+**External links:**
+- [Official Factorio Wiki: Radar](https://wiki.factorio.com/Radar)

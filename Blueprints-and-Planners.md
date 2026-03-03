@@ -42,4 +42,16 @@ The copy-paste tool (`CTRL + C`) creates a temporary blueprint in hand without s
 
 Blueprint books store multiple blueprints in a single portable item. Factorio Access supports importing blueprint books and copying blueprints out of them into hand. Creating or editing blueprint books is not yet supported.
 
-[[Home]] | See also: [[Kruise Kontrol]] | [[Worker Robots Basics]] | [[Logistic Network Systems]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Kruise Kontrol]]
+- [[Worker Robots Basics]]
+- [[Logistic Network Systems]]
+
+**External links:**
+- [Official Factorio Wiki: Blueprint](https://wiki.factorio.com/Blueprint)
+- [FA Docs: blueprints-and-planners](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/blueprints-and-planners.md)

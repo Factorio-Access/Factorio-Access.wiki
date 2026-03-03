@@ -26,4 +26,13 @@ For more advanced setups, a circuit network can trigger steam turbines to start 
 
 ---
 
-[[Home]] | See also: [[Steam Power and Electric Grids]] | [[Electric Poles and Grids]] | [[Nuclear Power]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Steam Power and Electric Grids]]
+- [[Electric Poles and Grids]]
+- [[Nuclear Power]]
+
+**External links:**
+- [Official Factorio Wiki: Solar panel](https://wiki.factorio.com/Solar_panel)

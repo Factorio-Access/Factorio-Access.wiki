@@ -39,6 +39,16 @@ There is no endpoint to infinite research. Most players pick a target (such as a
 
 ---
 
-[[Home]] | See also: [[Advanced Oil Processing]] | [[Nuclear Power]] | [[Labs and Technologies]] | [[Spidertrons]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Advanced Oil Processing]]
+- [[Nuclear Power]]
+- [[Labs and Technologies]]
+- [[Spidertrons]]
+
+**External links:**
+- [Official Factorio Wiki: Rocket silo](https://wiki.factorio.com/Rocket_silo)
 
 

@@ -38,4 +38,15 @@ Load balancing is the practice of distributing a supply of items evenly across m
 
 The basic tool for load balancing is the splitter. A single splitter between two parallel belts carrying the same item will equalise flow across both. For larger setups, chaining splitters between every neighbouring belt pair provides basic balancing — items overflow from saturated outputs to underused ones naturally. The Factorio community has developed many multi-splitter configurations for perfectly balanced networks at any scale, which are worth looking up if high-throughput balancing becomes a priority.
 
-[[Home]] | See also: [[Transport Belt Basics]] | [[Inserters]] | [[Assembling Machines]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Transport Belt Basics]]
+- [[Inserters]]
+- [[Assembling Machines]]
+
+**External links:**
+- [Official Factorio Wiki: Transport belt](https://wiki.factorio.com/Transport_belt)

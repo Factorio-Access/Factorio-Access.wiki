@@ -36,4 +36,14 @@ The tank has 80 cargo slots and accepts inserter interaction like a chest.
 
 ---
 
-[[Home]] | See also: [[Kruise Kontrol]] | [[Early Game Combat]] | [[Armor Equipment and Guns]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Kruise Kontrol]]
+- [[Early Game Combat]]
+- [[Armor Equipment and Guns]]
+
+**External links:**
+- [Official Factorio Wiki: Car](https://wiki.factorio.com/Car)
+- [FA Docs: combat](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/combat.md)

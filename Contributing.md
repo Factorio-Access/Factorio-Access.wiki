@@ -67,3 +67,12 @@ The full contributing guidelines, including setup instructions, code standards, 
 ## Translations
 
 Factorio itself supports many languages and we are interested in the mod supporting languages other than English. In its earlier iterations, the mod had many hardcoded strings rather than localizable ones but meaningful progress has been made to make the mod localizable. However, this mod has a ***lot*** of custom text in its locale files, in the tutorial, and elsewhere. With so much text to maintain, we are subject to a critical mass problem: We can only maintain a language if speakers of that language are perpetually willing to contribute and stay in sync with mod development ***and*** support. This would be feasible for very few languages. With the above concern in mind, we still welcome contributions to the locale files because any critical mass needs to start somewhere. If you are willing to contribute to translation efforts while weighing these considerations, please get in touch.
+
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Mod History]]
+- [[Frequently Asked Questions]]

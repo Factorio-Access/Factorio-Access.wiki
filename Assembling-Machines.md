@@ -26,4 +26,17 @@ Belts carrying two item types — one per lane — extend this further, giving a
 
 Machines in a row can be placed tightly to maximise density, or spaced apart to allow walking between them or direct insertion from one machine to the next.
 
-[[Home]] | See also: [[Labs and Technologies]] | [[Modules]] | [[Factory Building Guidance]] | [[Transport Belt Systems]] | [[Machine Status Signals]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Labs and Technologies]]
+- [[Modules]]
+- [[Factory Building Guidance]]
+- [[Transport Belt Systems]]
+- [[Machine Status Signals]]
+
+**External links:**
+- [Official Factorio Wiki: Assembling machine](https://wiki.factorio.com/Assembling_machine)

@@ -62,3 +62,16 @@ For large enemies, even a single one is deadly unless you have strong armor and 
 * Even though driving is weakly supported, vehicles (mainly the car and the tank) can be effective in combat without driving them much. The idea would be to place one down facing the enemy base, filling it with a small amount of fuel and one stack of bullets, and slowly driving it in. You can deploy capsule drones while sitting inside, and you can use the vehicle gun at first instead of your own submachine gun because the vehicle gun shoots faster and with slightly higher range, and it also has automatic aiming. If the vehicle you are sitting in is destroyed, its inventory is lost but players are safely ejected.
 * There are other combat options such as grenades and land mines, but these options have not been made accessible.
 
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Early Game Combat]]
+- [[Pollution]]
+- [[Walls and Turrets]]
+
+**External links:**
+- [Official Factorio Wiki: Biter](https://wiki.factorio.com/Biter)
+

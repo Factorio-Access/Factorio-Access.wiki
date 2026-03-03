@@ -93,4 +93,14 @@ The trains overview (`ALT + W` from the world menu) lists all trains. From it yo
 
 ---
 
-[[Home]] | See also: [[Cars and Tanks]] | [[Fluid Handling Systems]] | [[Logistic Network Systems]] | [Docs: Rails](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/rails.md) | [Official Factorio Wiki: Railway](https://wiki.factorio.com/Railway)
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Cars and Tanks]]
+- [[Fluid Handling Systems]]
+- [[Logistic Network Systems]]
+
+**External links:**
+- [Official Factorio Wiki: Railway](https://wiki.factorio.com/Railway)
+- [FA Docs: rails](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/rails.md)

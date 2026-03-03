@@ -121,8 +121,15 @@ Teleportation is particularly useful after selecting an entry from the scanner l
 
 For the complete key reference, see [FA Docs: basics.md](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md). To learn the cursor system hands-on, chapters 1–4 of the [[Tutorial Transcript]] walk through everything step by step.
 
-Related wiki pages:
+---
 
-- [[Scanner Tool]] — Finding and navigating to distant entities
-- [[Travel Points]] — Saving named locations and fast-traveling to them
-- [[Kruise Kontrol]] — Automated walking, building, and combat triggered from the cursor
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Scanner Tool]]
+- [[Travel Points]]
+- [[Kruise Kontrol]]
+
+**External links:**
+- [FA Docs: basics](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md)

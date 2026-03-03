@@ -39,4 +39,13 @@ A third recipe that oil refineries offer is coal liquification, which is unlocke
 
 ---
 
-[[Home]] | See also: [[Oil Logistics and Basic Processing]] | [[Fluid Handling Systems]] | [[Rocket Construction and Space Science]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Oil Logistics and Basic Processing]]
+- [[Fluid Handling Systems]]
+- [[Rocket Construction and Space Science]]
+
+**External links:**
+- [Official Factorio Wiki: Oil processing](https://wiki.factorio.com/Oil_processing)

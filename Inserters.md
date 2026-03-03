@@ -57,4 +57,15 @@ Stack inserters are special fast inserters in Factorio Space Age. They are unloc
 
 Note that collecting from stacks of items on belts can be done by any inserter.
 
-[[Home]] | See also: [[Transport Belt Basics]] | [[Chests]] | [[Furnaces]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Transport Belt Basics]]
+- [[Chests]]
+- [[Furnaces]]
+
+**External links:**
+- [Official Factorio Wiki: Inserter](https://wiki.factorio.com/Inserter)

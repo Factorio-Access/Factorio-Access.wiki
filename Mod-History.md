@@ -35,3 +35,12 @@ Thanks to Factorio developers Bilka and co. who not only accommodated our API re
 This mod also builds on work by other modders and creators whom we want to thank. Kruise Kontrol was originally created by Factorio developer Klonan. Stop on Red was created by DaveMcW. Vehicle Snap was created by Zaflis. Pavement Driving Assist Continued was created by azaghal. The mod uses freely licensed audio from Zapsplat.
 
 Thanks also to Claude AI for being a meaningful multiplier in our later efforts.
+
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Contributing]]
+- [[Factorio Access Features]]

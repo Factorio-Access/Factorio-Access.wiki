@@ -95,9 +95,17 @@ API limitations introduced in Factorio 2.0 affected scanner performance. This is
 
 ## Further Reading
 
-- [[Mod Cursor Features]] — using the cursor to interact with scanner selections
-- [[Travel Points]] — saving locations for later without relying on the scanner
-- [[Radars and Charting]] — more detail on charting and radar coverage
-- [[Kruise Kontrol]] — automated navigation to scanner selections
-
 For the complete key reference, see [FA Docs: scanner.md](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/scanner.md).
+
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Mod Cursor Features]]
+- [[Kruise Kontrol]]
+- [[Travel Points]]
+
+**External links:**
+- [FA Docs: scanner](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/scanner.md)

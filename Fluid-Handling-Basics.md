@@ -30,4 +30,14 @@ When attempting to place an offshore pump near water, a placement assistant acti
 
 When a pipe connected to the pump fills with water, a brief rushing water sound plays and then stops as the pipe becomes full and the pump pauses.
 
-[[Home]] | See also: [[Fluid Handling Systems]] | [[Steam Power and Electric Grids]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Fluid Handling Systems]]
+- [[Steam Power and Electric Grids]]
+
+**External links:**
+- [Official Factorio Wiki: Pipe](https://wiki.factorio.com/Pipe)

@@ -219,4 +219,11 @@ You can copy the blueprint string below and import it. The blueprint includes la
 
 ---
 
-[[Home]] | See also: [[Machine Status Signals]] | [[Transport Belt Basics]] | [[Ratios Cheat Sheet]] | [[Early Game Milestones]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Machine Status Signals]]
+- [[Transport Belt Basics]]
+- [[Ratios Cheat Sheet]]
+- [[Early Game Milestones]]

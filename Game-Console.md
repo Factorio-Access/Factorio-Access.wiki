@@ -10,3 +10,14 @@ Console commands can be used to run Lua scripts in game. They are like modding t
 Sometimes console commands are discussed by the mod devs or players. We use them for hotfixing bugs or editing map generation settings for already-created maps. However, much is possible with them.
 
 More about the console and examples of commands can be found on the [official wiki page for the console](https://wiki.factorio.com/Console).
+
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Frequently Asked Questions]]
+
+**External links:**
+- [Official Factorio Wiki: Console](https://wiki.factorio.com/Console)

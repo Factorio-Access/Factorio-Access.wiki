@@ -121,7 +121,6 @@
 - [[Beacons]]
 - [[Spidertrons]]
 - [[Rocket Construction and Space Science]]
-- [[Infinite Researches]]
 
 ---
 

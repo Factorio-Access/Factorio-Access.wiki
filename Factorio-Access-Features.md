@@ -260,4 +260,12 @@ This is an optional feature that allows rapidly reaching alert locations. It is 
 ## Area repair
 This tool allows repairing all damaged structures within a certain radius in one action. It is an alternative to walking around and individually checking every structure for whether it needs repairs. Repair packs are consumed as usual, except for tiny repairs being made for free.
 
-# [Return Home](https://github.com/Factorio-Access/Factorio-Access/wiki)
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Frequently Asked Questions]]
+- [[Mod Cursor Features]]
+- [[Scanner Tool]]

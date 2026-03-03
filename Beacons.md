@@ -26,4 +26,13 @@ For full stats and placement patterns, see the [official Factorio wiki page on b
 
 ---
 
-[[Home]] | See also: [[Modules]] | [[Assembling Machines]] | [[Labs and Technologies]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Modules]]
+- [[Assembling Machines]]
+- [[Labs and Technologies]]
+
+**External links:**
+- [Official Factorio Wiki: Beacon](https://wiki.factorio.com/Beacon)

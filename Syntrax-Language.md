@@ -114,4 +114,14 @@ Syntrax does not require programs to end with a balanced count of `rpush` and `r
 
 For the complete language reference, see [FA Docs: syntrax.md](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/syntrax.md).
 
-- [[Trains]] — the virtual train builder and rail construction, which Syntrax builds on
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Trains]]
+- [[Mod Cursor Features]]
+
+**External links:**
+- [FA Docs: syntrax](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/syntrax.md)

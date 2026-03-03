@@ -28,4 +28,14 @@ You can fill in water bodies one tile at a time with landfill, although this req
 
 Cliffs can be found around the world. They usually span across multiple tiles. They can form small walls, long ridges, and even pits or plateaus. Cliffs cannot be crossed unless you are flying, and this makes them natural barriers that can be annoying or useful depending on your strategy. You cannot mine cliffs but they can be collapsed into gentle slopes by using specialized explosives.
 
-[[Home]] | See also: [[Natural Resources]] | [[Mining]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Natural Resources]]
+- [[Mining]]
+
+**External links:**
+- [Official Factorio Wiki: Nauvis](https://wiki.factorio.com/Nauvis)

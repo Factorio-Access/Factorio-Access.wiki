@@ -48,9 +48,12 @@ The Trains page covers which conditions trigger each of these.
 
 A sound plays periodically while your character is manually mining, and a separate sound plays while your crafting queue is active. These are subtle background cues that confirm ongoing activity without needing a status readout.
 
-## Related Pages
+---
 
-- [[About Game Sounds]] — the sonifier system, sound file locations, and the inserter and crafting machine sonifiers
-- [[Mod Cursor Features]] — the audio ruler, which uses sound to help with alignment and positioning
-- [[Enemies]] — the enemy types you will encounter and their combat behavior
-- [[Trains]] — train-specific audio cues in context
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Mod Cursor Features]]
+- [[Enemies]]
+- [[Trains]]

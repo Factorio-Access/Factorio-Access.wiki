@@ -111,4 +111,14 @@ This setup uses looping belts to feed the centrifuge output back into it. Splitt
 
 ---
 
-[[Home]] | See also: [[Steam Power and Electric Grids]] | [[Solar Power and Accumulators]] | [[Electric Poles and Grids]] | [[Advanced Oil Processing]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Steam Power and Electric Grids]]
+- [[Solar Power and Accumulators]]
+- [[Electric Poles and Grids]]
+- [[Advanced Oil Processing]]
+
+**External links:**
+- [Official Factorio Wiki: Nuclear power](https://wiki.factorio.com/Nuclear_power)

@@ -22,4 +22,11 @@ To remove paving, hold any paving item in hand and press `X` to mine a 2×2 area
 
 Landfill fills water tiles using the same 3×3 placement as paving. Placing landfill is irreversible.
 
-[[Home]] | See also: [[Planet Nauvis]] | [[Mining]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Planet Nauvis]]
+- [[Mining]]

@@ -48,13 +48,19 @@ Early game combat covers the initial defensive and offensive strategies availabl
 - **Turrets**: Unlocks gun turrets
 - **Stone Walls**: Unlocks defensive walls
 
-## Related Pages
-
-- [[Enemies]] - Enemy types and behavior
-- [[Pollution]] - How pollution attracts enemies
-- [[Walls-and-Turrets]] - Defensive structures
-- [[Armor-Equipment-and-Guns]] - Advanced combat gear
+*This stub page will be expanded with detailed accessibility-focused content for v2.0.*
 
 ---
 
-*This stub page will be expanded with detailed accessibility-focused content for v2.0.*
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Enemies]]
+- [[Pollution]]
+- [[Walls and Turrets]]
+- [[Armor Equipment and Guns]]
+
+**External links:**
+- [Official Factorio Wiki: Combat](https://wiki.factorio.com/Combat)
+- [FA Docs: combat](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/combat.md)

@@ -87,4 +87,13 @@ Place a regular inserter and a long-handed inserter along the front of each plan
 
 ---
 
-[[Home]] | See also: [[Fluid Handling Systems]] | [[Fluid Handling Basics]] | [[Advanced Oil Processing]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Fluid Handling Systems]]
+- [[Fluid Handling Basics]]
+- [[Advanced Oil Processing]]
+
+**External links:**
+- [Official Factorio Wiki: Oil processing](https://wiki.factorio.com/Oil_processing)

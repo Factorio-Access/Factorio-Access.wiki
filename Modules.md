@@ -40,4 +40,13 @@ Players with the Space Age DLC gain access to quality modules, which are beyond 
 
 ---
 
-[[Home]] | See also: [[Assembling Machines]] | [[Beacons]] | [[Labs and Technologies]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Assembling Machines]]
+- [[Beacons]]
+- [[Labs and Technologies]]
+
+**External links:**
+- [Official Factorio Wiki: Module](https://wiki.factorio.com/Module)

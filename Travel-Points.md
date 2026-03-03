@@ -28,8 +28,15 @@ A practical workflow: find a new resource patch or construction site with the sc
 
 Rendering travel points as visible map pins in the game world — to strengthen the equivalence with vanilla map pins — is a planned feature that has not yet been implemented.
 
-## Related Pages
+---
 
-- [[Mod Cursor Features]] — positioning the cursor to place a travel point precisely
-- [[Scanner Tool]] — finding locations worth bookmarking
-- [[Kruise Kontrol]] — automated navigation and building after arriving
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Mod Cursor Features]]
+- [[Scanner Tool]]
+- [[Kruise Kontrol]]
+
+**External links:**
+- [FA Docs: basics](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/basics.md)

@@ -30,4 +30,14 @@ The big electric pole is a 2×2 pole with a 4×4 supply area — it can only pow
 
 The substation is a 2×2 pole with an 18×18 supply area — the widest of any pole. Its wire reach is also 18 tiles. Two substations can connect to each other without their supply areas overlapping if they are spaced exactly 18 tiles apart. Substations are most useful for covering large open production areas with minimal pole count.
 
-[[Home]] | See also: [[Steam Power and Electric Grids]] | [[Solar Power and Accumulators]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Steam Power and Electric Grids]]
+- [[Solar Power and Accumulators]]
+
+**External links:**
+- [Official Factorio Wiki: Electric pole](https://wiki.factorio.com/Electric_pole)

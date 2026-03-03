@@ -63,4 +63,14 @@ To equip a gun, open your inventory, take it in hand with `LEFT BRACKET`, and eq
 
 ---
 
-[[Home]] | See also: [[Cars and Tanks]] | [[Combat Robots]] | [[Early Game Combat]] | [FA Docs: Combat](../blob/master/docs/features/combat.md)
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Cars and Tanks]]
+- [[Combat Robots]]
+- [[Early Game Combat]]
+
+**External links:**
+- [Official Factorio Wiki: Armour](https://wiki.factorio.com/Armour)
+- [FA Docs: combat](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/combat.md)

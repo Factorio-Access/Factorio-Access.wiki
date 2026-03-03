@@ -42,4 +42,10 @@ At this point, multiple different systems can be unlocked through the tech tree,
 
 ---
 
-[[Home]] | See also: [[Tech Tree Guide]] | [[Factory Building Guidance]] | [[Ratios Cheat Sheet]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Tech Tree Guide]]
+- [[Factory Building Guidance]]
+- [[Ratios Cheat Sheet]]

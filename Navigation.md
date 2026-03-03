@@ -129,7 +129,6 @@ These pages present aspects and mechanics of Factorio. They are grouped by the t
 - [[Beacons]]
 - [[Spidertrons]]
 - [[Rocket Construction and Space Science]]
-- [[Infinite Researches]]
 
 ---
 
@@ -178,7 +177,7 @@ Generating and distributing electricity.
 Unlocking new capabilities through research.
 
 - [[Labs and Technologies]] (Automation Science)
-- [[Infinite Researches]] (Lategame)
+- [[Rocket Construction and Space Science]] (Lategame)
 
 ### Equipment, Combat, and Defense
 
@@ -213,4 +212,4 @@ Optimizing, controlling, and planning your factory.
 
 ---
 
-[[Home]]
+- [[Home]]

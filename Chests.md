@@ -19,4 +19,14 @@ When the chest inventory is open, press "PAGE UP" or "PAGE DOWN" to increase or 
 
 ---
 
-[[Home]] | See also: [[Furnaces]] | [[Inserters]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Furnaces]]
+- [[Inserters]]
+
+**External links:**
+- [Official Factorio Wiki: Chest](https://wiki.factorio.com/Chest)

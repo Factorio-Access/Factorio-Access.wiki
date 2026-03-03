@@ -235,3 +235,13 @@ See the [[Contributing]] page and feel free to get in touch on Discord.
 ### 5.5. What is planned for future versions?
 
 Follow announcements on the [Discord server](https://discord.gg/CC4QA6KtzP). Generally speaking, our main aim for 2026 is adding support for Space Age features.
+
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Factorio Access Features]]
+- [[Launcher Features]]
+- [[Navigation]]

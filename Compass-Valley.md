@@ -13,3 +13,12 @@ To start a new game in Compass Valley, you can select it from among the preset m
 The Compass Valley preset also comes with custom settings that make the game a little easier. Notably, the game is on peaceful mode so that combat only happens when the player attacks first.
 
 More info about this map has not been added to this page yet.
+
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Launcher Features]]
+- [[Planet Nauvis]]

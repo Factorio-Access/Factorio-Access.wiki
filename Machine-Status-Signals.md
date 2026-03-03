@@ -70,4 +70,9 @@ Warnings are generated for:
 
 ---
 
-[[Home]] | See also: [[Factory Building Guidance]] | [[Early Game Milestones]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Factory Building Guidance]]
+- [[Early Game Milestones]]

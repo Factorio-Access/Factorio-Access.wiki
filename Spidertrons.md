@@ -20,4 +20,13 @@ The Spidertron has a large equipment grid and its own power supply. You can inst
 
 ---
 
-[[Home]] | See also: [[Cars and Tanks]] | [[Armor Equipment and Guns]] | [[Rocket Construction and Space Science]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Cars and Tanks]]
+- [[Armor Equipment and Guns]]
+- [[Rocket Construction and Space Science]]
+
+**External links:**
+- [Official Factorio Wiki: Spidertron](https://wiki.factorio.com/Spidertron)

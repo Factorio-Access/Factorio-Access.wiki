@@ -40,8 +40,12 @@ Kruise Kontrol works in vehicles and can drive to a destination. Note that Kruis
 
 The version integrated into Factorio Access includes bug fixes by EliteHunter and interface modifications by AHicks that allow the mod to integrate smoothly with the accessibility framework.
 
-## Related Pages
+---
 
-- [[Mod Cursor Features]] — positioning the cursor before activating
-- [[Scanner Tool]] — locating entities to target with Kruise Kontrol
-- [[Travel Points]] — the KK walk option as an alternative to teleporting
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Mod Cursor Features]]
+- [[Scanner Tool]]
+- [[Travel Points]]

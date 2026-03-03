@@ -56,4 +56,13 @@ More ideas are in the official wiki's [circuit network cookbook](https://wiki.fa
 
 ---
 
-[[Home]] | See also: [[Fluid Handling Systems]] | [[Inserters]] | [FA Docs: Circuit Networks](../blob/master/docs/features/circuit-network.md) | [Official Wiki: Circuit Network](https://wiki.factorio.com/Circuit_network)
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Fluid Handling Systems]]
+- [[Inserters]]
+
+**External links:**
+- [Official Factorio Wiki: Circuit network](https://wiki.factorio.com/Circuit_network)
+- [FA Docs: circuit-network](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/circuit-network.md)

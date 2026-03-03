@@ -67,3 +67,15 @@ Nuclear power is not easy to set up but it produces almost no pollution when com
 ## 5. Use productivity modules for expensive recipes
 By themselves, productivity modules make a machine pollute a lot more. On the other hand, they decrease the amount of resources that need to be mined and processed overall, meaning that your factory needs to work and pollute less overall to get the same amount of products. The difference made by productivity modules is the greatest for labs, rocket silos, and assembling machines making expensive science packs. If you also use beacons to increase the speed and efficiency of your high-productivity assembling machines, then you can further reduce the amount of pollution produced per unit of science.
 
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Enemies]]
+- [[Early Game Combat]]
+
+**External links:**
+- [Official Factorio Wiki: Pollution](https://wiki.factorio.com/Pollution)
+

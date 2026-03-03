@@ -292,3 +292,13 @@ Factorio Access GitHub releases come with some other mods included for supportin
 
 The launcher has a menu where you can examine which mods are currently installed and toggle them on or off.
 
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Compass Valley]]
+- [[Factorio Access Features]]
+- [[Frequently Asked Questions]]
+

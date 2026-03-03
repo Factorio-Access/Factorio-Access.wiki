@@ -49,4 +49,14 @@ The following features and controls exist. For these controls, the selected item
 
 ---
 
-[[Home]] | See also: [[Logistic Network Systems]] | [[Blueprints and Planners]] | [[Armor Equipment and Guns]] | [[Combat Robots]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Logistic Network Systems]]
+- [[Blueprints and Planners]]
+- [[Armor Equipment and Guns]]
+- [[Combat Robots]]
+
+**External links:**
+- [Official Factorio Wiki: Construction robot](https://wiki.factorio.com/Construction_robot)

@@ -26,6 +26,11 @@ The game's own sound files are in the OGG format, and you may need to install a 
 
 You can play the game's own sounds if you have the appropriate program, perhaps the Windows recommended one from the Windows Store. Once again, the sounds are labeled according to their purpose but there are a lot of them.
 
-## See also
+---
 
-[[Audio Features]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Audio Features]]
+- [[Mod Cursor Features]]

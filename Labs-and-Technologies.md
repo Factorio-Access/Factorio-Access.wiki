@@ -40,4 +40,17 @@ Players with the Space Age DLC will encounter additional science packs tied to o
 
 Factorio Access provides a dedicated technologies menu for browsing and queuing research. Controls are documented in the [UI docs](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/ui.md).
 
-[[Home]] | See also: [[Assembling Machines]] | [[Infinite Researches]] | [[Early Game Milestones]] | [[Tech Tree Guide]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Assembling Machines]]
+- [[Rocket Construction and Space Science]]
+- [[Early Game Milestones]]
+- [[Tech Tree Guide]]
+
+**External links:**
+- [Official Factorio Wiki: Lab](https://wiki.factorio.com/Lab)
+- [FA Docs: ui](https://github.com/Factorio-Access/FactorioAccess/blob/main/docs/features/ui.md)

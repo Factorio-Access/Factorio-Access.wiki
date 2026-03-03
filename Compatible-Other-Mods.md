@@ -94,3 +94,12 @@ If you would like to contribute to expanding this list more systematically, see 
 
 ## How to disable or remove a mod
 You can disable a mod from the launcher menu. Also, you can fully remove a mod by deleting its zip file, but this will also delete the modded content from your save game. It might also damage your save game if the mod is complex and changes a lot of things when installed.
+
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Frequently Asked Questions]]
+- [[Mod History]]

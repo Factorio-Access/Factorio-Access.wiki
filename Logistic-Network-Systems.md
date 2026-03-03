@@ -67,4 +67,13 @@ Consider the following:
 
 ---
 
-[[Home]] | See also: [[Worker Robots Basics]] | [[Transport Belt Basics]] | [[Circuit Networks]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Worker Robots Basics]]
+- [[Transport Belt Basics]]
+- [[Circuit Networks]]
+
+**External links:**
+- [Official Factorio Wiki: Logistic network](https://wiki.factorio.com/Logistic_network)

@@ -107,4 +107,10 @@ Some items have long names, so they have been shortened for the lists on this pa
 
 ---
 
-[[Home]] | See also: [[Factory Building Guidance]] | [[Early Game Milestones]] | [[Labs and Technologies]]
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Factory Building Guidance]]
+- [[Early Game Milestones]]
+- [[Labs and Technologies]]

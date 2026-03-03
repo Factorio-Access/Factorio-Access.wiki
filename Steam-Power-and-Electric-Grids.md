@@ -22,4 +22,16 @@ A steam engine is a 3×5 machine that generates electricity from steam. It has p
 
 Steam engines match their output to network demand — they release only as much steam as the network currently needs, which means almost no steam is wasted. A single steam engine produces 900 kilowatts. One boiler paired with two steam engines is the standard building block for early steam power setups.
 
-[[Home]] | See also: [[Electric Poles and Grids]] | [[Fluid Handling Basics]] | [[Solar Power and Accumulators]] | [[Nuclear Power]]
+---
+
+- [[Home]]
+- [[Navigation]]
+
+**See also:**
+- [[Electric Poles and Grids]]
+- [[Fluid Handling Basics]]
+- [[Solar Power and Accumulators]]
+- [[Nuclear Power]]
+
+**External links:**
+- [Official Factorio Wiki: Steam engine](https://wiki.factorio.com/Steam_engine)
