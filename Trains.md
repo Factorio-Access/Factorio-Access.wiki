@@ -1,9 +1,5 @@
 # Trains
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
-
-
 ## What trains are for
 
 Trains transport passengers, items, and fluids across large distances. Common uses include hauling ore from distant mines, carrying oil from wells to your processing area, and moving intermediate products between factory sections. Trains are optional — belts and pipelines can cover the same jobs — but they scale better as distances and volumes grow.
