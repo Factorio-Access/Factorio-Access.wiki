@@ -1,4 +1,4 @@
-# Steam Power and Electric Grids
+# Steam Power
 
 Nearly every machine that is not a burner machine requires electricity to operate. This includes labs, so generating electricity is one of the first milestones in the game. The first available power source is steam power, built from offshore pumps, boilers, and steam engines. Later technologies unlock solar panels, accumulators, and nuclear power.
 
