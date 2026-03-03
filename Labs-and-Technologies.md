@@ -1,9 +1,5 @@
 # Labs and Technologies
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
-
-
 Technologies are unlocked by consuming science packs in labs. They are arranged in a tree where each technology unlocks new recipes or bonuses and may open up further technologies. Later technologies require more time and more types of science packs to complete.
 
 Your progress through the tech tree broadly reflects your progress through a game. The early game covers the pre-automation phase through the automation and logistics science phases. The mid game spans the later logistics and chemical science phases, branching significantly once oil processing is introduced. The late game begins when production and utility science are both underway, and continues after launching your first rocket if you choose to keep building.
