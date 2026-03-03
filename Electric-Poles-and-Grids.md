@@ -1,9 +1,5 @@
 # Electric Poles and Grids
 
-> **Note:** This page may contain inaccuracies. If you spot something wrong or out of date, please let us know on the [Discord server](https://discord.gg/CC4QA6KtzP).
-
-
-
 Electric poles distribute power to machines. Each pole has a supply area — any machine with at least one tile within that area is automatically connected to the pole's network. Poles also have a wire reach range: if two poles are close enough for their wire ranges to overlap, they connect automatically with copper wires at no cost. Any pole can carry any amount of power.
 
 Two poles that are physically connected but not linked back to a generator form a disconnected network. Machines on a disconnected network receive no power. Checking a pole's status with `RIGHT BRACKET` will indicate whether it has power and point toward the nearest powered pole if not.
