@@ -5,7 +5,7 @@ Pollution in Factorio comes mainly in the form of air pollution. It is a byprodu
 Individual buildings do not pollute very much but their combined effects tend to build up over time and even after you turn off all your machines the pollution takes some time to disperse and get absorbed by the environment. Polluting buildings and areas tend to become targets for enemy attacks, although buildings found on the way to a polluted area can also be attacked.
 
 # Observing pollution
-This feature is not yet supported directly, but enemy spawners that are being polluted get identified as such in the entity scanner.
+Check the relative pollution level at the cursor location: SHIFT + U
 
 # Pollution sources (machines)
 Most factory machines produce at least a little pollution, but some machines stand out as big polluters. A machine pollutes only while it is actively working, and for electrical machines the amount of pollution generated is directly proportional with the power consumption. Therefore you can change the pollution output using modules or by stopping and activating machines.
